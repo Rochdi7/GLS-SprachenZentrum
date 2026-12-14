@@ -4,9 +4,14 @@ return [
     // -------------------------
     // HERO SECTION
     // -------------------------
+    'meta' => [
+        'title' => 'Deutschkurs in Rabat – A1 bis C1 | GLS Sprachenzentrum',
+        'description' => 'GLS Sprachenzentrum Rabat: Deutschkurse von A1 bis C1, Gruppen vom Morgen bis zum Abend, Vorbereitung auf ÖSD und Goethe. Adresse, Kurszeiten und Anmeldung.',
+    ],
+
     'hero' => [
         'subtitle' => 'Deutsch lernen im Herzen von Rabat',
-        'title' => 'GLS Sprachenzentrum – Zentrum Rabat',
+        'title' => 'Deutschkurse in Rabat – GLS Sprachenzentrum',
     ],
 
     // -------------------------

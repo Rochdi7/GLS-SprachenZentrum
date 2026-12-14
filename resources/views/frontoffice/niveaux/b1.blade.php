@@ -183,7 +183,7 @@
                     <div class="gls-path-icon reveal delay-2">@include('frontoffice.svg.info-arrow')</div>
                     <h3 class="gls-path-card-title fade-blur-title reveal delay-3">{!! __('niveaux/b1.path_1_title') !!}</h3>
                     <div class="gls-path-text reveal delay-1">{!! __('niveaux/b1.path_1_text') !!}</div>
-                    <a href="/courses"
+                    <a href="{{ LaravelLocalization::localizeUrl(route('front.intensive-courses')) }}"
                         class="gls-path-button w-button reveal delay-2">{{ __('niveaux/b1.path_1_btn') }}</a>
                 </div>
 

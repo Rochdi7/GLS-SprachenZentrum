@@ -2,6 +2,7 @@
 
 return [
     'page_title' => 'التحقق من الشهادة',
+    'meta_description' => 'تحقّق عبر الإنترنت من صحة شهادة GLS Sprachenzentrum: أدخل رقم الشهادة لعرض معلوماتها.',
     'heading' => 'التحقق من شهادة GLS',
     'subheading' => 'أدخل رقم الشهادة للتحقق من صحتها.',
     'form_label' => 'رقم الشهادة',

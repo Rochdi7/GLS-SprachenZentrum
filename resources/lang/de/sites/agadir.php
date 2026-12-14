@@ -4,9 +4,14 @@ return [
     // -------------------------
     // HERO SECTION
     // -------------------------
+    'meta' => [
+        'title' => 'Deutschkurs in Agadir – A1 bis C1 | GLS Sprachenzentrum',
+        'description' => 'GLS Sprachenzentrum Agadir: Deutschkurse von A1 bis C1, Gruppen vom Morgen bis zum Abend, Vorbereitung auf ÖSD und Goethe. Adresse, Kurszeiten und Anmeldung.',
+    ],
+
     'hero' => [
         'subtitle' => 'Deutsch lernen im Herzen von Agadir',
-        'title' => 'GLS Sprachenzentrum – Zentrum Agadir',
+        'title' => 'Deutschkurse in Agadir – GLS Sprachenzentrum',
     ],
 
     // -------------------------

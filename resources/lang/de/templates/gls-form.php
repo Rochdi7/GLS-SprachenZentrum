@@ -1,6 +1,11 @@
 <?php
 
 return [
+    'meta' => [
+        'title' => 'Anmeldung zum Deutschkurs | GLS Sprachenzentrum',
+        'description' => 'Melden Sie sich online für einen Deutschkurs bei GLS an: Zentrum, Niveau und Kurszeit wählen. Schnelle Rückmeldung von unserem Team.',
+    ],
+
     'header' => [
         'title' => 'GLS-Anmeldung',
         'subtitle' => 'Führen Sie die Schritte aus, um Ihre Anfrage zu übermitteln',

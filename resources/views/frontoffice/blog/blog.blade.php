@@ -1,6 +1,6 @@
 @extends('frontoffice.layouts.app')
 
-@section('title', __('blog.meta.title'))
+@section('title', __('blog.meta.title').(request()->integer('page') > 1 ? ' – '.(['fr' => 'page', 'en' => 'page', 'de' => 'Seite', 'ar' => 'صفحة'][app()->getLocale()] ?? 'page').' '.request()->integer('page') : ''))
 @section('meta_description', seo_trans('blog.meta.description'))
 <link rel="stylesheet" href="{{ asset('assets/css/frontoffice/blog/blog.css') }}">
 

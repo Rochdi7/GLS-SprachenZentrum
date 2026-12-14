@@ -1,6 +1,7 @@
 @extends('frontoffice.layouts.app')
 
 @section('title', __('legal/terms.title'))
+@section('meta_description', seo_trans('legal/terms.meta_description'))
 
 <link rel="stylesheet" href="{{ asset('assets/css/frontoffice/legal/terms.css') }}">
 

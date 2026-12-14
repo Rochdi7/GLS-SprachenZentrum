@@ -1,12 +1,13 @@
 <?php
 
 return [
-    'title' => 'Deutschkurs B2 – GLS',
+    'title' => 'Deutschkurs B2 in Marokko | GLS Sprachenzentrum',
+    'meta_description' => 'Deutschkurs B2 in Marokko: oft verlangt für das Studienkolleg oder die Arbeit in Deutschland. Bereiten Sie sich bei GLS auf die ÖSD- oder Goethe-Prüfung B2 vor.',
     'hero_alt' => 'Deutschkurs B2 GLS',
     'subtitle' => 'Deutschkurs B2 – GLS',
 
-    'title_main' => 'Deutsch Niveau B2 erreichen',
-    'title_secondary' => 'Deutsch lernen auf Niveau B2',
+    'title_main' => 'Deutschkurs B2 – gute Mittelstufe',
+    'title_secondary' => '',
 
     'paragraph' => "
         Niveau B2 ermöglicht es Ihnen, mit Leichtigkeit zu verstehen und zu kommunizieren

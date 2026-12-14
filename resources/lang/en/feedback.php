@@ -3,6 +3,7 @@
 return [
     // Form page
     'page_title'      => 'Your feedback | GLS Sprachenzentrum',
+    'meta_description' => 'GLS student? Share your feedback on our courses and the welcome at our centres. Your input helps us keep improving our German courses.',
     'eyebrow'         => 'GLS students area',
     'heading'         => 'Share your',
     'heading_accent'  => 'feedback',

@@ -2,6 +2,7 @@
 
 return [
     'page_title' => 'Zertifikatsüberprüfung',
+    'meta_description' => 'Prüfen Sie online die Echtheit eines Zertifikats von GLS Sprachenzentrum: Geben Sie die Zertifikatsnummer ein, um die Angaben anzuzeigen.',
     'heading' => 'GLS-Zertifikat überprüfen',
     'subheading' => 'Geben Sie die Zertifikatsnummer ein, um die Echtheit zu überprüfen.',
     'form_label' => 'Zertifikatsnummer',

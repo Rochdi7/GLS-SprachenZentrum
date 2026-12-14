@@ -4,6 +4,7 @@ return [
 
     'meta' => [
         'title' => 'GLS Exam | Coming Soon',
+        'description' => 'The GLS exam is coming soon to Morocco. Find out what changes and start preparing now with GLS German courses from A1 to C1.',
     ],
 
     'hero' => [

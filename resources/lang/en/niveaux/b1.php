@@ -10,12 +10,13 @@ return [
     // ------------------------------
     // HERO
     // ------------------------------
-    'title' => 'German Course B1 – GLS',
+    'title' => 'German B1 Course in Morocco | GLS Sprachenzentrum',
+    'meta_description' => 'German B1 course in Morocco: the level usually required for an Ausbildung in Germany. Prepare with GLS, then sit the ÖSD or Goethe B1 exam.',
     'hero_alt' => 'German Course B1 GLS',
     'subtitle' => 'German Course B1 – GLS',
 
-    'title_main' => 'Reach German Level B1',
-    'title_secondary' => 'Learn German at Level B1',
+    'title_main' => 'German B1 course – intermediate level',
+    'title_secondary' => '',
 
     'paragraph' => "
         Level B1 marks an essential milestone: understanding and communicating about

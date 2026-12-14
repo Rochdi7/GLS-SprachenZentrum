@@ -10,7 +10,8 @@ return [
     | META & HERO
     |--------------------------------------------------------------------------
     */
-    'meta_title' => 'German Course Pricing – GLS Sprachenzentrum',
+    'meta_title' => 'German Course Prices in Morocco | GLS Sprachenzentrum',
+    'meta_description' => 'German course prices at GLS in Morocco: 1,300 to 1,400 DH per month in our centres, 1,000 DH per month online, plus a one-time 500 DH registration fee.',
 
     'hero' => [
         'subtitle' => 'Invest in your future in Germany',

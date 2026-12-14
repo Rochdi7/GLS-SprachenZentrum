@@ -4,9 +4,14 @@ return [
     // ===========================
     // HERO SECTION
     // ===========================
+    'meta' => [
+        'title' => 'Deutschkurs in Salé – A1 bis C1 | GLS Sprachenzentrum',
+        'description' => 'GLS Sprachenzentrum Salé: Deutschkurse von A1 bis C1, Gruppen vom Morgen bis zum Abend, Vorbereitung auf ÖSD und Goethe. Adresse, Kurszeiten und Anmeldung.',
+    ],
+
     'hero' => [
         'subtitle' => 'Deutsch lernen im Herzen von Salé',
-        'title' => 'GLS Sprachenzentrum – Zentrum Salé',
+        'title' => 'Deutschkurse in Salé – GLS Sprachenzentrum',
     ],
 
     // ===========================

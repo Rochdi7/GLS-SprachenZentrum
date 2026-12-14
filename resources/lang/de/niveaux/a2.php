@@ -1,12 +1,13 @@
 <?php
 
 return [
-    'title' => 'Deutschkurs A2 – GLS',
+    'title' => 'Deutschkurs A2 in Marokko | GLS Sprachenzentrum',
+    'meta_description' => 'Deutschkurs A2 in Marokko: Festigen Sie Ihre Grundlagen, sprechen Sie über Alltagsthemen und bereiten Sie sich bei GLS auf B1 vor – vor Ort oder online.',
     'hero_alt' => 'Deutschkurs A2 GLS',
     'subtitle' => 'Deutschkurs A2 – GLS',
 
-    'title_main' => 'Weiter zu Deutsch Niveau A2',
-    'title_secondary' => 'Deutsch lernen auf Niveau A2',
+    'title_main' => 'Deutschkurs A2 – Grundlagen festigen',
+    'title_secondary' => '',
 
     'paragraph' => "
         Niveau A2 ermöglicht es Ihnen, Ihre Grundlagen zu erweitern und natürlicher

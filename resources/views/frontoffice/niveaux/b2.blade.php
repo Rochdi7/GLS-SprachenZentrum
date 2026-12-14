@@ -181,7 +181,7 @@
                         {!! __('niveaux/b2.path_1_title') !!}
                     </h3>
                     <div class="gls-path-text reveal delay-1">{!! __('niveaux/b2.path_1_text') !!}</div>
-                    <a href="/courses" class="gls-path-button w-button reveal delay-2">
+                    <a href="{{ LaravelLocalization::localizeUrl(route('front.intensive-courses')) }}" class="gls-path-button w-button reveal delay-2">
                         {{ __('niveaux/b2.path_1_btn') }}
                     </a>
                 </div>

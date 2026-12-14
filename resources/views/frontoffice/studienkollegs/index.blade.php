@@ -1,6 +1,6 @@
 @extends('frontoffice.layouts.app')
 
-@section('title', seo_trans('studienkollegs.meta.title', 'Studienkollegs in Germany'))
+@section('title', seo_trans('studienkollegs.meta.title', 'Studienkollegs in Germany').(request()->integer('page') > 1 ? ' – '.(['fr' => 'page', 'en' => 'page', 'de' => 'Seite', 'ar' => 'صفحة'][app()->getLocale()] ?? 'page').' '.request()->integer('page') : ''))
 @section('meta_description', seo_trans('studienkollegs.meta.description'))
 
 <link rel="stylesheet" href="{{ asset('assets/css/frontoffice/studienkollegs/studienkollegs.css') }}?v={{ @filemtime(public_path('assets/css/frontoffice/studienkollegs/studienkollegs.css')) ?: '1' }}">

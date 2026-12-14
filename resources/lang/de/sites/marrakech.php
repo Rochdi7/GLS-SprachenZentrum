@@ -4,9 +4,14 @@ return [
     // -------------------------
     // HERO SECTION
     // -------------------------
+    'meta' => [
+        'title' => 'Deutschkurs in Marrakesch – A1 bis C1 | GLS Sprachenzentrum',
+        'description' => 'GLS Sprachenzentrum Marrakesch: Deutschkurse von A1 bis C1, Gruppen vom Morgen bis zum Abend, Vorbereitung auf ÖSD und Goethe. Adresse, Kurszeiten und Anmeldung.',
+    ],
+
     'hero' => [
         'subtitle' => 'Deutsch lernen im Herzen von Marrakech',
-        'title' => 'GLS Sprachenzentrum – Zentrum Marrakech',
+        'title' => 'Deutschkurse in Marrakesch – GLS Sprachenzentrum',
     ],
 
     // -------------------------

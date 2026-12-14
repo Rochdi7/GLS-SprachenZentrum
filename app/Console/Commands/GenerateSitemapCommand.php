@@ -73,13 +73,16 @@ class GenerateSitemapCommand extends Command
                 );
             });
 
+        // Blog posts exist in FR and, when translated, EN. DE/AR would show the French text
+        // (noindex on the page), so they are not listed and not used as hreflang alternates.
         BlogPost::where('status', 'published')
             ->orderBy('slug')
-            ->get(['slug', 'updated_at'])
+            ->get(['slug', 'updated_at', 'title_en', 'content_en'])
             ->each(function ($post) use ($sitemap, $base) {
+                $locales = filled($post->title_en) && filled($post->content_en) ? ['fr', 'en'] : ['fr'];
                 $this->addLocalizedUrls(
                     $sitemap, $base, "/blog/{$post->slug}",
-                    0.6, Url::CHANGE_FREQUENCY_MONTHLY, $post->updated_at
+                    0.6, Url::CHANGE_FREQUENCY_MONTHLY, $post->updated_at, $locales
                 );
             });
 
@@ -109,9 +112,12 @@ class GenerateSitemapCommand extends Command
         string $path,
         float $priority,
         string $changeFrequency,
-        $lastModified = null
+        $lastModified = null,
+        ?array $locales = null
     ): void {
-        foreach ($this->locales as $locale) {
+        $locales ??= $this->locales;
+
+        foreach ($locales as $locale) {
             $url = Url::create("{$base}/{$locale}{$path}")
                 ->setChangeFrequency($changeFrequency)
                 ->setPriority($priority);
@@ -120,10 +126,10 @@ class GenerateSitemapCommand extends Command
                 $url->setLastModificationDate($lastModified);
             }
 
-            foreach ($this->locales as $alternate) {
+            foreach ($locales as $alternate) {
                 $url->addAlternate("{$base}/{$alternate}{$path}", $alternate);
             }
-            $url->addAlternate("{$base}/{$this->locales[0]}{$path}", 'x-default');
+            $url->addAlternate("{$base}/{$locales[0]}{$path}", 'x-default');
 
             $sitemap->add($url);
         }

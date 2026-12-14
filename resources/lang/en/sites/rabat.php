@@ -4,9 +4,14 @@ return [
     // -------------------------
     // HERO SECTION
     // -------------------------
+    'meta' => [
+        'title' => 'German Courses in Rabat – GLS German Language School',
+        'description' => 'GLS Sprachenzentrum Rabat: German courses from A1 to C1, groups from morning to evening, ÖSD and Goethe exam preparation. Address, schedules and registration.',
+    ],
+
     'hero' => [
         'subtitle' => 'Learn German in the heart of Rabat',
-        'title' => 'GLS Sprachenzentrum – Rabat Center',
+        'title' => 'German courses in Rabat – GLS Sprachenzentrum',
     ],
 
     // -------------------------

@@ -4,9 +4,14 @@ return [
     // -------------------------
     // HERO SECTION
     // -------------------------
+    'meta' => [
+        'title' => 'German Courses in Marrakech – GLS German Language School',
+        'description' => 'GLS Sprachenzentrum Marrakech: German courses from A1 to C1, groups from morning to evening, ÖSD and Goethe exam preparation. Address, schedules and registration.',
+    ],
+
     'hero' => [
         'subtitle' => 'Learn German in the heart of Marrakech',
-        'title' => 'GLS Sprachenzentrum – Marrakech Center',
+        'title' => 'German courses in Marrakech – GLS Sprachenzentrum',
     ],
 
     // -------------------------

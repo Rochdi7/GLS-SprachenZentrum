@@ -2,7 +2,8 @@
 
 return [
 
-    'title' => 'Politique de confidentialité',
+    'title' => 'Politique de confidentialité | GLS Sprachenzentrum',
+    'meta_description' => 'Cette page explique comment GLS Sprachenzentrum collecte, utilise et protège vos données personnelles lorsque vous utilisez notre site web et nos services.',
 
     'hero' => [
         'title' => 'Politique de confidentialité',

@@ -17,7 +17,7 @@ return [
         'p4' => 'GLS vous prépare à ce niveau avec les cours d’allemand <a href=":b1">B1</a> et <a href=":b2">B2</a>, dans nos 6 centres au Maroc ou <a href=":online">en ligne</a>, ainsi qu’aux examens <a href=":osd">ÖSD</a> et <a href=":goethe">Goethe</a>.',
     ],
     'show' => [
-        'title' => ':name – Studienkolleg à :city : admission et dates limites | GLS',
+        'title' => ':name – admission et dates limites | GLS',
         'description' => ':name (:city) : conditions d’admission, dates limites, cours préparatoires et niveau d’allemand requis. Préparez votre entrée avec GLS.',
     ],
 ];

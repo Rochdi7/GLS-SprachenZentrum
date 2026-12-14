@@ -84,11 +84,11 @@
         <div class="gls-container gls-photo-grid reveal delay-2">
 
             <img src="{{ asset('assets/images/sites/marrakech/centre-marrakech1.avif') }}" class="reveal delay-1"
-                alt="">
+                alt="GLS Sprachenzentrum Marrakech">
             <img src="{{ asset('assets/images/sites/marrakech/centre-marrakech2.avif') }}" class="reveal delay-2"
-                alt="">
+                alt="GLS Sprachenzentrum Marrakech">
             <img src="{{ asset('assets/images/sites/marrakech/centre-marrakech3.avif') }}" class="reveal delay-3"
-                alt="">
+                alt="GLS Sprachenzentrum Marrakech">
 
         </div>
     </section>

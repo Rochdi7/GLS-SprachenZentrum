@@ -4,9 +4,14 @@ return [
     // -------------------------
     // HERO SECTION
     // -------------------------
+    'meta' => [
+        'title' => 'Deutschkurs in Casablanca – A1 bis C1 | GLS Sprachenzentrum',
+        'description' => 'GLS Sprachenzentrum Casablanca: Deutschkurse von A1 bis C1, Gruppen vom Morgen bis zum Abend, Vorbereitung auf ÖSD und Goethe. Adresse, Kurszeiten und Anmeldung.',
+    ],
+
     'hero' => [
         'subtitle' => 'Deutsch lernen im Herzen von Casablanca',
-        'title' => 'GLS Sprachenzentrum – Zentrum Casablanca',
+        'title' => 'Deutschkurse in Casablanca – GLS Sprachenzentrum',
     ],
 
     // -------------------------

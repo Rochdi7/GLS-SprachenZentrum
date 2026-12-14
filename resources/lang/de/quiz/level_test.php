@@ -2,7 +2,10 @@
 
 return [
     'meta' => [
-        'title' => 'Deutsch-Einstufungstest | GLS Sprachenzentrum',
+        'quiz_title' => 'Deutsch-Einstufungstest :level – Fragen | GLS',
+        'quiz_description' => 'Beantworten Sie die Fragen des GLS-Einstufungstests :level und finden Sie Ihr Deutschniveau von A1 bis C1 heraus. Kostenlos online, sofortiges Ergebnis.',
+        'title' => 'Kostenloser Deutsch-Einstufungstest online (A1–C1) | GLS',
+        'description' => 'Kostenloser Deutsch-Einstufungstest online: Beantworten Sie kurze Quiz von A1 bis C1, finden Sie Ihr Deutschniveau und wählen Sie den passenden GLS-Kurs.',
     ],
 
     'hero' => [

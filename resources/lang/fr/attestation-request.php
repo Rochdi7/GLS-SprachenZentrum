@@ -3,6 +3,7 @@
 return [
     // Form page
     'page_title'        => 'Demande d\'attestation de participation | GLS Sprachenzentrum',
+    'meta_description' => 'Demandez en ligne votre attestation de participation aux cours GLS : notre équipe valide votre demande et vous envoie l’attestation par email.',
     'eyebrow'           => 'Démarche en ligne',
     'heading'           => 'Demandez votre',
     'heading_accent'    => 'attestation de participation',

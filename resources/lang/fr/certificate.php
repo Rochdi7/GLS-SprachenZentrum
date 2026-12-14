@@ -2,6 +2,7 @@
 
 return [
     'page_title' => 'Vérification de Certificat',
+    'meta_description' => 'Vérifiez en ligne l’authenticité d’un certificat GLS Sprachenzentrum : saisissez le numéro du certificat pour afficher ses informations.',
     'heading' => 'Vérifier un Certificat GLS',
     'subheading' => 'Entrez le numéro du certificat pour vérifier son authenticité.',
     'form_label' => 'Numéro du certificat',

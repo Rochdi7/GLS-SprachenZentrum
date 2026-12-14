@@ -2,12 +2,13 @@
 
 return [
     'meta' => [
-        'title' => 'Goethe-Prüfung – GLS Sprachenzentrum Marokko',
+        'title' => 'Goethe-Prüfung B1 & B2 – Vorbereitung in Marokko | GLS',
+        'description' => 'Vorbereitung auf das Goethe-Zertifikat B1 und B2 in Marokko: Deutschkurse A1 bis C1, Probeprüfungen und Unterstützung bei der Anmeldung zur offiziellen Goethe-Prüfung.',
     ],
 
     'hero' => [
         'subtitle' => 'Goethe-Prüfung in Marokko',
-        'title' => 'Deutsche Goethe-Zertifizierung bei GLS',
+        'title' => 'Vorbereitung auf die Goethe-Prüfung in Marokko',
         'alt' => 'Goethe-Prüfung GLS Marokko',
     ],
 

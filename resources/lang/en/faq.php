@@ -3,7 +3,8 @@
 return [
 
     'meta' => [
-        'title' => 'FAQ – Frequently Asked Questions',
+        'title' => 'FAQ – German Courses at GLS in Morocco',
+        'description' => 'Answers to frequent questions about GLS German courses in Morocco: levels, schedules, prices, registration, online courses and ÖSD or Goethe exams.',
     ],
 
     'hero' => [

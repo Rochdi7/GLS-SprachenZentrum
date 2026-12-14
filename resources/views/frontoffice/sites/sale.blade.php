@@ -82,9 +82,9 @@
     <section class="gls-photo-strip section reveal delay-1">
         <div class="gls-container gls-photo-grid reveal delay-2">
 
-            <img src="{{ asset('assets/images/sites/sale/centre-sale1.avif') }}" class="reveal delay-1" alt="">
-            <img src="{{ asset('assets/images/sites/sale/centre-sale2.avif') }}" class="reveal delay-2" alt="">
-            <img src="{{ asset('assets/images/sites/sale/centre-sale3.avif') }}" class="reveal delay-3" alt="">
+            <img src="{{ asset('assets/images/sites/sale/centre-sale1.avif') }}" class="reveal delay-1" alt="GLS Sprachenzentrum Salé">
+            <img src="{{ asset('assets/images/sites/sale/centre-sale2.avif') }}" class="reveal delay-2" alt="GLS Sprachenzentrum Salé">
+            <img src="{{ asset('assets/images/sites/sale/centre-sale3.avif') }}" class="reveal delay-3" alt="GLS Sprachenzentrum Salé">
 
         </div>
     </section>

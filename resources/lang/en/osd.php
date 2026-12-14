@@ -3,13 +3,27 @@
 return [
 
     'meta' => [
-        'title' => 'ÖSD Exam – GLS Sprachenzentrum Morocco',
+        'title' => 'ÖSD Exam in Morocco: B1 & B2 Preparation | GLS',
+        'description' => 'Prepare for the ÖSD exam in Morocco with GLS: German courses A1 to B2, internal mock exams, then registration for the official ÖSD exam. 6 centres and online.',
     ],
 
     'hero' => [
         'subtitle' => 'ÖSD Exam in Morocco',
-        'title' => 'German ÖSD Certification at GLS',
+        'title' => 'ÖSD exam in Morocco – preparation and certification',
         'alt' => 'ÖSD Exam GLS Morocco',
+    ],
+
+    // ÖSD B1 / B2 sections (facts: osd.at — B1 four modules, B2 written + oral module).
+    // GLS wording limited to what the site states: preparation + registration to the official exam.
+    'b1b2' => [
+        'b1_title' => 'ÖSD B1 exam (ÖSD Zertifikat B1)',
+        'b1_p1' => 'The <strong>ÖSD Zertifikat B1</strong> shows that you can use German independently in everyday life: follow the main points of a conversation, talk about your experiences and write a structured message. B1 is usually the level required for an <strong>Ausbildung</strong> in Germany.',
+        'b1_p2' => 'The exam has four modules: <strong>Lesen</strong> (reading), <strong>Hören</strong> (listening), <strong>Schreiben</strong> (writing) and <strong>Sprechen</strong> (speaking). Each module is marked separately, so a module you fail can be retaken on its own.',
+        'b1_p3' => 'At GLS you prepare for B1 in our <a href=":b1">German B1 course</a>. After the internal GLS exam, we register you for the official ÖSD B1 exam.',
+        'b2_title' => 'ÖSD B2 exam (ÖSD Zertifikat B2)',
+        'b2_p1' => 'The <strong>ÖSD Zertifikat B2</strong> stands for upper-intermediate German: following an argued discussion, understanding complex texts and writing a nuanced opinion. It is often the level required for a <a href=":studienkolleg">Studienkolleg</a> and for the recognition of many professions in Germany.',
+        'b2_p2' => 'The ÖSD B2 exam has two modules: a <strong>written module</strong> (Lesen, Hören, Schreiben) and an <strong>oral module</strong> (Sprechen). You can take them together or separately, and each one is certified on its own.',
+        'b2_p3' => 'Prepare in our <a href=":b2">German B2 course</a>: practice in all four skills, mock exams, then registration for the official ÖSD B2 exam.',
     ],
 
     'intro' => [

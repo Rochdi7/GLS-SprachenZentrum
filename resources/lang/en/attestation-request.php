@@ -2,6 +2,7 @@
 
 return [
     'page_title'        => 'Request a participation attestation | GLS Sprachenzentrum',
+    'meta_description' => 'Request your GLS course participation attestation online: our team validates your request and sends you the attestation by email.',
     'eyebrow'           => 'Online request',
     'heading'           => 'Request your',
     'heading_accent'    => 'participation attestation',

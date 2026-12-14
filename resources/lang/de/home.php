@@ -9,8 +9,8 @@ return [
     // 🔵 HERO SECTION
     // ========================
     'hero' => [
-        'title' => 'Ihr erster Schritt',
-        'title2' => 'Richtung Deutschland',
+        'title' => 'Deutsch lernen in Marokko',
+        'title2' => 'Ihr erster Schritt Richtung Deutschland',
 
         'subtitle_ar' => 'خطوتك الأولى نحو ألمانيا',
         'badge1' => 'Jawohl',
@@ -31,12 +31,12 @@ return [
     ],
 
     'site_heading' => [
-        'rabat'      => 'Deutschkurs Rabat – Campus GLS',
-        'kenitra'    => 'Sprachzentrum Kénitra – GLS',
-        'marrakech'  => 'Deutschschule Marrakesch – GLS',
-        'sale'       => 'Deutsch lernen in Salé – GLS',
-        'agadir'     => 'Deutschkurs Agadir – GLS',
-        'casablanca' => 'Deutschschule Casablanca – GLS',
+        'rabat'      => 'Deutschkurs in Rabat – GLS',
+        'kenitra'    => 'Deutschkurs in Kénitra – GLS',
+        'marrakech'  => 'Deutschkurs in Marrakesch – GLS',
+        'sale'       => 'Deutschkurs in Salé – GLS',
+        'agadir'     => 'Deutschkurs in Agadir – GLS',
+        'casablanca' => 'Deutschkurs in Casablanca – GLS',
     ],
 
     'site_image_alt' => [

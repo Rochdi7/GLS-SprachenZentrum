@@ -246,7 +246,7 @@
                     <h3 class="gls-path-card-title">{!! __('niveaux/a1.path_1_title') !!}</h3>
                     <div class="gls-path-text">{!! __('niveaux/a1.path_1_text') !!}</div>
                     <div class="gls-path-spacer"></div>
-                    <a href="/courses" class="gls-path-button w-button">{{ __('niveaux/a1.path_1_btn') }}</a>
+                    <a href="{{ LaravelLocalization::localizeUrl(route('front.intensive-courses')) }}" class="gls-path-button w-button">{{ __('niveaux/a1.path_1_btn') }}</a>
                 </div>
 
                 <!-- CARD 2 -->

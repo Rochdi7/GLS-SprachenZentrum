@@ -2,7 +2,8 @@
 
 return [
 
-    'title' => 'Datenschutzrichtlinie',
+    'title' => 'Datenschutzrichtlinie | GLS Sprachenzentrum',
+    'meta_description' => 'Diese Seite erklärt, wie das GLS Sprachenzentrum Ihre personenbezogenen Daten erhebt, verwendet und schützt, wenn Sie unsere Website und Dienste nutzen.',
 
     'hero' => [
         'title' => 'Datenschutzrichtlinie',

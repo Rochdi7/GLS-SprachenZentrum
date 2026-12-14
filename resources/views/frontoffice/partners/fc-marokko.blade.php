@@ -1,6 +1,7 @@
 @extends('frontoffice.layouts.app')
 
 @section('title', __('partners/fc_marokko.meta.title'))
+@section('meta_description', seo_trans('partners/fc_marokko.meta.description'))
 
 @push('styles')
     <link rel="stylesheet" href="{{ asset('assets/css/frontoffice/partners/fc-marokko.css') }}">

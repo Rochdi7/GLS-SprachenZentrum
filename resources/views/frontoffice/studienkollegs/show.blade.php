@@ -1,7 +1,8 @@
 @extends('frontoffice.layouts.app')
 
-@section('title', $studienkolleg->meta_title ?? seo_trans('studienkollegs.show.title', $studienkolleg->name . ' | Studienkolleg in Germany', ['name' => $studienkolleg->name, 'city' => $studienkolleg->city]))
-@section('meta_description', $studienkolleg->meta_description ?? seo_trans('studienkollegs.show.description', '', ['name' => $studienkolleg->name, 'city' => $studienkolleg->city]))
+{{-- DB meta_title/meta_description are written in English: use them on /en only; other locales use the localized lang-file pattern. --}}
+@section('title', (app()->getLocale() === 'en' && filled($studienkolleg->meta_title)) ? $studienkolleg->meta_title : seo_trans('studienkollegs.show.title', $studienkolleg->name . ' | Studienkolleg in Germany', ['name' => $studienkolleg->name, 'city' => $studienkolleg->city]))
+@section('meta_description', (app()->getLocale() === 'en' && filled($studienkolleg->meta_description)) ? $studienkolleg->meta_description : seo_trans('studienkollegs.show.description', '', ['name' => $studienkolleg->name, 'city' => $studienkolleg->city]))
 
 <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
 <link rel="stylesheet" href="{{ asset('assets/css/frontoffice/studienkollegs/studienkolleg-show.css') }}">

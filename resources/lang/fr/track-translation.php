@@ -2,6 +2,7 @@
 
 return [
     'page_title'        => 'Suivi de mes traductions — GLS Sprachenzentrum',
+    'meta_description' => 'Suivez l’avancement de vos traductions Maroc – Allemagne avec GLS : entrez votre numéro de CIN pour voir l’état de votre commande, du dépôt à la remise.',
     'eyebrow'           => 'Portail étudiant',
     'heading'           => 'Suivez vos',
     'heading_accent'    => 'traductions Maroc – Allemagne',

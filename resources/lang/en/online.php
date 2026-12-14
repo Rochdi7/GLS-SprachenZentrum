@@ -8,7 +8,8 @@ return [
     |--------------------------------------------------------------------------
     */
     'meta' => [
-        'title' => 'Online German courses – GLS Sprachenzentrum',
+        'title' => 'Online German Courses – Learn German Online (A1–C1) | GLS',
+        'description' => 'Learn German online with GLS: live online German courses in groups, from A1 to C1, with morning, midday, afternoon and evening schedules, anywhere in Morocco.',
     ],
 
     'buttons' => [

@@ -2,12 +2,13 @@
 
 return [
     'meta' => [
-        'title' => 'امتحان Goethe – GLS Sprachenzentrum المغرب',
+        'title' => 'التحضير لامتحان Goethe في المغرب | GLS Sprachenzentrum',
+        'description' => 'استعد لامتحان Goethe في المغرب مع GLS: دورات اللغة الألمانية من A1 إلى C1، امتحانات تجريبية، ومساعدة في التسجيل في امتحان Goethe الرسمي.',
     ],
 
     'hero' => [
         'subtitle' => 'امتحان Goethe في المغرب',
-        'title' => 'شهادة Goethe الألمانية لدى GLS',
+        'title' => 'التحضير لامتحان Goethe في المغرب',
         'alt' => 'امتحان Goethe GLS المغرب',
     ],
 

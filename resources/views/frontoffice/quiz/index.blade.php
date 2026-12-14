@@ -1,6 +1,7 @@
 @extends('frontoffice.layouts.app')
 
-@section('title', $quiz['title'] ?? 'Quiz')
+@section('title', seo_trans('quiz/level_test.meta.quiz_title', $quiz['title'] ?? 'Quiz', ['level' => $quizLevel ?? 'A1']))
+@section('meta_description', seo_trans('quiz/level_test.meta.quiz_description', '', ['level' => $quizLevel ?? 'A1']))
 
 <link rel="stylesheet" href="{{ asset('assets/css/frontoffice/quiz/quiz.css') }}">
 

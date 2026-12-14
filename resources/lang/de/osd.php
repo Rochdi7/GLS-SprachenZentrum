@@ -3,13 +3,27 @@
 return [
 
     'meta' => [
-        'title' => 'ÖSD-Prüfung – GLS Sprachenzentrum Marokko',
+        'title' => 'ÖSD-Prüfung B1 & B2 in Marokko – Vorbereitung | GLS',
+        'description' => 'ÖSD-Prüfung in Marokko: Vorbereitung auf ÖSD A1 bis B2 bei GLS – Training für Lesen, Hören, Schreiben und Sprechen, Probeprüfungen und Anmeldung zur offiziellen Prüfung.',
     ],
 
     'hero' => [
         'subtitle' => 'ÖSD-Prüfung in Marokko',
-        'title' => 'Deutsche ÖSD-Zertifizierung bei GLS',
+        'title' => 'ÖSD-Prüfung in Marokko – Vorbereitung und Zertifikat',
         'alt' => 'ÖSD-Prüfung GLS Marokko',
+    ],
+
+    // ÖSD B1 / B2 sections (facts: osd.at — B1 four modules, B2 written + oral module).
+    // GLS wording limited to what the site states: preparation + registration to the official exam.
+    'b1b2' => [
+        'b1_title' => 'ÖSD-Prüfung B1 (ÖSD Zertifikat B1)',
+        'b1_p1' => 'Das <strong>ÖSD Zertifikat B1</strong> bestätigt, dass Sie sich im Alltag selbstständig auf Deutsch verständigen: Gesprächen in den Hauptpunkten folgen, über Erfahrungen berichten, eine strukturierte Nachricht schreiben. B1 ist meist das Niveau, das für eine <strong>Ausbildung</strong> in Deutschland verlangt wird.',
+        'b1_p2' => 'Die Prüfung besteht aus vier Modulen: <strong>Lesen</strong>, <strong>Hören</strong>, <strong>Schreiben</strong> und <strong>Sprechen</strong>. Jedes Modul wird einzeln bewertet – ein nicht bestandenes Modul können Sie allein wiederholen.',
+        'b1_p3' => 'Bei GLS bereiten Sie sich im <a href=":b1">Deutschkurs B1</a> darauf vor. Nach der internen GLS-Prüfung melden wir Sie zur offiziellen ÖSD-Prüfung B1 an.',
+        'b2_title' => 'ÖSD-Prüfung B2 (ÖSD Zertifikat B2)',
+        'b2_p1' => 'Das <strong>ÖSD Zertifikat B2</strong> steht für fortgeschrittene Deutschkenntnisse: einer Diskussion mit Argumenten folgen, komplexe Texte verstehen, eine differenzierte Stellungnahme schreiben. Dieses Niveau wird häufig für ein <a href=":studienkolleg">Studienkolleg</a> und für die Anerkennung vieler Berufe in Deutschland verlangt.',
+        'b2_p2' => 'Die ÖSD-Prüfung B2 hat zwei Module: ein <strong>schriftliches Modul</strong> (Lesen, Hören, Schreiben) und ein <strong>mündliches Modul</strong> (Sprechen). Sie können beide zusammen oder getrennt ablegen; jedes Modul wird einzeln zertifiziert.',
+        'b2_p3' => 'Vorbereitung im <a href=":b2">Deutschkurs B2</a>: Training aller vier Fertigkeiten, Probeprüfungen und anschließend die Anmeldung zur offiziellen ÖSD-Prüfung B2.',
     ],
 
     'intro' => [

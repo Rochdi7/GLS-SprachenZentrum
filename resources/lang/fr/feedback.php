@@ -3,6 +3,7 @@
 return [
     // Form page
     'page_title'      => 'Votre avis | GLS Sprachenzentrum',
+    'meta_description' => 'Étudiant GLS ? Partagez votre avis sur les cours et l’accueil dans nos centres : vos retours nous aident à améliorer nos cours d’allemand.',
     'eyebrow'         => 'Espace étudiants GLS',
     'heading'         => 'Partagez votre',
     'heading_accent'  => 'avis',

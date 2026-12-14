@@ -2,12 +2,13 @@
 
 return [
     'meta' => [
-        'title' => 'Goethe Exam – GLS Sprachenzentrum Morocco',
+        'title' => 'Goethe Exam Preparation in Morocco (A1–C1) | GLS',
+        'description' => 'Prepare for the Goethe-Zertifikat in Morocco with GLS: German courses A1 to C1, mock exams and help registering for the official Goethe exam.',
     ],
 
     'hero' => [
         'subtitle' => 'Goethe Exam in Morocco',
-        'title' => 'German Goethe Certification at GLS',
+        'title' => 'Goethe exam preparation in Morocco',
         'alt' => 'Goethe Exam GLS Morocco',
     ],
 

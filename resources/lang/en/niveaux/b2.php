@@ -10,12 +10,13 @@ return [
     // ------------------------------
     // HERO
     // ------------------------------
-    'title' => 'German Course B2 – GLS',
+    'title' => 'German B2 Course in Morocco | GLS Sprachenzentrum',
+    'meta_description' => 'German B2 course in Morocco: the level often required for a Studienkolleg or work in Germany. Prepare with GLS for the ÖSD or Goethe B2 exam.',
     'hero_alt' => 'German Course B2 GLS',
     'subtitle' => 'German Course B2 – GLS',
 
-    'title_main' => 'Reach German Level B2',
-    'title_secondary' => 'Learn German at Level B2',
+    'title_main' => 'German B2 course – upper-intermediate level',
+    'title_secondary' => '',
 
     'paragraph' => "
         Level B2 allows you to understand and communicate with ease

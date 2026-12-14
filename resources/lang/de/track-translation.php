@@ -2,6 +2,7 @@
 
 return [
     'page_title'        => 'Übersetzungen verfolgen — GLS Sprachenzentrum',
+    'meta_description' => 'Verfolgen Sie Ihre Übersetzungen Marokko – Deutschland bei GLS: Geben Sie Ihre CIN-Nummer ein und sehen Sie den Stand Ihrer Bestellung.',
     'eyebrow'           => 'Studentenportal',
     'heading'           => 'Verfolgen Sie Ihre',
     'heading_accent'    => 'Übersetzungen Marokko – Deutschland',

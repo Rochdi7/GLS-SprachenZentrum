@@ -4,6 +4,7 @@ return [
 
     'meta' => [
         'title' => 'FC Marokko – Official Partner | GLS Sprachenzentrum',
+        'description' => 'GLS Sprachenzentrum and FC Marokko: an official partnership bringing together the German language, sport and young people in Morocco.',
     ],
 
     'hero' => [

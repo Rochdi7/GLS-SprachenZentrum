@@ -3,7 +3,8 @@
 return [
 
     'meta' => [
-        'title' => 'Über uns | GLS Sprachenzentrum',
+        'title' => 'Über GLS – Deutschschule in Marokko',
+        'description' => 'GLS Sprachenzentrum ist eine Deutschschule in Marokko mit Zentren in Casablanca, Rabat, Marrakesch, Kénitra, Salé und Agadir sowie Online-Kursen.',
     ],
 
     'hero' => [

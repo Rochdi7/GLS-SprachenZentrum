@@ -57,15 +57,19 @@ main{display:block}
 .hero-title{font-size:clamp(2.4rem,6vw,5rem)}
 .badge{font-size:1.2rem;padding:.45rem 1.2rem;transform:scale(.9)}
 }
-@media (max-width:600px){
-.hero{min-height:100svh;padding-top:1.2rem;padding-bottom:6.5rem;margin:0}
-.hero__bg{background-size:250%;background-position:50% 50%;transform:none}
-}
+/* Phones: mirrors "HERO MOBILE LAYOUT" in home/hero.css (stacked grid) */
 @media (max-width:767px){
-.hero{justify-content:flex-start}
-.hero__inner{position:absolute;left:0;right:0;top:calc(env(safe-area-inset-top,0px) + 88px);padding:0 18px;z-index:5;max-width:1100px;margin:0 auto}
-.hero .hero-title{margin:0;line-height:1.05;font-size:clamp(30px,7.2vw,44px);text-wrap:balance}
+.hero{--hero-zoom:1.7;display:grid;grid-template-columns:1fr 1fr;grid-template-areas:"b1 b3" "in in" "b2 b4";align-content:start;align-items:center;column-gap:12px;row-gap:14px;min-height:0;margin:0;padding:20px 16px;padding-bottom:calc(var(--hero-zoom)*75vw*.77 + 12px)}
+.hero__bg{background-color:#141416;background-size:calc(var(--hero-zoom)*100%) auto;background-position:50% 100%;transform:none}
+.hero__inner{grid-area:in;position:relative;width:100%;max-width:none;padding:0;margin:0}
+.hero .hero-title{margin:0;padding:0}
+.hero .badge{position:relative;inset:auto;transform:none;font-size:.85rem;padding:.4rem .9rem}
+.hero .b-blue{grid-area:b1;justify-self:start}
+.hero .b-orange{grid-area:b3;justify-self:end}
+.hero .b-green{grid-area:b2;justify-self:start;margin-left:10%}
+.hero .b-violet{grid-area:b4;justify-self:end;margin-right:6%}
 }
+@media (max-width:600px){.hero{--hero-zoom:2.3}}
 
 /* Burger visible before main CSS loads (Bootstrap utility classes deferred) */
 .menu-toggle.d-flex{display:flex}

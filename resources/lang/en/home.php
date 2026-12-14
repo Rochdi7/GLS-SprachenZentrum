@@ -3,14 +3,14 @@
 return [
 
     'meta_title' => 'Learn German in Morocco | German Courses at GLS',
-    'meta_description' => 'German language center in Morocco: intensive A1–C1 courses, Goethe exam prep and certifications. Six centers including Rabat and Casablanca.',
+    'meta_description' => 'GLS Sprachenzentrum: German courses from A1 to C1 in Casablanca, Rabat, Marrakech, Kénitra, Salé, Agadir and online, with ÖSD and Goethe exam preparation.',
 
     // ========================
     // 🔵 HERO SECTION
     // ========================
     'hero' => [
-        'title' => 'Your first step',
-        'title2' => 'towards Germany',
+        'title' => 'Learn German in Morocco',
+        'title2' => 'Your first step towards Germany',
         'subtitle_ar' => 'خطوتك الأولى نحو ألمانيا',
         'badge1' => 'Jawohl',
         'badge2' => 'Wunderbar',
@@ -22,19 +22,19 @@ return [
     // 🟢 INTRO SECTION
     // ========================
     'site_heading' => [
-        'rabat'      => 'German course Rabat – GLS campus',
-        'kenitra'    => 'GLS language center Kénitra',
-        'marrakech'  => 'German school Marrakech – GLS',
-        'sale'       => 'Learn German in Salé – GLS',
-        'agadir'     => 'German course Agadir – GLS',
-        'casablanca' => 'German school Casablanca – GLS',
+        'rabat'      => 'German courses in Rabat – GLS',
+        'kenitra'    => 'German courses in Kénitra – GLS',
+        'marrakech'  => 'German courses in Marrakech – GLS',
+        'sale'       => 'German courses in Salé – GLS',
+        'agadir'     => 'German courses in Agadir – GLS',
+        'casablanca' => 'German school in Casablanca – GLS',
     ],
 
     'intro' => [
         'logo_alt' => 'GLS Sprachenzentrum logo',
         'tagline' => 'Learn German at GLS',
         'heading' => 'Learn. Connect. Discover.',
-        'description' => 'Our goal is to support our students through an immersive and motivating language experience.',
+        'description' => 'GLS Sprachenzentrum is a German language school with centres in Casablanca, Rabat, Marrakech, Kénitra, Salé and Agadir, and online. Our goal is to support our students through an immersive and motivating language experience.',
         'button' => 'View our courses',
     ],
 

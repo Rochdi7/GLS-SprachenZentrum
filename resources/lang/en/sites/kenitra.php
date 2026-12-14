@@ -4,9 +4,14 @@ return [
     // -------------------------
     // HERO SECTION
     // -------------------------
+    'meta' => [
+        'title' => 'German Courses in Kénitra – GLS German Language School',
+        'description' => 'GLS Sprachenzentrum Kénitra: German courses from A1 to C1, groups from morning to evening, ÖSD and Goethe exam preparation. Address, schedules and registration.',
+    ],
+
     'hero' => [
         'subtitle' => 'Learn German in the heart of Kénitra',
-        'title' => 'GLS Sprachenzentrum – Kénitra Center',
+        'title' => 'German courses in Kénitra – GLS Sprachenzentrum',
     ],
 
     // -------------------------

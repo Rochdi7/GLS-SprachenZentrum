@@ -10,12 +10,13 @@ return [
     // ------------------------------
     // HERO
     // ------------------------------
-    'title' => 'German Course A1 – GLS',
+    'title' => 'German A1 Course for Beginners in Morocco | GLS',
+    'meta_description' => 'German A1 course for beginners in Morocco: learn the basics of German in small steps with GLS, in one of our 6 centres or online. Groups from morning to evening.',
     'hero_alt' => 'German Course A1 GLS',
     'subtitle' => 'German Course A1 – GLS',
 
-    'title_main' => 'Learn German Level A1',
-    'title_secondary' => 'Learn German at Level A1',
+    'title_main' => 'German A1 course – beginner level',
+    'title_secondary' => '',
 
     'paragraph' => '
         Are you a complete beginner in German? Then level A1 is the first step to learn the essential basics.

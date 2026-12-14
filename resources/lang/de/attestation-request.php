@@ -2,6 +2,7 @@
 
 return [
     'page_title'        => 'Teilnahmebescheinigung anfordern | GLS Sprachenzentrum',
+    'meta_description' => 'Fordern Sie Ihre Teilnahmebescheinigung für GLS-Kurse online an: Unser Team prüft Ihre Anfrage und sendet Ihnen die Bescheinigung per E-Mail.',
     'eyebrow'           => 'Online-Anfrage',
     'heading'           => 'Fordern Sie Ihre',
     'heading_accent'    => 'Teilnahmebescheinigung an',

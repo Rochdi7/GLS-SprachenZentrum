@@ -5,7 +5,8 @@ return [
 
     'registration_fee' => 'Anmeldegebühr: <strong>500 DH</strong> (einmalig bei der ersten Anmeldung zu zahlen).',
 
-    'meta_title' => 'Deutschkurs-Preise – GLS Sprachenzentrum',
+    'meta_title' => 'Deutschkurs-Preise in Marokko | GLS Sprachenzentrum',
+    'meta_description' => 'Preise der Deutschkurse bei GLS in Marokko: 1.300 bis 1.400 DH pro Monat in unseren Zentren, 1.000 DH pro Monat online, plus einmalig 500 DH Anmeldegebühr.',
 
     'hero' => [
         'subtitle' => 'Investieren Sie in Ihre Zukunft in Deutschland',

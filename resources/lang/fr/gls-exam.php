@@ -4,6 +4,7 @@ return [
 
     'meta' => [
         'title' => 'Examen GLS | Bientôt Disponible',
+        'description' => 'L’examen GLS arrive bientôt au Maroc. Découvrez ce qui change et préparez-vous dès maintenant avec les cours d’allemand GLS, du A1 au C1.',
     ],
 
     'hero' => [

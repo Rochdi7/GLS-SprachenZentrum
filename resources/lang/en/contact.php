@@ -4,6 +4,7 @@ return [
 
     'meta' => [
         'title' => 'Contact | GLS Sprachenzentrum',
+        'description' => 'Contact GLS Sprachenzentrum: phone, WhatsApp and address of our German language centres in Casablanca, Rabat, Marrakech, Kénitra, Salé and Agadir.',
     ],
 
     'hero' => [

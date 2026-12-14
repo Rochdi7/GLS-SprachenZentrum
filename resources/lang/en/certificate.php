@@ -2,6 +2,7 @@
 
 return [
     'page_title' => 'Certificate Verification',
+    'meta_description' => 'Check online that a GLS Sprachenzentrum certificate is genuine: enter the certificate number to display its details.',
     'heading' => 'Verify a GLS Certificate',
     'subheading' => 'Enter the certificate number to verify its authenticity.',
     'form_label' => 'Certificate number',

@@ -3,6 +3,7 @@
 return [
     // Form page
     'page_title'      => 'رأيك | GLS Sprachenzentrum',
+    'meta_description' => 'هل أنت من طلبة GLS؟ شاركنا رأيك في الدروس والاستقبال في مراكزنا، فملاحظاتك تساعدنا على تحسين دورات اللغة الألمانية.',
     'eyebrow'         => 'فضاء طلبة GLS',
     'heading'         => 'شاركنا',
     'heading_accent'  => 'رأيك',

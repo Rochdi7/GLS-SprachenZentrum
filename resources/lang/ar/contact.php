@@ -4,6 +4,7 @@ return [
 
     'meta' => [
         'title' => 'اتصل بنا | GLS Sprachenzentrum',
+        'description' => 'تواصل مع GLS Sprachenzentrum: الهاتف وواتساب وعناوين مراكزنا لتعليم اللغة الألمانية في الدار البيضاء والرباط ومراكش والقنيطرة وسلا وأكادير.',
     ],
 
     'hero' => [

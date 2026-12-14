@@ -4,9 +4,14 @@ return [
     // ===========================
     // HERO SECTION
     // ===========================
+    'meta' => [
+        'title' => 'German Courses in Salé – GLS German Language School',
+        'description' => 'GLS Sprachenzentrum Salé: German courses from A1 to C1, groups from morning to evening, ÖSD and Goethe exam preparation. Address, schedules and registration.',
+    ],
+
     'hero' => [
         'subtitle' => 'Learn German in the Heart of Salé',
-        'title' => 'GLS Sprachenzentrum – Salé Center',
+        'title' => 'German courses in Salé – GLS Sprachenzentrum',
     ],
 
     // ===========================

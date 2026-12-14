@@ -7,7 +7,8 @@ return [
     | PAGE TITLE
     |--------------------------------------------------------------------------
     */
-    'title' => 'Terms and Conditions',
+    'title' => 'Terms and Conditions | GLS Sprachenzentrum',
+    'meta_description' => 'Terms and conditions of GLS Sprachenzentrum for registrations and German courses in our centres and online in Morocco.',
 
     /*
     |--------------------------------------------------------------------------

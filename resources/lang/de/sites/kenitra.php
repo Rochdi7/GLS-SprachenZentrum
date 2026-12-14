@@ -4,9 +4,14 @@ return [
     // -------------------------
     // HERO SECTION
     // -------------------------
+    'meta' => [
+        'title' => 'Deutschkurs in Kénitra – A1 bis C1 | GLS Sprachenzentrum',
+        'description' => 'GLS Sprachenzentrum Kénitra: Deutschkurse von A1 bis C1, Gruppen vom Morgen bis zum Abend, Vorbereitung auf ÖSD und Goethe. Adresse, Kurszeiten und Anmeldung.',
+    ],
+
     'hero' => [
         'subtitle' => 'Deutsch lernen im Herzen von Kénitra',
-        'title' => 'GLS Sprachenzentrum – Zentrum Kénitra',
+        'title' => 'Deutschkurse in Kénitra – GLS Sprachenzentrum',
     ],
 
     // -------------------------

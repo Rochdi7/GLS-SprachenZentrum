@@ -4,9 +4,14 @@ return [
     // -------------------------
     // HERO SECTION
     // -------------------------
+    'meta' => [
+        'title' => 'German Courses in Agadir – GLS German Language School',
+        'description' => 'GLS Sprachenzentrum Agadir: German courses from A1 to C1, groups from morning to evening, ÖSD and Goethe exam preparation. Address, schedules and registration.',
+    ],
+
     'hero' => [
         'subtitle' => 'Learn German in the heart of Agadir',
-        'title' => 'GLS Sprachenzentrum – Agadir Center',
+        'title' => 'German courses in Agadir – GLS Sprachenzentrum',
     ],
 
     // -------------------------

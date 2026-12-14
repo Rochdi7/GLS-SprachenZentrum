@@ -2,7 +2,8 @@
 
 return [
 
-    'meta_title' => 'Intensive Deutschkurse – A1 bis C1 | GLS Sprachenzentrum',
+    'meta_title' => 'Deutsch-Intensivkurse in Marokko – A1 bis C1 | GLS',
+    'meta_description' => 'Deutsch-Intensivkurse in Marokko von A1 bis C1: Gruppen von Montag bis Freitag in 6 GLS-Zentren, Vorbereitung auf ÖSD und Goethe. Online-Anmeldung.',
 
     'hero' => [
         'subtitle' => 'Intensive Deutschkurse von Niveau A1 bis C1',

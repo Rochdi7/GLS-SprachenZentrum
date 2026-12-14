@@ -4,6 +4,7 @@ return [
 
     'meta' => [
         'title' => 'GLS-Prüfung | Demnächst verfügbar',
+        'description' => 'Die GLS-Prüfung kommt bald nach Marokko. Erfahren Sie, was sich ändert, und bereiten Sie sich schon jetzt mit den GLS-Deutschkursen von A1 bis C1 vor.',
     ],
 
     'hero' => [

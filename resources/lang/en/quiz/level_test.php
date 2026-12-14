@@ -2,7 +2,10 @@
 
 return [
     'meta' => [
-        'title' => 'German Level Test | GLS Sprachenzentrum',
+        'quiz_title' => 'German level test :level – questions | GLS',
+        'quiz_description' => 'Answer the GLS German level test :level questions and find out your level, from A1 to C1. Free online test with an instant result.',
+        'title' => 'Free German Level Test Online (A1–C1) | GLS',
+        'description' => 'Free online German level test: answer short quizzes from A1 to C1 to find your German level, then choose the right GLS course.',
     ],
 
     'hero' => [

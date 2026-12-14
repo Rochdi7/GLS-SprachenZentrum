@@ -2,6 +2,8 @@
 
 return [
     'meta' => [
+        'quiz_title' => 'Test de niveau d’allemand :level – questions | GLS',
+        'quiz_description' => 'Répondez aux questions du test de niveau d’allemand :level de GLS et découvrez votre niveau, du A1 au C1. Test gratuit en ligne, résultat immédiat.',
         'title' => 'Test de niveau d’allemand gratuit en ligne (A1–C1) | GLS',
         'description' => 'Évaluez votre niveau d’allemand gratuitement en ligne, du A1 au C1, et trouvez le cours GLS adapté. Résultat immédiat.',
     ],

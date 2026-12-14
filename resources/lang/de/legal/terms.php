@@ -2,7 +2,8 @@
 
 return [
 
-    'title' => 'Allgemeine Geschäftsbedingungen',
+    'title' => 'Allgemeine Geschäftsbedingungen | GLS Sprachenzentrum',
+    'meta_description' => 'Allgemeine Geschäftsbedingungen des GLS Sprachenzentrums für Anmeldungen und Deutschkurse in unseren Zentren und online in Marokko.',
 
     'hero' => [
         'title' => 'Allgemeine Geschäftsbedingungen',

@@ -4,9 +4,14 @@ return [
     // -------------------------
     // HERO SECTION
     // -------------------------
+    'meta' => [
+        'title' => 'German School in Casablanca – German Courses | GLS',
+        'description' => 'GLS Sprachenzentrum Casablanca: German courses from A1 to C1, groups from morning to evening, ÖSD and Goethe exam preparation. Address, schedules and registration.',
+    ],
+
     'hero' => [
         'subtitle' => 'Learn German in the heart of Casablanca',
-        'title' => 'GLS Sprachenzentrum – Casablanca Center',
+        'title' => 'German courses in Casablanca – GLS Sprachenzentrum',
     ],
 
     // -------------------------

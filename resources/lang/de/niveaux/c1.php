@@ -1,12 +1,13 @@
 <?php
 
 return [
-    'title' => 'Deutschkurs C1 – GLS',
+    'title' => 'Deutschkurs C1 in Marokko | GLS Sprachenzentrum',
+    'meta_description' => 'Deutschkurs C1 in Marokko: sicheres, präzises Deutsch für Studium und Beruf in Deutschland. Gruppen in den GLS-Zentren und online.',
     'hero_alt' => 'Deutschkurs C1 GLS',
     'subtitle' => 'Deutschkurs C1 – GLS',
 
-    'title_main' => 'Deutsch Niveau C1 erreichen',
-    'title_secondary' => 'Deutsch lernen auf Niveau C1',
+    'title_main' => 'Deutschkurs C1 – fortgeschrittene Sprachkenntnisse',
+    'title_secondary' => '',
 
     'paragraph' => "
         Niveau C1 steht für die fortgeschrittene Beherrschung des Deutschen: Sie verstehen anspruchsvolle Texte,

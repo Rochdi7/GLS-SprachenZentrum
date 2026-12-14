@@ -3,7 +3,8 @@
 return [
 
     'meta' => [
-        'title' => 'FAQ – Häufig gestellte Fragen',
+        'title' => 'FAQ – Deutschkurse bei GLS in Marokko',
+        'description' => 'Antworten auf häufige Fragen zu den Deutschkursen von GLS in Marokko: Niveaus, Kurszeiten, Preise, Anmeldung, Online-Kurse sowie ÖSD- und Goethe-Prüfungen.',
     ],
 
     'hero' => [

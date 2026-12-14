@@ -10,12 +10,13 @@ return [
     // ------------------------------
     // HERO
     // ------------------------------
-    'title' => 'German Course A2 – GLS',
+    'title' => 'German A2 Course in Morocco | GLS Sprachenzentrum',
+    'meta_description' => 'German A2 course in Morocco: strengthen your basics, speak about everyday topics and prepare for B1 with GLS, in our 6 centres or online.',
     'hero_alt' => 'German Course A2 GLS',
     'subtitle' => 'German Course A2 – GLS',
 
-    'title_main' => 'Advance to German Level A2',
-    'title_secondary' => 'Learn German at Level A2',
+    'title_main' => 'German A2 course – build your foundations',
+    'title_secondary' => '',
 
     'paragraph' => "
         Level A2 allows you to expand your foundation and begin to communicate

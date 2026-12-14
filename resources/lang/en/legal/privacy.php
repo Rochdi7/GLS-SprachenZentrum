@@ -2,7 +2,8 @@
 
 return [
 
-    'title' => 'Privacy Policy',
+    'title' => 'Privacy Policy | GLS Sprachenzentrum',
+    'meta_description' => 'This page explains how GLS Sprachenzentrum collects, uses and protects your personal data when you use our website and services.',
 
     'hero' => [
         'title' => 'Privacy Policy',

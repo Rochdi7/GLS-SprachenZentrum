@@ -1,12 +1,13 @@
 <?php
 
 return [
-    'title' => 'Deutschkurs B1 – GLS',
+    'title' => 'Deutschkurs B1 in Marokko | GLS Sprachenzentrum',
+    'meta_description' => 'Deutschkurs B1 in Marokko: das Niveau, das meist für eine Ausbildung in Deutschland verlangt wird. Vorbereitung bei GLS und danach ÖSD- oder Goethe-Prüfung B1.',
     'hero_alt' => 'Deutschkurs B1 GLS',
     'subtitle' => 'Deutschkurs B1 – GLS',
 
-    'title_main' => 'Deutsch Niveau B1 erreichen',
-    'title_secondary' => 'Deutsch lernen auf Niveau B1',
+    'title_main' => 'Deutschkurs B1 – Mittelstufe',
+    'title_secondary' => '',
 
     'paragraph' => "
         Niveau B1 markiert einen wesentlichen Meilenstein: Verständigung und Kommunikation über

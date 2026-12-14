@@ -14,6 +14,9 @@
         $parts = parse_url($url);
         parse_str($parts['query'] ?? '', $query);
         $kept = array_intersect_key($query, ['page' => true]);
+        if (($kept['page'] ?? null) === '1') {
+            unset($kept['page']); // ?page=1 is the list itself
+        }
         $base = strtok($url, '?');
 
         return $kept ? $base.'?'.http_build_query($kept) : $base;
@@ -22,6 +25,12 @@
     $ogImage = asset(ltrim(config('seo.og_image', '/assets/images/IMG_4399.avif'), '/'));
     $ogLocaleMap = ['fr' => 'fr_FR', 'en' => 'en_US', 'de' => 'de_DE', 'ar' => 'ar_MA'];
     $ogLocale = $ogLocaleMap[$locale] ?? 'fr_FR';
+    // A view can limit the language versions that really exist (e.g. a blog post translated in FR/EN only):
+    // @section('seo_locales', 'fr,en'). Default: every supported locale.
+    $seoLocalesRaw = trim($__env->yieldContent('seo_locales'));
+    $seoLocales = $seoLocalesRaw !== ''
+        ? array_values(array_filter(array_map('trim', explode(',', $seoLocalesRaw))))
+        : array_keys(LaravelLocalization::getSupportedLocales());
 @endphp
 
 <title>{{ $seoTitle }}</title>
@@ -31,6 +40,7 @@
 
 <link rel="canonical" href="{{ $canonicalUrl }}">
 @foreach (LaravelLocalization::getSupportedLocales() as $localeCode => $properties)
+    @continue(! in_array($localeCode, $seoLocales, true))
     <link rel="alternate" hreflang="{{ $localeCode }}"
         href="{{ $cleanSeoUrl(LaravelLocalization::getLocalizedURL($localeCode, null, [], true)) }}">
 @endforeach
@@ -45,7 +55,7 @@
 <meta property="og:url" content="{{ $canonicalUrl }}">
 <meta property="og:locale" content="{{ $ogLocale }}">
 @foreach (LaravelLocalization::getSupportedLocales() as $localeCode => $properties)
-    @if ($localeCode !== $locale)
+    @if ($localeCode !== $locale && in_array($localeCode, $seoLocales, true))
         <meta property="og:locale:alternate" content="{{ $ogLocaleMap[$localeCode] ?? $localeCode }}">
     @endif
 @endforeach

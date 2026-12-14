@@ -10,12 +10,13 @@ return [
     // ------------------------------
     // HERO
     // ------------------------------
-    'title' => 'German Course C1 – GLS',
+    'title' => 'German C1 Course in Morocco | GLS Sprachenzentrum',
+    'meta_description' => 'German C1 course in Morocco: fluent, precise German for university studies and professional life in Germany. Groups in GLS centres and online.',
     'hero_alt' => 'German Course C1 GLS',
     'subtitle' => 'German Course C1 – GLS',
 
-    'title_main' => 'Reach German Level C1',
-    'title_secondary' => 'Learn German at Level C1',
+    'title_main' => 'German C1 course – advanced level',
+    'title_secondary' => '',
 
     'paragraph' => "
         Level C1 marks advanced mastery of German: you understand demanding texts,

@@ -1,6 +1,7 @@
 @extends('frontoffice.layouts.app')
 
 @section('title', __('gls-exam.meta.title'))
+@section('meta_description', seo_trans('gls-exam.meta.description'))
 
 <link rel="stylesheet" href="{{ asset('assets/css/frontoffice/exam/gls.css') }}">
 

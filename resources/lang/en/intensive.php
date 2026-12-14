@@ -5,7 +5,8 @@ return [
     // =========================================================
     // META
     // =========================================================
-    'meta_title' => 'Intensive German Courses – A1 to C1 | GLS Sprachenzentrum',
+    'meta_title' => 'Intensive German Courses in Morocco – A1 to C1 | GLS',
+    'meta_description' => 'Intensive German courses in Morocco from A1 to C1: Monday to Friday groups in 6 GLS centres, with ÖSD and Goethe exam preparation. Register online.',
 
     // =========================================================
     // HERO SECTION

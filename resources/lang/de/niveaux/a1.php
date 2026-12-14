@@ -1,12 +1,13 @@
 <?php
 
 return [
-    'title' => 'Deutschkurs A1 – GLS',
+    'title' => 'Deutschkurs A1 für Anfänger in Marokko | GLS',
+    'meta_description' => 'Deutschkurs A1 für Anfänger in Marokko: Lernen Sie bei GLS die Grundlagen der deutschen Sprache – in einem unserer 6 Zentren oder online, morgens bis abends.',
     'hero_alt' => 'Deutschkurs A1 GLS',
     'subtitle' => 'Deutschkurs A1 – GLS',
 
-    'title_main' => 'Deutsch lernen Niveau A1',
-    'title_secondary' => 'Deutsch lernen auf Niveau A1',
+    'title_main' => 'Deutschkurs A1 – Deutsch für Anfänger',
+    'title_secondary' => '',
 
     'paragraph' => '
         Sie sind kompletter Anfänger in Deutsch? Dann ist Niveau A1 der erste Schritt, um die wesentlichen Grundlagen zu erlernen.

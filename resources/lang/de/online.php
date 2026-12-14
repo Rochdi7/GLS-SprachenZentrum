@@ -3,7 +3,8 @@
 return [
 
     'meta' => [
-        'title' => 'Online-Deutschkurse – GLS Sprachenzentrum',
+        'title' => 'Deutschkurs online – Deutsch online lernen (A1–C1) | GLS',
+        'description' => 'Deutsch online lernen mit GLS: Live-Deutschkurse in Gruppen von A1 bis C1, morgens, mittags, nachmittags oder abends – überall in Marokko.',
     ],
 
     'buttons' => [

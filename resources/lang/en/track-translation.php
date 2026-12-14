@@ -2,6 +2,7 @@
 
 return [
     'page_title'        => 'Track my translations — GLS Sprachenzentrum',
+    'meta_description' => 'Track your Morocco – Germany translations with GLS: enter your CIN number to see the status of your order, from submission to delivery.',
     'eyebrow'           => 'Student portal',
     'heading'           => 'Track your',
     'heading_accent'    => 'Morocco – Germany translations',

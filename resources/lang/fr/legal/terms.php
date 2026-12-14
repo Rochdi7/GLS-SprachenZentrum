@@ -7,7 +7,8 @@ return [
     | PAGE TITLE
     |--------------------------------------------------------------------------
     */
-    'title' => 'Conditions Générales',
+    'title' => 'Conditions Générales | GLS Sprachenzentrum',
+    'meta_description' => 'Conditions générales de GLS Sprachenzentrum applicables aux inscriptions et aux cours d’allemand, en centre et en ligne, au Maroc.',
 
     /*
     |--------------------------------------------------------------------------
