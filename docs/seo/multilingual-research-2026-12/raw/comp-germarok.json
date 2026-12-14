@@ -1,0 +1,99 @@
+{
+    "id": "comp-germarok",
+    "rows": [
+        {
+            "Keyword": "germarok casablanca",
+            "Position": "1",
+            "Search Volume": "880",
+            "Url": "https:\/\/germarok.ma\/",
+            "Traffic": "704",
+            "Keyword Difficulty": "19.00",
+            "Intents": "1,3"
+        },
+        {
+            "Keyword": "centre allemand",
+            "Position": "7",
+            "Search Volume": "590",
+            "Url": "https:\/\/germarok.ma\/",
+            "Traffic": "17",
+            "Keyword Difficulty": "44.00",
+            "Intents": "0"
+        },
+        {
+            "Keyword": "telc meknes",
+            "Position": "15",
+            "Search Volume": "2400",
+            "Url": "https:\/\/germarok.ma\/",
+            "Traffic": "7",
+            "Keyword Difficulty": "13.00",
+            "Intents": "1"
+        },
+        {
+            "Keyword": "academie allemand",
+            "Position": "10",
+            "Search Volume": "2900",
+            "Url": "https:\/\/germarok.ma\/",
+            "Traffic": "4",
+            "Keyword Difficulty": "16.00",
+            "Intents": "1,3"
+        },
+        {
+            "Keyword": "centre culturel allemand goethe institut",
+            "Position": "33",
+            "Search Volume": "590",
+            "Url": "https:\/\/germarok.ma\/",
+            "Traffic": "0",
+            "Keyword Difficulty": "25.00",
+            "Intents": "2"
+        },
+        {
+            "Keyword": "goethe institut casablanca",
+            "Position": "23",
+            "Search Volume": "480",
+            "Url": "https:\/\/germarok.ma\/",
+            "Traffic": "0",
+            "Keyword Difficulty": "29.00",
+            "Intents": "2,3"
+        },
+        {
+            "Keyword": "goethe casablanca",
+            "Position": "27",
+            "Search Volume": "480",
+            "Url": "https:\/\/germarok.ma\/",
+            "Traffic": "0",
+            "Keyword Difficulty": "30.00",
+            "Intents": "3"
+        },
+        {
+            "Keyword": "centre ösd marokko",
+            "Position": "26",
+            "Search Volume": "1000",
+            "Url": "https:\/\/germarok.ma\/",
+            "Traffic": "0",
+            "Keyword Difficulty": "30.00",
+            "Intents": "1,3"
+        }
+    ],
+    "units": 80,
+    "url": "https:\/\/www.semrush.com\/analytics\/organic\/positions\/?db=ma&display_limit=16&display_sort=traffic_desc&export_columns=keyword%2Cposition%2Cvolume%2Curl%2Ctraffic%2Ckeyword_difficulty%2Cintent&q=germarok.ma",
+    "retrieved_at": "2026-12-14T00:08:45+00:00",
+    "cached": false,
+    "data_freshness": "Semrush report retrieved at 2026-12-14 00:08 UTC. The exact update date of the underlying search-volume data was not available.",
+    "report": "resource_organic",
+    "params": {
+        "database": "ma",
+        "display_limit": 16,
+        "display_sort": "traffic_desc",
+        "export_columns": [
+            "keyword",
+            "position",
+            "volume",
+            "url",
+            "traffic",
+            "keyword_difficulty",
+            "intent"
+        ],
+        "target": "germarok.ma"
+    },
+    "no_data": false
+}

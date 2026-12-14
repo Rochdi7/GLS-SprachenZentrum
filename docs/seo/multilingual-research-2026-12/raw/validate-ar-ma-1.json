@@ -1,0 +1,160 @@
+{
+    "id": "validate-ar-ma-1",
+    "rows": [
+        {
+            "Keyword": "تعلم اللغة الالمانية",
+            "Search Volume": "720",
+            "CPC": "0.04",
+            "Competition": "0.19",
+            "Intent": "1",
+            "Keyword Difficulty Index": "53",
+            "Trends": "1.00,0.82,0.67,0.54,0.54,0.82,0.44,0.67,0.82,1.00,1.00,0.82"
+        },
+        {
+            "Keyword": "تعلم اللغة الألمانية",
+            "Search Volume": "720",
+            "CPC": "0.04",
+            "Competition": "0.19",
+            "Intent": "1",
+            "Keyword Difficulty Index": "53",
+            "Trends": "1.00,0.82,0.67,0.54,0.54,0.82,0.44,0.67,0.82,1.00,1.00,0.82"
+        },
+        {
+            "Keyword": "تعلم الالمانية",
+            "Search Volume": "260",
+            "CPC": "0.06",
+            "Competition": "0.13",
+            "Intent": "",
+            "Keyword Difficulty Index": "0",
+            "Trends": "0.67,0.54,0.67,0.44,0.44,0.54,0.44,0.54,0.82,1.00,0.82,0.67"
+        },
+        {
+            "Keyword": "تعلم الألمانية",
+            "Search Volume": "30",
+            "CPC": "0.03",
+            "Competition": "0.15",
+            "Intent": "",
+            "Keyword Difficulty Index": "0",
+            "Trends": "0.11,0.56,0.33,0.11,0.11,1.00,0.11,0.56,0.33,0.11,0.11,0.11"
+        },
+        {
+            "Keyword": "تعلم اللغة الالمانية في المغرب",
+            "Search Volume": "30",
+            "CPC": "0",
+            "Competition": "0.31",
+            "Intent": "",
+            "Keyword Difficulty Index": "0",
+            "Trends": "0.11,0.22,1.00,0.33,0.22,1.00,0.11,0.22,0.11,0.11,0.33,0.56"
+        },
+        {
+            "Keyword": "مركز تعليم اللغة الالمانية",
+            "Search Volume": "140",
+            "CPC": "0",
+            "Competition": "0.1",
+            "Intent": "",
+            "Keyword Difficulty Index": "0",
+            "Trends": "0.29,0.12,0.02,0.02,0.02,1.00,0.03,0.02,0.02,0.29,1.00,0.02"
+        },
+        {
+            "Keyword": "معهد اللغة الالمانية",
+            "Search Volume": "50",
+            "CPC": "0",
+            "Competition": "0.05",
+            "Intent": "",
+            "Keyword Difficulty Index": "0",
+            "Trends": "0.22,0.03,0.03,0.03,0.06,0.03,0.03,0.03,0.03,1.00,0.03,0.16"
+        },
+        {
+            "Keyword": "معهد غوته",
+            "Search Volume": "20",
+            "CPC": "0",
+            "Competition": "0.18",
+            "Intent": "",
+            "Keyword Difficulty Index": "0",
+            "Trends": "0.60,0.20,0.20,1.00,0.60,0.20,0.20,1.00,0.20,0.20,0.20,0.20"
+        },
+        {
+            "Keyword": "معهد جوته",
+            "Search Volume": "10",
+            "CPC": "0",
+            "Competition": "0.07",
+            "Intent": "",
+            "Keyword Difficulty Index": "0",
+            "Trends": "0.20,1.00,0.20,0.20,0.20,0.20,0.20,0.20,0.20,0.20,0.20,0.20"
+        },
+        {
+            "Keyword": "دروس اللغة الالمانية",
+            "Search Volume": "20",
+            "CPC": "0.05",
+            "Competition": "0.12",
+            "Intent": "",
+            "Keyword Difficulty Index": "0",
+            "Trends": "1.00,0.14,0.14,0.14,0.14,0.14,0.14,0.29,0.43,0.14,0.14,0.14"
+        },
+        {
+            "Keyword": "كورسات اللغة الالمانية",
+            "Search Volume": "30",
+            "CPC": "0.07",
+            "Competition": "0.24",
+            "Intent": "",
+            "Keyword Difficulty Index": "0",
+            "Trends": "0.14,0.14,0.14,0.14,1.00,0.43,0.57,0.14,0.43,0.29,0.14,0.71"
+        },
+        {
+            "Keyword": "تعلم الالمانية للمبتدئين",
+            "Search Volume": "20",
+            "CPC": "0.02",
+            "Competition": "0.34",
+            "Intent": "",
+            "Keyword Difficulty Index": "0",
+            "Trends": "1.00,0.20,0.80,0.20,0.20,0.20,0.20,0.80,0.20,0.20,0.20,0.20"
+        },
+        {
+            "Keyword": "اللغة الالمانية",
+            "Search Volume": "590",
+            "CPC": "0.09",
+            "Competition": "0.06",
+            "Intent": "1",
+            "Keyword Difficulty Index": "64",
+            "Trends": "1.00,0.67,0.55,0.55,0.55,0.67,0.55,0.67,0.67,0.36,0.44,0.36"
+        },
+        {
+            "Keyword": "اللغة الألمانية",
+            "Search Volume": "590",
+            "CPC": "0.09",
+            "Competition": "0.06",
+            "Intent": "1",
+            "Keyword Difficulty Index": "64",
+            "Trends": "1.00,0.67,0.55,0.55,0.55,0.67,0.55,0.67,0.67,0.36,0.44,0.36"
+        },
+        {
+            "Keyword": "امتحان اللغة الالمانية",
+            "Search Volume": "20",
+            "CPC": "0",
+            "Competition": "0.01",
+            "Intent": "",
+            "Keyword Difficulty Index": "0",
+            "Trends": "1.00,0.20,0.20,0.20,0.20,0.20,0.20,1.00,0.20,0.20,0.20,0.40"
+        }
+    ],
+    "units": 150,
+    "url": "https:\/\/www.semrush.com\/analytics\/keywordoverview\/?db=ma&export_columns=keyword%2Cvolume%2Ccpc%2Ccompetitive_density%2Cintent%2Ckeyword_difficulty%2Ctrend&q=%D8%AA%D8%B9%D9%84%D9%85+%D8%A7%D9%84%D9%84%D8%BA%D8%A9+%D8%A7%D9%84%D8%A7%D9%84%D9%85%D8%A7%D9%86%D9%8A%D8%A9%3B%D8%AA%D8%B9%D9%84%D9%85+%D8%A7%D9%84%D9%84%D8%BA%D8%A9+%D8%A7%D9%84%D8%A3%D9%84%D9%85%D8%A7%D9%86%D9%8A%D8%A9%3B%D8%AA%D8%B9%D9%84%D9%85+%D8%A7%D9%84%D8%A7%D9%84%D9%85%D8%A7%D9%86%D9%8A%D8%A9%3B%D8%AA%D8%B9%D9%84%D9%85+%D8%A7%D9%84%D8%A3%D9%84%D9%85%D8%A7%D9%86%D9%8A%D8%A9%3B%D8%AA%D8%B9%D9%84%D9%85+%D8%A7%D9%84%D9%84%D8%BA%D8%A9+%D8%A7%D9%84%D8%A7%D9%84%D9%85%D8%A7%D9%86%D9%8A%D8%A9+%D9%81%D9%8A+%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8%3B%D8%AA%D8%B9%D9%84%D9%85+%D8%A7%D9%84%D8%A7%D9%84%D9%85%D8%A7%D9%86%D9%8A%D8%A9+%D9%81%D9%8A+%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8%3B%D9%85%D8%AF%D8%B1%D8%B3%D8%A9+%D8%A7%D9%84%D9%84%D8%BA%D8%A9+%D8%A7%D9%84%D8%A7%D9%84%D9%85%D8%A7%D9%86%D9%8A%D8%A9%3B%D9%85%D8%AF%D8%B1%D8%B3%D8%A9+%D9%84%D8%AA%D8%B9%D9%84%D9%8A%D9%85+%D8%A7%D9%84%D9%84%D8%BA%D8%A9+%D8%A7%D9%84%D8%A7%D9%84%D9%85%D8%A7%D9%86%D9%8A%D8%A9%3B%D9%85%D8%B1%D9%83%D8%B2+%D8%A7%D9%84%D9%84%D8%BA%D8%A9+%D8%A7%D9%84%D8%A7%D9%84%D9%85%D8%A7%D9%86%D9%8A%D8%A9%3B%D9%85%D8%B1%D9%83%D8%B2+%D8%AA%D8%B9%D9%84%D9%8A%D9%85+%D8%A7%D9%84%D9%84%D8%BA%D8%A9+%D8%A7%D9%84%D8%A7%D9%84%D9%85%D8%A7%D9%86%D9%8A%D8%A9%3B%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%B2+%D8%A7%D9%84%D8%A7%D9%84%D9%85%D8%A7%D9%86%D9%8A%3B%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%B2+%D8%A7%D9%84%D8%A3%D9%84%D9%85%D8%A7%D9%86%D9%8A%3B%D9%85%D8%B9%D9%87%D8%AF+%D8%A7%D9%84%D9%84%D8%BA%D8%A9+%D8%A7%D9%84%D8%A7%D9%84%D9%85%D8%A7%D9%86%D9%8A%D8%A9%3B%D9%85%D8%B9%D9%87%D8%AF+%D8%BA%D9%88%D8%AA%D9%87%3B%D9%85%D8%B9%D9%87%D8%AF+%D8%AC%D9%88%D8%AA%D9%87%3B%D8%AF%D8%B1%D9%88%D8%B3+%D8%A7%D9%84%D9%84%D8%BA%D8%A9+%D8%A7%D9%84%D8%A7%D9%84%D9%85%D8%A7%D9%86%D9%8A%D8%A9%3B%D8%AF%D9%88%D8%B1%D8%A7%D8%AA+%D8%A7%D9%84%D9%84%D8%BA%D8%A9+%D8%A7%D9%84%D8%A7%D9%84%D9%85%D8%A7%D9%86%D9%8A%D8%A9%3B%D9%83%D9%88%D8%B1%D8%B3%D8%A7%D8%AA+%D8%A7%D9%84%D9%84%D8%BA%D8%A9+%D8%A7%D9%84%D8%A7%D9%84%D9%85%D8%A7%D9%86%D9%8A%D8%A9%3B%D8%A7%D9%84%D9%84%D8%BA%D8%A9+%D8%A7%D9%84%D8%A7%D9%84%D9%85%D8%A7%D9%86%D9%8A%D8%A9+%D9%84%D9%84%D9%85%D8%A8%D8%AA%D8%AF%D8%A6%D9%8A%D9%86%3B%D8%AA%D8%B9%D9%84%D9%85+%D8%A7%D9%84%D8%A7%D9%84%D9%85%D8%A7%D9%86%D9%8A%D8%A9+%D9%84%D9%84%D9%85%D8%A8%D8%AA%D8%AF%D8%A6%D9%8A%D9%86%3B%D8%A7%D9%84%D9%84%D8%BA%D8%A9+%D8%A7%D9%84%D8%A7%D9%84%D9%85%D8%A7%D9%86%D9%8A%D8%A9%3B%D8%A7%D9%84%D9%84%D8%BA%D8%A9+%D8%A7%D9%84%D8%A3%D9%84%D9%85%D8%A7%D9%86%D9%8A%D8%A9%3B%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86+%D8%A7%D9%84%D9%84%D8%BA%D8%A9+%D8%A7%D9%84%D8%A7%D9%84%D9%85%D8%A7%D9%86%D9%8A%D8%A9%3B%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86+%D8%BA%D9%88%D8%AA%D9%87%3B%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86+%D8%AC%D9%88%D8%AA%D9%87",
+    "retrieved_at": "2026-12-14T00:08:23+00:00",
+    "cached": false,
+    "data_freshness": "Semrush report retrieved at 2026-12-14 00:08 UTC. The exact update date of the underlying search-volume data was not available.",
+    "report": "phrase_these",
+    "params": {
+        "database": "ma",
+        "export_columns": [
+            "keyword",
+            "volume",
+            "cpc",
+            "competitive_density",
+            "intent",
+            "keyword_difficulty",
+            "trend"
+        ],
+        "phrase": "تعلم اللغة الالمانية;تعلم اللغة الألمانية;تعلم الالمانية;تعلم الألمانية;تعلم اللغة الالمانية في المغرب;تعلم الالمانية في المغرب;مدرسة اللغة الالمانية;مدرسة لتعليم اللغة الالمانية;مركز اللغة الالمانية;مركز تعليم اللغة الالمانية;المركز الالماني;المركز الألماني;معهد اللغة الالمانية;معهد غوته;معهد جوته;دروس اللغة الالمانية;دورات اللغة الالمانية;كورسات اللغة الالمانية;اللغة الالمانية للمبتدئين;تعلم الالمانية للمبتدئين;اللغة الالمانية;اللغة الألمانية;امتحان اللغة الالمانية;امتحان غوته;امتحان جوته"
+    },
+    "no_data": false
+}

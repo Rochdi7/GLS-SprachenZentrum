@@ -1,0 +1,72 @@
+{
+    "id": "serp-0",
+    "rows": [
+        {
+            "Position": "1",
+            "Domain": "osd.ma",
+            "Url": "https:\/\/osd.ma\/"
+        },
+        {
+            "Position": "2",
+            "Domain": "gls-sprachzentrum.ma",
+            "Url": "https:\/\/gls-sprachzentrum.ma\/fr\/exams\/osd"
+        },
+        {
+            "Position": "3",
+            "Domain": "ils-stgallen.ch",
+            "Url": "https:\/\/ils-stgallen.ch\/fr\/sprachkurse\/oesd-pruefungen-a1-a2-b1-b2-c1\/"
+        },
+        {
+            "Position": "4",
+            "Domain": "osd.at",
+            "Url": "https:\/\/osd.at\/en\/find-exam-dates\/"
+        },
+        {
+            "Position": "5",
+            "Domain": "www.facebook.com",
+            "Url": "https:\/\/www.facebook.com\/p\/Centre-%C3%96SD-Marokko-100063197622323\/?locale=fr_FR"
+        },
+        {
+            "Position": "6",
+            "Domain": "www.lenovo.com",
+            "Url": "https:\/\/www.lenovo.com\/fr\/fr\/glossary\/osd\/"
+        },
+        {
+            "Position": "7",
+            "Domain": "www.facebook.com",
+            "Url": "https:\/\/www.facebook.com\/p\/Centre-%C3%96SD-Marokko-100063197622323\/?locale=fr_FR"
+        },
+        {
+            "Position": "8",
+            "Domain": "fr.wikipedia.org",
+            "Url": "https:\/\/fr.wikipedia.org\/wiki\/OSD"
+        },
+        {
+            "Position": "9",
+            "Domain": "www.cft-hammamet.com",
+            "Url": "https:\/\/www.cft-hammamet.com\/inscription\/osd"
+        },
+        {
+            "Position": "10",
+            "Domain": "cliraptogo.org",
+            "Url": "https:\/\/cliraptogo.org\/pourquoi-obtenir-une-certification-osd\/"
+        }
+    ],
+    "units": 100,
+    "url": "https:\/\/www.semrush.com\/analytics\/keywordoverview\/?db=ma&display_limit=10&export_columns=position%2Cdomain%2Curl&q=osd",
+    "retrieved_at": "2026-12-14T00:08:48+00:00",
+    "cached": false,
+    "data_freshness": "Semrush report retrieved at 2026-12-14 00:08 UTC. The exact update date of the underlying search-volume data was not available.",
+    "report": "phrase_organic",
+    "params": {
+        "database": "ma",
+        "display_limit": 10,
+        "export_columns": [
+            "position",
+            "domain",
+            "url"
+        ],
+        "phrase": "osd"
+    },
+    "no_data": false
+}

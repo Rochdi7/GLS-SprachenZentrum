@@ -1,0 +1,21 @@
+{
+    "id": "serp-2",
+    "rows": [],
+    "units": null,
+    "url": null,
+    "retrieved_at": "2026-12-14T00:08:50+00:00",
+    "cached": false,
+    "data_freshness": "Semrush report retrieved at 2026-12-14 00:08 UTC. The exact update date of the underlying search-volume data was not available.",
+    "report": "phrase_organic",
+    "params": {
+        "database": "ma",
+        "display_limit": 10,
+        "export_columns": [
+            "position",
+            "domain",
+            "url"
+        ],
+        "phrase": "مركز تعليم اللغة الالمانية"
+    },
+    "no_data": true
+}

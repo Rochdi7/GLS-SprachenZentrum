@@ -1,0 +1,72 @@
+{
+    "id": "serp-1",
+    "rows": [
+        {
+            "Position": "1",
+            "Domain": "learngerman.dw.com",
+            "Url": "https:\/\/learngerman.dw.com\/ar\/%D8%AA%D8%B9%D9%84%D9%8F%D9%91%D9%85-%D8%A7%D9%84%D8%A3%D9%84%D9%85%D8%A7%D9%86%D9%8A%D8%A9\/s-9224"
+        },
+        {
+            "Position": "2",
+            "Domain": "deutsch.info",
+            "Url": "https:\/\/deutsch.info\/?hl=ar"
+        },
+        {
+            "Position": "3",
+            "Domain": "play.google.com",
+            "Url": "https:\/\/play.google.com\/store\/apps\/details?id=com.mobiteach.deutsch&hl=ar"
+        },
+        {
+            "Position": "4",
+            "Domain": "www.goethe.de",
+            "Url": "https:\/\/www.goethe.de\/ins\/eg\/ar\/spr\/ueb.html"
+        },
+        {
+            "Position": "5",
+            "Domain": "www.youtube.com",
+            "Url": "https:\/\/www.youtube.com\/c\/DeutschmitMira"
+        },
+        {
+            "Position": "6",
+            "Domain": "www.lingohut.com",
+            "Url": "https:\/\/www.lingohut.com\/ar\/l59\/%D8%AA%D8%B9%D9%84%D9%85-%D8%A7%D9%84%D9%84%D8%BA%D8%A9-%D8%A7%D9%84%D8%A3%D9%84%D9%85%D8%A7%D9%86%D9%8A%D8%A9"
+        },
+        {
+            "Position": "7",
+            "Domain": "www.deutschakademie.de",
+            "Url": "https:\/\/www.deutschakademie.de\/ar\/%D8%A7%D9%84%D9%83%D8%AA%D8%A8-%D8%A7%D9%84%D9%85%D8%AF%D8%B1%D8%B3%D9%8A%D8%A9-%D8%A7%D9%84%D8%A3%D9%84%D9%85%D8%A7%D9%86%D9%8A%D8%A9\/"
+        },
+        {
+            "Position": "8",
+            "Domain": "www.islamweb.net",
+            "Url": "https:\/\/www.islamweb.net\/ar\/consult\/2498513\/%D9%85%D8%A7-%D9%87%D9%8A-%D8%A3%D9%81%D8%B6%D9%84-%D8%B7%D8%B1%D9%8A%D9%82%D8%A9-%D9%81%D9%8A-%D8%AA%D8%B9%D9%84%D9%85-%D9%88%D8%A7%D9%83%D8%AA%D8%B3%D8%A7%D8%A8-%D8%A7%D9%84%D9%84%D8%BA%D8%A9-%D8%A7%D9%84%D8%A3%D9%84%D9%85%D8%A7%D9%86%D9%8A%D8%A9-%D8%AF%D9%88%D9%86-%D8%B5%D8%B9%D9%88%D8%A8%D8%A9"
+        },
+        {
+            "Position": "9",
+            "Domain": "www.islamweb.net",
+            "Url": "https:\/\/www.islamweb.net\/ar\/consult\/2498513\/%D9%85%D8%A7-%D9%87%D9%8A-%D8%A3%D9%81%D8%B6%D9%84-%D8%B7%D8%B1%D9%8A%D9%82%D8%A9-%D9%81%D9%8A-%D8%AA%D8%B9%D9%84%D9%85-%D9%88%D8%A7%D9%83%D8%AA%D8%B3%D8%A7%D8%A8-%D8%A7%D9%84%D9%84%D8%BA%D8%A9-%D8%A7%D9%84%D8%A3%D9%84%D9%85%D8%A7%D9%86%D9%8A%D8%A9-%D8%AF%D9%88%D9%86-%D8%B5%D8%B9%D9%88%D8%A8%D8%A9"
+        },
+        {
+            "Position": "10",
+            "Domain": "www.ef.com",
+            "Url": "https:\/\/www.ef.com\/wwar\/blog\/language\/5-easy-ways-to-learn-german-from-home\/"
+        }
+    ],
+    "units": 100,
+    "url": "https:\/\/www.semrush.com\/analytics\/keywordoverview\/?db=ma&display_limit=10&export_columns=position%2Cdomain%2Curl&q=%D8%AA%D8%B9%D9%84%D9%85+%D8%A7%D9%84%D9%84%D8%BA%D8%A9+%D8%A7%D9%84%D8%A7%D9%84%D9%85%D8%A7%D9%86%D9%8A%D8%A9",
+    "retrieved_at": "2026-12-14T00:08:49+00:00",
+    "cached": false,
+    "data_freshness": "Semrush report retrieved at 2026-12-14 00:08 UTC. The exact update date of the underlying search-volume data was not available.",
+    "report": "phrase_organic",
+    "params": {
+        "database": "ma",
+        "display_limit": 10,
+        "export_columns": [
+            "position",
+            "domain",
+            "url"
+        ],
+        "phrase": "تعلم اللغة الالمانية"
+    },
+    "no_data": false
+}

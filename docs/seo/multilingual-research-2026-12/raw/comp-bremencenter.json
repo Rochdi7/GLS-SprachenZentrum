@@ -1,0 +1,90 @@
+{
+    "id": "comp-bremencenter",
+    "rows": [
+        {
+            "Keyword": "centre allemand",
+            "Position": "4",
+            "Search Volume": "590",
+            "Url": "https:\/\/bremencenter.com\/",
+            "Traffic": "29",
+            "Keyword Difficulty": "44.00",
+            "Intents": "0"
+        },
+        {
+            "Keyword": "allemand",
+            "Position": "13",
+            "Search Volume": "1300",
+            "Url": "https:\/\/bremencenter.com\/pourquoi-lallemand\/",
+            "Traffic": "1",
+            "Keyword Difficulty": "62.00",
+            "Intents": "1,3"
+        },
+        {
+            "Keyword": "ösd b1",
+            "Position": "23",
+            "Search Volume": "880",
+            "Url": "https:\/\/bremencenter.com\/dates-des-examens-b1-et-b2\/",
+            "Traffic": "0",
+            "Keyword Difficulty": "13.00",
+            "Intents": "1,2"
+        },
+        {
+            "Keyword": "osd ma",
+            "Position": "15",
+            "Search Volume": "1300",
+            "Url": "https:\/\/bremencenter.com\/dates-des-examens-b1-et-b2\/",
+            "Traffic": "0",
+            "Keyword Difficulty": "29.00",
+            "Intents": "2"
+        },
+        {
+            "Keyword": "احوال الطقس بطنجة اليوم",
+            "Position": "19",
+            "Search Volume": "390",
+            "Url": "https:\/\/bremencenter.com\/ar\/",
+            "Traffic": "0",
+            "Keyword Difficulty": "26.00",
+            "Intents": "1"
+        },
+        {
+            "Keyword": "centre ösd marokko",
+            "Position": "14",
+            "Search Volume": "1000",
+            "Url": "https:\/\/bremencenter.com\/dates-des-examens-b1-et-b2\/",
+            "Traffic": "0",
+            "Keyword Difficulty": "30.00",
+            "Intents": "1,3"
+        },
+        {
+            "Keyword": "ösd fes",
+            "Position": "26",
+            "Search Volume": "1000",
+            "Url": "https:\/\/bremencenter.com\/dates-des-examens-b1-et-b2\/",
+            "Traffic": "0",
+            "Keyword Difficulty": "33.00",
+            "Intents": "1,3"
+        }
+    ],
+    "units": 70,
+    "url": "https:\/\/www.semrush.com\/analytics\/organic\/positions\/?db=ma&display_limit=12&display_sort=traffic_desc&export_columns=keyword%2Cposition%2Cvolume%2Curl%2Ctraffic%2Ckeyword_difficulty%2Cintent&q=bremencenter.com",
+    "retrieved_at": "2026-12-14T00:08:46+00:00",
+    "cached": false,
+    "data_freshness": "Semrush report retrieved at 2026-12-14 00:08 UTC. The exact update date of the underlying search-volume data was not available.",
+    "report": "resource_organic",
+    "params": {
+        "database": "ma",
+        "display_limit": 12,
+        "display_sort": "traffic_desc",
+        "export_columns": [
+            "keyword",
+            "position",
+            "volume",
+            "url",
+            "traffic",
+            "keyword_difficulty",
+            "intent"
+        ],
+        "target": "bremencenter.com"
+    },
+    "no_data": false
+}

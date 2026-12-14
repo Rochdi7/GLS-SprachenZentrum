@@ -1,0 +1,3216 @@
+{
+ "/ar": {
+  "status": 200,
+  "title": "مركز تعليم اللغة الألمانية في المغرب – تعلم الألمانية مع GLS",
+  "description": "GLS Sprachenzentrum مركز لتعليم اللغة الألمانية في المغرب: دورات من A1 إلى C1 في الدار البيضاء والرباط ومراكش والقنيطرة وسلا وأكادير وعبر الإنترنت.",
+  "canonical": "https://gls-sprachzentrum.ma/ar",
+  "hreflang": [
+   "fr",
+   "en",
+   "de",
+   "ar",
+   "x-default"
+  ],
+  "h1": [
+   "تعلم اللغة الألمانية في المغرب خطوتك الأولى نحو ألمانيا"
+  ],
+  "h2": [
+   "تعلّم. تواصل. اكتشف.",
+   "مراكزنا GLS",
+   "انضم إلى أفضل مدرسة لتعلم الألمانية في المغرب",
+   "شهادات بالفيديو",
+   "قريباً!",
+   "دوراتنا",
+   "دورات مكثفة للغة الألمانية",
+   "دورات عبر الإنترنت والامتحانات",
+   "تعلّم الألمانيةمعGLS المغرب",
+   "Willkommen to9onsol's Talks",
+   "فيديوهاتنا",
+   "شركاؤنا في التعاون",
+   "لديك أسئلة؟اتصل بنا!",
+   "التسجيل في GLS",
+   "التقديم – مجموعة GLS",
+   "استشارة مجانية"
+  ],
+  "has_courses_deadlink": false,
+  "jsonld": 1
+ },
+ "/ar/about": {
+  "status": 200,
+  "title": "من نحن – GLS مدرسة اللغة الألمانية في المغرب",
+  "description": "GLS Sprachenzentrum مدرسة لتعليم اللغة الألمانية في المغرب، بمراكز في الدار البيضاء والرباط ومراكش والقنيطرة وسلا وأكادير، ودورات عبر الإنترنت.",
+  "canonical": "https://gls-sprachzentrum.ma/ar/about",
+  "hreflang": [
+   "fr",
+   "en",
+   "de",
+   "ar",
+   "x-default"
+  ],
+  "h1": [
+   "GLS Sprachenzentrum – مدرسة اللغة الألمانية في المغرب"
+  ],
+  "h2": [
+   "تعلّم الألمانية مع الخبراء في المغرب",
+   "دورات مكثفة ودورات عبر الإنترنت",
+   "أسعار عادلة وفي المتناول",
+   "أكثر من مدرسة — مجتمع",
+   "الامتحانات والشهادات",
+   "ابدأ اليوم!",
+   "لديك أسئلة؟اتصل بنا!",
+   "التسجيل في GLS",
+   "التقديم – مجموعة GLS",
+   "استشارة مجانية"
+  ],
+  "has_courses_deadlink": false,
+  "jsonld": 0
+ },
+ "/ar/blog": {
+  "status": 200,
+  "title": "مدونة GLS – نصائح وموارد",
+  "description": "نصائح عملية وأدلة وأخبار من GLS Sprachenzentrum لمساعدتك في تعلم اللغة الألمانية والتحضير لمشروعك في ألمانيا.",
+  "canonical": "https://gls-sprachzentrum.ma/ar/blog",
+  "hreflang": [
+   "fr",
+   "en",
+   "de",
+   "ar",
+   "x-default"
+  ],
+  "h1": [
+   "نصائح وموارد GLS"
+  ],
+  "h2": [
+   "آخر المقالات",
+   "مستعد لبدء دورتك في اللغة الألمانية؟",
+   "التسجيل في GLS",
+   "التقديم – مجموعة GLS",
+   "استشارة مجانية"
+  ],
+  "has_courses_deadlink": false,
+  "jsonld": 0
+ },
+ "/ar/certificate-check": {
+  "status": 200,
+  "title": "التحقق من الشهادة",
+  "description": "تحقّق عبر الإنترنت من صحة شهادة GLS Sprachenzentrum: أدخل رقم الشهادة لعرض معلوماتها.",
+  "canonical": "https://gls-sprachzentrum.ma/ar/certificate-check",
+  "hreflang": [
+   "fr",
+   "en",
+   "de",
+   "ar",
+   "x-default"
+  ],
+  "h1": [
+   "التحقق من شهادة GLS"
+  ],
+  "h2": [
+   "التسجيل في GLS",
+   "التقديم – مجموعة GLS",
+   "استشارة مجانية"
+  ],
+  "has_courses_deadlink": false,
+  "jsonld": 0
+ },
+ "/ar/contact": {
+  "status": 200,
+  "title": "اتصل بنا | GLS Sprachenzentrum",
+  "description": "تواصل مع GLS Sprachenzentrum: الهاتف وواتساب وعناوين مراكزنا لتعليم اللغة الألمانية في الدار البيضاء والرباط ومراكش والقنيطرة وسلا وأكادير.",
+  "canonical": "https://gls-sprachzentrum.ma/ar/contact",
+  "hreflang": [
+   "fr",
+   "en",
+   "de",
+   "ar",
+   "x-default"
+  ],
+  "h1": [
+   "اتصل بنا"
+  ],
+  "h2": [
+   "مراكزنا في المغرب",
+   "لديك أسئلة؟اتصل بنا!",
+   "أرسل لنا رسالة",
+   "التسجيل في GLS",
+   "التقديم – مجموعة GLS",
+   "استشارة مجانية"
+  ],
+  "has_courses_deadlink": false,
+  "jsonld": 0
+ },
+ "/ar/demande-attestation": {
+  "status": 200,
+  "title": "طلب شهادة مشاركة | GLS Sprachenzentrum",
+  "description": "مركز تعليم اللغة الألمانية في المغرب: دورات مكثفة A1–C1، تحضير امتحان غوته وشهادات معتمدة. 6 فروع.",
+  "canonical": "https://gls-sprachzentrum.ma/ar/demande-attestation",
+  "hreflang": [
+   "fr",
+   "en",
+   "de",
+   "ar",
+   "x-default"
+  ],
+  "h1": [
+   "اطلب شهادة المشاركة الخاصة بك"
+  ],
+  "h2": [
+   "التسجيل في GLS",
+   "التقديم – مجموعة GLS",
+   "استشارة مجانية"
+  ],
+  "has_courses_deadlink": false,
+  "jsonld": 0
+ },
+ "/ar/discover-your-level": {
+  "status": 200,
+  "title": "اختبار مجاني لتحديد مستوى اللغة الألمانية (A1–C1) | GLS",
+  "description": "اختبار مجاني عبر الإنترنت لتحديد مستواك في اللغة الألمانية: أجب عن اختبارات قصيرة من A1 إلى C1 ثم اختر دورة GLS المناسبة لك.",
+  "canonical": "https://gls-sprachzentrum.ma/ar/discover-your-level",
+  "hreflang": [
+   "fr",
+   "en",
+   "de",
+   "ar",
+   "x-default"
+  ],
+  "h1": [
+   "اكتشفوا مستواكم في اللغة الألمانية"
+  ],
+  "h2": [
+   "اختاروا اختباركم!",
+   "مستواكم في GLS (A1 → C1)",
+   "دورات ألمانية متخصصة",
+   "Commencez dès aujourd’hui !",
+   "لديكم أسئلة؟تواصلوا معنا!",
+   "التسجيل في GLS",
+   "التقديم – مجموعة GLS",
+   "استشارة مجانية"
+  ],
+  "has_courses_deadlink": false,
+  "jsonld": 0
+ },
+ "/ar/exams/gls": {
+  "status": 200,
+  "title": "امتحان GLS | قريباً",
+  "description": "امتحان GLS قريباً في المغرب. تعرّف على ما سيتغيّر وابدأ التحضير من الآن مع دورات اللغة الألمانية لدى GLS من A1 إلى C1.",
+  "canonical": "https://gls-sprachzentrum.ma/ar/exams/gls",
+  "hreflang": [
+   "fr",
+   "en",
+   "de",
+   "ar",
+   "x-default"
+  ],
+  "h1": [
+   "تغيير كبير قادم.امتحان GLS الرسمي – قريباً في المغرب!"
+  ],
+  "h2": [
+   "التسجيل في GLS",
+   "التقديم – مجموعة GLS",
+   "استشارة مجانية"
+  ],
+  "has_courses_deadlink": false,
+  "jsonld": 0
+ },
+ "/ar/exams/goethe": {
+  "status": 200,
+  "title": "التحضير لامتحان Goethe في المغرب | GLS Sprachenzentrum",
+  "description": "استعد لامتحان Goethe في المغرب مع GLS: دورات اللغة الألمانية من A1 إلى C1، امتحانات تجريبية، ومساعدة في التسجيل في امتحان Goethe الرسمي.",
+  "canonical": "https://gls-sprachzentrum.ma/ar/exams/goethe",
+  "hreflang": [
+   "fr",
+   "en",
+   "de",
+   "ar",
+   "x-default"
+  ],
+  "h1": [
+   "التحضير لامتحان Goethe في المغرب"
+  ],
+  "h2": [
+   "مسارك من دورات GLS إلى امتحان Goethe",
+   "مسارك من امتحانات GLS إلى شهادة Goethe",
+   "ما يجب عليك اجتيازه قبل امتحان Goethe",
+   "بعد اجتياز امتحان المستوى",
+   "جميع الامتحانات في المركز!",
+   "أسئلة حول امتحان Goethe؟اتصل بنا!",
+   "التسجيل في GLS",
+   "التقديم – مجموعة GLS",
+   "استشارة مجانية"
+  ],
+  "has_courses_deadlink": false,
+  "jsonld": 0
+ },
+ "/ar/exams/osd": {
+  "status": 200,
+  "title": "امتحان ÖSD في المغرب: التحضير لمستويات B1 وB2 | GLS",
+  "description": "استعد لامتحان ÖSD في المغرب مع GLS: دورات اللغة الألمانية من A1 إلى B2، امتحانات تجريبية داخلية، ثم التسجيل في امتحان ÖSD الرسمي. 6 مراكز وعبر الإنترنت.",
+  "canonical": "https://gls-sprachzentrum.ma/ar/exams/osd",
+  "hreflang": [
+   "fr",
+   "en",
+   "de",
+   "ar",
+   "x-default"
+  ],
+  "h1": [
+   "امتحان ÖSD في المغرب – التحضير والشهادة"
+  ],
+  "h2": [
+   "مسارك من دورات GLS إلى امتحان ÖSD",
+   "مسارك من امتحانات GLS إلى شهادة ÖSD",
+   "ما يجب عليك اجتيازه قبل امتحان ÖSD",
+   "بعد اجتياز امتحان المستوى",
+   "جميع الامتحانات في المركز!",
+   "أسئلة؟ اتصل بنا!",
+   "التسجيل في GLS",
+   "التقديم – مجموعة GLS",
+   "استشارة مجانية"
+  ],
+  "has_courses_deadlink": false,
+  "jsonld": 0
+ },
+ "/ar/faq": {
+  "status": 200,
+  "title": "الأسئلة الشائعة حول دورات اللغة الألمانية | GLS",
+  "description": "إجابات عن الأسئلة الشائعة حول دورات اللغة الألمانية لدى GLS في المغرب: المستويات، المواعيد، الأسعار، التسجيل، الدورات عبر الإنترنت وامتحانات ÖSD وGoethe.",
+  "canonical": "https://gls-sprachzentrum.ma/ar/faq",
+  "hreflang": [
+   "fr",
+   "en",
+   "de",
+   "ar",
+   "x-default"
+  ],
+  "h1": [
+   "الأسئلة الشائعة"
+  ],
+  "h2": [
+   "ابدأ اليوم!",
+   "أسئلة حول امتحان Goethe؟اتصل بنا!",
+   "التسجيل في GLS",
+   "التقديم – مجموعة GLS",
+   "استشارة مجانية"
+  ],
+  "has_courses_deadlink": false,
+  "jsonld": 0
+ },
+ "/ar/feedback": {
+  "status": 200,
+  "title": "رأيك | GLS Sprachenzentrum",
+  "description": "مركز تعليم اللغة الألمانية في المغرب: دورات مكثفة A1–C1، تحضير امتحان غوته وشهادات معتمدة. 6 فروع.",
+  "canonical": "https://gls-sprachzentrum.ma/ar/feedback",
+  "hreflang": [
+   "fr",
+   "en",
+   "de",
+   "ar",
+   "x-default"
+  ],
+  "h1": [
+   "شاركنا رأيك"
+  ],
+  "h2": [
+   "التسجيل في GLS",
+   "التقديم – مجموعة GLS",
+   "استشارة مجانية"
+  ],
+  "has_courses_deadlink": false,
+  "jsonld": 0
+ },
+ "/ar/gls-inscription": {
+  "status": 200,
+  "title": "التسجيل في دورة اللغة الألمانية | GLS Sprachenzentrum",
+  "description": "سجّل عبر الإنترنت في دورة للغة الألمانية لدى GLS: اختر المركز والمستوى والتوقيت، وسيتواصل معك فريقنا بسرعة.",
+  "canonical": "https://gls-sprachzentrum.ma/ar/gls-inscription",
+  "hreflang": [
+   "fr",
+   "en",
+   "de",
+   "ar",
+   "x-default"
+  ],
+  "h1": [
+   "التسجيل في GLS"
+  ],
+  "h2": [
+   "التسجيل في GLS",
+   "التقديم – مجموعة GLS",
+   "استشارة مجانية"
+  ],
+  "has_courses_deadlink": false,
+  "jsonld": 0
+ },
+ "/ar/intensive-courses": {
+  "status": 200,
+  "title": "دورات مكثفة في اللغة الألمانية بالمغرب – A1 إلى C1 | GLS",
+  "description": "دورات مكثفة في اللغة الألمانية بالمغرب من A1 إلى C1: مجموعات من الاثنين إلى الجمعة في 6 مراكز GLS، مع التحضير لامتحانات ÖSD وGoethe.",
+  "canonical": "https://gls-sprachzentrum.ma/ar/intensive-courses",
+  "hreflang": [
+   "fr",
+   "en",
+   "de",
+   "ar",
+   "x-default"
+  ],
+  "h1": [
+   "دورات اللغة الألمانية المكثفة – GLS Sprachenzentrum"
+  ],
+  "h2": [
+   "دورات اللغة الألمانية المكثفة",
+   "احجز استشارة مجانية",
+   "ابدأ اليوم!",
+   "أسئلة حول امتحان Goethe؟اتصل بنا!",
+   "التسجيل في GLS",
+   "التقديم – مجموعة GLS",
+   "استشارة مجانية"
+  ],
+  "has_courses_deadlink": false,
+  "jsonld": 0
+ },
+ "/ar/niveaux/a1": {
+  "status": 200,
+  "title": "دورة اللغة الألمانية A1 للمبتدئين في المغرب | GLS",
+  "description": "دورة اللغة الألمانية A1 للمبتدئين في المغرب: تعلّم أساسيات الألمانية مع GLS في أحد مراكزنا الستة أو عبر الإنترنت، بمجموعات من الصباح إلى المساء.",
+  "canonical": "https://gls-sprachzentrum.ma/ar/niveaux/a1",
+  "hreflang": [
+   "fr",
+   "en",
+   "de",
+   "ar",
+   "x-default"
+  ],
+  "h1": [
+   "دورة اللغة الألمانية A1 – للمبتدئين"
+  ],
+  "h2": [
+   "دورة اللغة الألمانية A1 – المزايا",
+   "معلومات عن دوراتنا في اللغة الألمانية",
+   "اللغة الألمانية A1 – ابدأ مسيرتك اللغوية",
+   "برنامج واضح ومنظّم",
+   "تحدّث الألمانية منذ الأسبوع الأول",
+   "ما ستتعلّمه في المستوى A1",
+   "مسارك من GLS إلى امتحان ÖSD",
+   "هل أنت مستعد لبدء دورة A1 مع GLS؟",
+   "التسجيل في GLS",
+   "التقديم – مجموعة GLS",
+   "استشارة مجانية"
+  ],
+  "has_courses_deadlink": false,
+  "jsonld": 0
+ },
+ "/ar/niveaux/a2": {
+  "status": 200,
+  "title": "دورة اللغة الألمانية A2 في المغرب | GLS",
+  "description": "دورة اللغة الألمانية A2 في المغرب: قوِّ أساسياتك وتحدّث عن مواضيع الحياة اليومية واستعد للمستوى B1 مع GLS، حضورياً أو عبر الإنترنت.",
+  "canonical": "https://gls-sprachzentrum.ma/ar/niveaux/a2",
+  "hreflang": [
+   "fr",
+   "en",
+   "de",
+   "ar",
+   "x-default"
+  ],
+  "h1": [
+   "دورة اللغة الألمانية A2 – تقوية الأساسيات"
+  ],
+  "h2": [
+   "دورة اللغة الألمانية A2 – المزايا",
+   "معلومات عن دوراتنا في اللغة الألمانية",
+   "اللغة الألمانية A2 – طوّر تواصلك الفعلي",
+   "من أساسيات A1 إلى إتقان A2",
+   "تحدّث بطلاقة أكبر",
+   "ما ستتعلّمه في المستوى A2",
+   "مسارك من GLS إلى امتحان ÖSD",
+   "هل أنت مستعد لبدء دورة A2 مع GLS؟",
+   "التسجيل في GLS",
+   "التقديم – مجموعة GLS",
+   "استشارة مجانية"
+  ],
+  "has_courses_deadlink": false,
+  "jsonld": 0
+ },
+ "/ar/niveaux/b1": {
+  "status": 200,
+  "title": "دورة اللغة الألمانية B1 في المغرب | GLS",
+  "description": "دورة اللغة الألمانية B1 في المغرب: المستوى المطلوب عادةً للتكوين المهني (Ausbildung) في ألمانيا. استعد مع GLS ثم اجتز امتحان ÖSD أو Goethe B1.",
+  "canonical": "https://gls-sprachzentrum.ma/ar/niveaux/b1",
+  "hreflang": [
+   "fr",
+   "en",
+   "de",
+   "ar",
+   "x-default"
+  ],
+  "h1": [
+   "دورة اللغة الألمانية B1 – المستوى المتوسط"
+  ],
+  "h2": [
+   "دورة اللغة الألمانية B1 – المزايا",
+   "معلومات عن دوراتنا في اللغة الألمانية",
+   "مسارك من GLS إلى امتحان ÖSD",
+   "اللغة الألمانية B1 – تحدّث باستقلالية أكبر",
+   "انتقل من ألمانية بسيطة إلى ألمانية عملية",
+   "حسّن تواصلك اليومي",
+   "المهارات المكتسبة في المستوى B1",
+   "هل أنت مستعد لبدء دورة B1 مع GLS؟",
+   "التسجيل في GLS",
+   "التقديم – مجموعة GLS",
+   "استشارة مجانية"
+  ],
+  "has_courses_deadlink": false,
+  "jsonld": 0
+ },
+ "/ar/niveaux/b2": {
+  "status": 200,
+  "title": "دورة اللغة الألمانية B2 في المغرب | GLS",
+  "description": "دورة اللغة الألمانية B2 في المغرب: مستوى يُطلب غالباً للالتحاق بالـ Studienkolleg أو للعمل في ألمانيا. استعد مع GLS لامتحان ÖSD أو Goethe B2.",
+  "canonical": "https://gls-sprachzentrum.ma/ar/niveaux/b2",
+  "hreflang": [
+   "fr",
+   "en",
+   "de",
+   "ar",
+   "x-default"
+  ],
+  "h1": [
+   "دورة اللغة الألمانية B2 – فوق المتوسط"
+  ],
+  "h2": [
+   "دورة اللغة الألمانية B2 – المزايا",
+   "معلومات عن دوراتنا في اللغة الألمانية",
+   "مسارك من GLS إلى امتحان ÖSD",
+   "اللغة الألمانية B2 – إتقان وتواصل متقدّم",
+   "من ألمانية وظيفية إلى ألمانية متقدّمة",
+   "طوّر طلاقتك ودقتك",
+   "المهارات المكتسبة في المستوى B2",
+   "هل أنت مستعد لبدء دورة B2 مع GLS؟",
+   "التسجيل في GLS",
+   "التقديم – مجموعة GLS",
+   "استشارة مجانية"
+  ],
+  "has_courses_deadlink": false,
+  "jsonld": 0
+ },
+ "/ar/niveaux/c1": {
+  "status": 200,
+  "title": "دورة اللغة الألمانية C1 في المغرب | GLS",
+  "description": "دورة اللغة الألمانية C1 في المغرب: ألمانية دقيقة وسلسة للدراسة الجامعية والحياة المهنية في ألمانيا. مجموعات في مراكز GLS وعبر الإنترنت.",
+  "canonical": "https://gls-sprachzentrum.ma/ar/niveaux/c1",
+  "hreflang": [
+   "fr",
+   "en",
+   "de",
+   "ar",
+   "x-default"
+  ],
+  "h1": [
+   "دورة اللغة الألمانية C1 – المستوى المتقدم"
+  ],
+  "h2": [
+   "دورة اللغة الألمانية C1 – المزايا",
+   "معلومات عن دوراتنا في اللغة الألمانية",
+   "مسارك من GLS إلى امتحان ÖSD",
+   "اللغة الألمانية C1 – إتقان متقدّم واستقلالية",
+   "من ألمانية متقدّمة إلى إتقان الخبراء",
+   "أتقن طلاقتك وأسلوبك",
+   "المهارات المكتسبة في المستوى C1",
+   "هل أنت مستعد لبدء دورة C1 مع GLS؟",
+   "التسجيل في GLS",
+   "التقديم – مجموعة GLS",
+   "استشارة مجانية"
+  ],
+  "has_courses_deadlink": false,
+  "jsonld": 0
+ },
+ "/ar/online-courses": {
+  "status": 200,
+  "title": "دورات اللغة الألمانية عبر الإنترنت – مجموعات مباشرة | GLS",
+  "description": "تعلّم اللغة الألمانية عبر الإنترنت مع GLS: دروس مباشرة في مجموعات، بمواعيد صباحية وفي منتصف النهار وبعد الظهر ومسائية، من أي مكان في المغرب.",
+  "canonical": "https://gls-sprachzentrum.ma/ar/online-courses",
+  "hreflang": [
+   "fr",
+   "en",
+   "de",
+   "ar",
+   "x-default"
+  ],
+  "h1": [
+   "تعلّم الألمانية عبر الإنترنت"
+  ],
+  "h2": [
+   "معلومات حول دوراتنا عبر الإنترنت",
+   "مميزات الدورات عبر الإنترنت",
+   "مجموعاتنا – دروس اللغة الألمانية عبر الإنترنت",
+   "مجموعات الصباح",
+   "مجموعات الظهيرة",
+   "مجموعات بعد الظهر",
+   "مجموعات المساء",
+   "GLS أيضاً عبر الإنترنت!",
+   "اعرف المزيد عن دوراتنا في اللغة الألمانية عبر الإنترنت",
+   "9onsol Talks – الحلم الألماني | الحلقة 1",
+   "نظرة عامة على الحلقة",
+   "Ganz einfach!لا حاجة لتعقيد الأمور.",
+   "دعم واتساب",
+   "التسجيل في GLS",
+   "التقديم – مجموعة GLS",
+   "استشارة مجانية"
+  ],
+  "has_courses_deadlink": false,
+  "jsonld": 0
+ },
+ "/ar/partners/fc-marokko": {
+  "status": 200,
+  "title": "FC Marokko – شريك رسمي | GLS Sprachenzentrum",
+  "description": "GLS Sprachenzentrum وFC Marokko: شراكة رسمية تجمع بين اللغة الألمانية والرياضة والشباب في المغرب.",
+  "canonical": "https://gls-sprachzentrum.ma/ar/partners/fc-marokko",
+  "hreflang": [
+   "fr",
+   "en",
+   "de",
+   "ar",
+   "x-default"
+  ],
+  "h1": [
+   "GLS x FC Marokko"
+  ],
+  "h2": [
+   "مؤسستان، رسالة واحدة: مرافقة الشباب في نموهم.",
+   "FC Marokko Herne في ألمانيا",
+   "ثلاثة مجالات عمل لهدف واحد مشترك.",
+   "في الميدان مع FC Marokko",
+   "كن شريكنا القادم.",
+   "التسجيل في GLS",
+   "التقديم – مجموعة GLS",
+   "استشارة مجانية"
+  ],
+  "has_courses_deadlink": false,
+  "jsonld": 0
+ },
+ "/ar/pricing": {
+  "status": 200,
+  "title": "أسعار دورات اللغة الألمانية في المغرب | GLS",
+  "description": "أسعار دورات اللغة الألمانية لدى GLS في المغرب: من 1300 إلى 1400 درهم شهرياً في مراكزنا، و1000 درهم شهرياً عبر الإنترنت، مع رسوم تسجيل 500 درهم تُدفع مرة واحدة.",
+  "canonical": "https://gls-sprachzentrum.ma/ar/pricing",
+  "hreflang": [
+   "fr",
+   "en",
+   "de",
+   "ar",
+   "x-default"
+  ],
+  "h1": [
+   "أسعار بسيطة ومناسبة لجميع الطلاب"
+  ],
+  "h2": [
+   "دورات عبر الإنترنت",
+   "ماذا تنتظر؟",
+   "التسجيل في GLS",
+   "التقديم – مجموعة GLS",
+   "استشارة مجانية"
+  ],
+  "has_courses_deadlink": false,
+  "jsonld": 0
+ },
+ "/ar/privacy": {
+  "status": 200,
+  "title": "سياسة الخصوصية",
+  "description": "مركز تعليم اللغة الألمانية في المغرب: دورات مكثفة A1–C1، تحضير امتحان غوته وشهادات معتمدة. 6 فروع.",
+  "canonical": "https://gls-sprachzentrum.ma/ar/privacy",
+  "hreflang": [
+   "fr",
+   "en",
+   "de",
+   "ar",
+   "x-default"
+  ],
+  "h1": [
+   "سياسة الخصوصية"
+  ],
+  "h2": [
+   "سياسة الخصوصية لـ GLS Sprachenzentrum",
+   "أسئلة حول امتحان Goethe؟اتصل بنا!",
+   "التسجيل في GLS",
+   "التقديم – مجموعة GLS",
+   "استشارة مجانية"
+  ],
+  "has_courses_deadlink": false,
+  "jsonld": 0
+ },
+ "/ar/sites/marrakech": {
+  "status": 200,
+  "title": "مركز تعليم اللغة الألمانية في مراكش – GLS",
+  "description": "GLS Sprachenzentrum في مراكش: دروس اللغة الألمانية من A1 إلى C1، مجموعات من الصباح إلى المساء، والتحضير لامتحانات ÖSD وGoethe. العنوان والمواعيد والتسجيل.",
+  "canonical": "https://gls-sprachzentrum.ma/ar/sites/marrakech",
+  "hreflang": [
+   "fr",
+   "en",
+   "de",
+   "ar",
+   "x-default"
+  ],
+  "h1": [
+   "مركز GLS لتعليم اللغة الألمانية في مراكش"
+  ],
+  "h2": [
+   "مرحبًا بكم في GLS مراكش",
+   "ما نقدّمه",
+   "معلومات حول دروس اللغة الألمانية",
+   "مجموعاتنا – GLS مراكش",
+   "10:00 – 12:00 • مجموعات الصباح",
+   "15:00 – 17:00 • مجموعات الظهيرة",
+   "17:00 – 19:00 • مجموعات بعد الظهر",
+   "19:00 – 21:00 • مجموعات المساء",
+   "Deutshow – الحلقة 1تجارب الأداء في مراكش",
+   "مستعد لبدء مسيرتك في تعلّم الألمانيةفي مراكش؟",
+   "تقييمات Google – GLS مراكش",
+   "اتصلوا بنا",
+   "دعم واتساب",
+   "التسجيل في GLS",
+   "التقديم – مجموعة GLS",
+   "استشارة مجانية"
+  ],
+  "has_courses_deadlink": false,
+  "jsonld": 1
+ },
+ "/ar/student-stories": {
+  "status": 200,
+  "title": "قصص الطلاب – GLS Sprachenzentrum",
+  "description": "اكتشف كيف تمكّن طلاب مغاربة من الالتحاق بألمانيا بفضل مرافقة GLS – التكوين المهني (Ausbildung)، Studienkolleg، عقود العمل، الدراسة الجامعية والمزيد.",
+  "canonical": "https://gls-sprachzentrum.ma/ar/student-stories",
+  "hreflang": [
+   "fr",
+   "en",
+   "de",
+   "ar",
+   "x-default"
+  ],
+  "h1": [
+   "من المغرب إلى ألمانيا"
+  ],
+  "h2": [
+   "اكتشف طلابنا",
+   "التسجيل في GLS",
+   "التقديم – مجموعة GLS",
+   "استشارة مجانية"
+  ],
+  "has_courses_deadlink": false,
+  "jsonld": 0
+ },
+ "/ar/studienkollegs": {
+  "status": 200,
+  "title": "Studienkolleg في ألمانيا: القائمة وشروط القبول والتحضير | GLS",
+  "description": "جميع معاهد Studienkolleg العمومية في ألمانيا مع شروط القبول والمواعيد النهائية. يحضّرك GLS في المغرب لمستوى اللغة الألمانية المطلوب للدراسة في ألمانيا.",
+  "canonical": "https://gls-sprachzentrum.ma/ar/studienkollegs",
+  "hreflang": [
+   "fr",
+   "en",
+   "de",
+   "ar",
+   "x-default"
+  ],
+  "h1": [
+   "معاهد Studienkolleg في ألمانيا"
+  ],
+  "h2": [
+   "Studienkolleg des KIT (Karlsruher Institut für Technologie)",
+   "ما هو Studienkolleg؟",
+   "ما مستوى اللغة الألمانية المطلوب للالتحاق بالـ Studienkolleg؟",
+   "التسجيل في GLS",
+   "التقديم – مجموعة GLS",
+   "استشارة مجانية"
+  ],
+  "has_courses_deadlink": false,
+  "jsonld": 0
+ },
+ "/ar/studienkollegs?page=1": {
+  "status": 200,
+  "title": "Studienkolleg في ألمانيا: القائمة وشروط القبول والتحضير | GLS",
+  "description": "جميع معاهد Studienkolleg العمومية في ألمانيا مع شروط القبول والمواعيد النهائية. يحضّرك GLS في المغرب لمستوى اللغة الألمانية المطلوب للدراسة في ألمانيا.",
+  "canonical": "https://gls-sprachzentrum.ma/ar/studienkollegs",
+  "hreflang": [
+   "fr",
+   "en",
+   "de",
+   "ar",
+   "x-default"
+  ],
+  "h1": [
+   "معاهد Studienkolleg في ألمانيا"
+  ],
+  "h2": [
+   "Studienkolleg des KIT (Karlsruher Institut für Technologie)",
+   "ما هو Studienkolleg؟",
+   "ما مستوى اللغة الألمانية المطلوب للالتحاق بالـ Studienkolleg؟",
+   "التسجيل في GLS",
+   "التقديم – مجموعة GLS",
+   "استشارة مجانية"
+  ],
+  "has_courses_deadlink": false,
+  "jsonld": 0
+ },
+ "/ar/studienkollegs?page=2": {
+  "status": 200,
+  "title": "Studienkolleg في ألمانيا: القائمة وشروط القبول والتحضير | GLS – صفحة 2",
+  "description": "جميع معاهد Studienkolleg العمومية في ألمانيا مع شروط القبول والمواعيد النهائية. يحضّرك GLS في المغرب لمستوى اللغة الألمانية المطلوب للدراسة في ألمانيا.",
+  "canonical": "https://gls-sprachzentrum.ma/ar/studienkollegs?page=2",
+  "hreflang": [
+   "fr",
+   "en",
+   "de",
+   "ar",
+   "x-default"
+  ],
+  "h1": [
+   "معاهد Studienkolleg في ألمانيا"
+  ],
+  "h2": [
+   "Studienkolleg des KIT (Karlsruher Institut für Technologie)",
+   "ما هو Studienkolleg؟",
+   "ما مستوى اللغة الألمانية المطلوب للالتحاق بالـ Studienkolleg؟",
+   "التسجيل في GLS",
+   "التقديم – مجموعة GLS",
+   "استشارة مجانية"
+  ],
+  "has_courses_deadlink": false,
+  "jsonld": 0
+ },
+ "/ar/terms": {
+  "status": 200,
+  "title": "الشروط العامة",
+  "description": "مركز تعليم اللغة الألمانية في المغرب: دورات مكثفة A1–C1، تحضير امتحان غوته وشهادات معتمدة. 6 فروع.",
+  "canonical": "https://gls-sprachzentrum.ma/ar/terms",
+  "hreflang": [
+   "fr",
+   "en",
+   "de",
+   "ar",
+   "x-default"
+  ],
+  "h1": [
+   "الشروط العامة"
+  ],
+  "h2": [
+   "الشروط العامة لـ GLS Sprachenzentrum",
+   "أسئلة حول امتحان Goethe؟اتصل بنا!",
+   "التسجيل في GLS",
+   "التقديم – مجموعة GLS",
+   "استشارة مجانية"
+  ],
+  "has_courses_deadlink": false,
+  "jsonld": 0
+ },
+ "/de": {
+  "status": 200,
+  "title": "Deutsch lernen in Marokko | Deutschkurs & Sprachzentrum GLS",
+  "description": "Deutschschule in Marokko: Deutschkurse A1–C1, Goethe-Vorbereitung, Zertifikate und Beratung für Studium & Visum in Deutschland. 6 Standorte – Rabat, Casablanca & mehr.",
+  "canonical": "https://gls-sprachzentrum.ma/de",
+  "hreflang": [
+   "fr",
+   "en",
+   "de",
+   "ar",
+   "x-default"
+  ],
+  "h1": [
+   "D e u t s c h l e r n e n i n M a r o k k o I h r e r s t e r S c h r i t t R i c h t u n g D e u t s c h l a n d"
+  ],
+  "h2": [
+   "Lernen. Verbinden. Entdecken.",
+   "Unsere GLS-Zentren",
+   "Treten Sie der am höchsten bewerteten Deutschschule in Marokko bei",
+   "VIDEO-ERFAHRUNGSBERICHTE",
+   "Bald verfügbar!",
+   "Unsere Kurse",
+   "Intensiv-Deutschkurse",
+   "Online-Kurse &amp; Prüfungen",
+   "Deutsch lernenMitGLS Marokko",
+   "Willkommen zu9onsol's Talks",
+   "UNSERE VIDEOS",
+   "Unsere Kooperationspartner",
+   "Noch Fragen?Kontaktieren Sie uns!",
+   "GLS-Anmeldung",
+   "Bewerbung – GLS-Gruppe",
+   "Kostenlose Beratung"
+  ],
+  "has_courses_deadlink": false,
+  "jsonld": 2
+ },
+ "/de/about": {
+  "status": 200,
+  "title": "Über GLS – Deutschschule in Marokko",
+  "description": "GLS Sprachenzentrum ist eine Deutschschule in Marokko mit Zentren in Casablanca, Rabat, Marrakesch, Kénitra, Salé und Agadir sowie Online-Kursen.",
+  "canonical": "https://gls-sprachzentrum.ma/de/about",
+  "hreflang": [
+   "fr",
+   "en",
+   "de",
+   "ar",
+   "x-default"
+  ],
+  "h1": [
+   "GLS Sprachenzentrum – Die Deutschschule in Marokko"
+  ],
+  "h2": [
+   "Deutsch lernen mit Experten in Marokko",
+   "Intensivkurse &amp; Online-Kurse",
+   "Faire und erschwingliche Preise",
+   "Mehr als eine Schule — eine Gemeinschaft",
+   "Prüfungen &amp; Zertifizierungen",
+   "Starten Sie noch heute!",
+   "Fragen?Kontaktieren Sie uns!",
+   "GLS-Anmeldung",
+   "Bewerbung – GLS-Gruppe",
+   "Kostenlose Beratung"
+  ],
+  "has_courses_deadlink": false,
+  "jsonld": 0
+ },
+ "/de/blog": {
+  "status": 200,
+  "title": "GLS Blog – Tipps & Ressourcen",
+  "description": "Praktische Tipps, Anleitungen und Neuigkeiten von GLS Sprachenzentrum, um Deutsch zu lernen und Ihr Projekt in Deutschland vorzubereiten.",
+  "canonical": "https://gls-sprachzentrum.ma/de/blog",
+  "hreflang": [
+   "fr",
+   "en",
+   "de",
+   "ar",
+   "x-default"
+  ],
+  "h1": [
+   "GLS Tipps & Ressourcen"
+  ],
+  "h2": [
+   "Neueste Artikel",
+   "Bereit, Ihren Deutschkurs zu beginnen?",
+   "GLS-Anmeldung",
+   "Bewerbung – GLS-Gruppe",
+   "Kostenlose Beratung"
+  ],
+  "has_courses_deadlink": false,
+  "jsonld": 0
+ },
+ "/de/certificate-check": {
+  "status": 200,
+  "title": "Zertifikatsüberprüfung",
+  "description": "Prüfen Sie online die Echtheit eines Zertifikats von GLS Sprachenzentrum: Geben Sie die Zertifikatsnummer ein, um die Angaben anzuzeigen.",
+  "canonical": "https://gls-sprachzentrum.ma/de/certificate-check",
+  "hreflang": [
+   "fr",
+   "en",
+   "de",
+   "ar",
+   "x-default"
+  ],
+  "h1": [
+   "GLS-Zertifikat überprüfen"
+  ],
+  "h2": [
+   "GLS-Anmeldung",
+   "Bewerbung – GLS-Gruppe",
+   "Kostenlose Beratung"
+  ],
+  "has_courses_deadlink": false,
+  "jsonld": 0
+ },
+ "/de/contact": {
+  "status": 200,
+  "title": "Kontakt | GLS Sprachenzentrum",
+  "description": "Kontakt zu GLS Sprachenzentrum: Telefon, WhatsApp und Adressen unserer Deutschzentren in Casablanca, Rabat, Marrakesch, Kénitra, Salé und Agadir.",
+  "canonical": "https://gls-sprachzentrum.ma/de/contact",
+  "hreflang": [
+   "fr",
+   "en",
+   "de",
+   "ar",
+   "x-default"
+  ],
+  "h1": [
+   "Kontaktieren Sie uns"
+  ],
+  "h2": [
+   "Unsere Zentren in Marokko",
+   "Noch Fragen?Kontaktieren Sie uns!",
+   "Senden Sie uns eine Nachricht",
+   "GLS-Anmeldung",
+   "Bewerbung – GLS-Gruppe",
+   "Kostenlose Beratung"
+  ],
+  "has_courses_deadlink": false,
+  "jsonld": 0
+ },
+ "/de/demande-attestation": {
+  "status": 200,
+  "title": "Teilnahmebescheinigung anfordern | GLS Sprachenzentrum",
+  "description": "Deutschschule und Sprachzentrum in Marokko: Deutschkurse A1–C1, Goethe-Vorbereitung, Zertifikate und Studienweg nach Deutschland. 6 Standorte.",
+  "canonical": "https://gls-sprachzentrum.ma/de/demande-attestation",
+  "hreflang": [
+   "fr",
+   "en",
+   "de",
+   "ar",
+   "x-default"
+  ],
+  "h1": [
+   "Fordern Sie Ihre Teilnahmebescheinigung an"
+  ],
+  "h2": [
+   "GLS-Anmeldung",
+   "Bewerbung – GLS-Gruppe",
+   "Kostenlose Beratung"
+  ],
+  "has_courses_deadlink": false,
+  "jsonld": 0
+ },
+ "/de/discover-your-level": {
+  "status": 200,
+  "title": "Kostenloser Deutsch-Einstufungstest online (A1–C1) | GLS",
+  "description": "Kostenloser Deutsch-Einstufungstest online: Beantworten Sie kurze Quiz von A1 bis C1, finden Sie Ihr Deutschniveau und wählen Sie den passenden GLS-Kurs.",
+  "canonical": "https://gls-sprachzentrum.ma/de/discover-your-level",
+  "hreflang": [
+   "fr",
+   "en",
+   "de",
+   "ar",
+   "x-default"
+  ],
+  "h1": [
+   "Entdecken Sie Ihr Deutschniveau"
+  ],
+  "h2": [
+   "Wählen Sie Ihr Quiz!",
+   "Ihr GLS-Niveau (A1 → C1)",
+   "Spezialisierte Deutschkurse",
+   "Commencez dès aujourd’hui !",
+   "Noch Fragen?Kontaktieren Sie uns!",
+   "GLS-Anmeldung",
+   "Bewerbung – GLS-Gruppe",
+   "Kostenlose Beratung"
+  ],
+  "has_courses_deadlink": false,
+  "jsonld": 0
+ },
+ "/de/exams/gls": {
+  "status": 200,
+  "title": "GLS-Prüfung | Demnächst verfügbar",
+  "description": "Die GLS-Prüfung kommt bald nach Marokko. Erfahren Sie, was sich ändert, und bereiten Sie sich schon jetzt mit den GLS-Deutschkursen von A1 bis C1 vor.",
+  "canonical": "https://gls-sprachzentrum.ma/de/exams/gls",
+  "hreflang": [
+   "fr",
+   "en",
+   "de",
+   "ar",
+   "x-default"
+  ],
+  "h1": [
+   "Eine große Veränderung steht bevor.Die offizielle GLS-Prüfung – bald in Marokko!"
+  ],
+  "h2": [
+   "GLS-Anmeldung",
+   "Bewerbung – GLS-Gruppe",
+   "Kostenlose Beratung"
+  ],
+  "has_courses_deadlink": false,
+  "jsonld": 0
+ },
+ "/de/exams/goethe": {
+  "status": 200,
+  "title": "Goethe-Prüfung B1 & B2 – Vorbereitung in Marokko | GLS",
+  "description": "Vorbereitung auf das Goethe-Zertifikat B1 und B2 in Marokko: Deutschkurse A1 bis C1, Probeprüfungen und Unterstützung bei der Anmeldung zur offiziellen Goethe-Prüfung.",
+  "canonical": "https://gls-sprachzentrum.ma/de/exams/goethe",
+  "hreflang": [
+   "fr",
+   "en",
+   "de",
+   "ar",
+   "x-default"
+  ],
+  "h1": [
+   "Vorbereitung auf die Goethe-Prüfung in Marokko"
+  ],
+  "h2": [
+   "Ihr Weg von GLS-Kursen zur Goethe-Prüfung",
+   "Ihr Weg von GLS-Prüfungen zum Goethe-Zertifikat",
+   "Was Sie vor der Goethe-Prüfung beherrschen müssen",
+   "Nach dem Bestehen Ihrer Niveauprüfung",
+   "Alle Prüfungen vor Ort!",
+   "Fragen zur Goethe-Prüfung?Kontaktieren Sie uns!",
+   "GLS-Anmeldung",
+   "Bewerbung – GLS-Gruppe",
+   "Kostenlose Beratung"
+  ],
+  "has_courses_deadlink": false,
+  "jsonld": 0
+ },
+ "/de/exams/osd": {
+  "status": 200,
+  "title": "ÖSD-Prüfung B1 & B2 in Marokko – Vorbereitung | GLS",
+  "description": "ÖSD-Prüfung in Marokko: Vorbereitung auf ÖSD A1 bis B2 bei GLS – Training für Lesen, Hören, Schreiben und Sprechen, Probeprüfungen und Anmeldung zur offiziellen Prüfung.",
+  "canonical": "https://gls-sprachzentrum.ma/de/exams/osd",
+  "hreflang": [
+   "fr",
+   "en",
+   "de",
+   "ar",
+   "x-default"
+  ],
+  "h1": [
+   "ÖSD-Prüfung in Marokko – Vorbereitung und Zertifikat"
+  ],
+  "h2": [
+   "Ihr Weg von GLS-Kursen zur ÖSD-Prüfung",
+   "Ihr Weg von GLS-Kursen zum ÖSD-Zertifikat",
+   "Was Sie vor der ÖSD-Prüfung beherrschen müssen",
+   "ÖSD-Prüfung B1 (ÖSD Zertifikat B1)",
+   "ÖSD-Prüfung B2 (ÖSD Zertifikat B2)",
+   "Nach dem Bestehen Ihrer Niveauprüfung",
+   "Alle Prüfungen vor Ort!",
+   "Fragen zur ÖSD-Prüfung?&lt;br&gt;Kontaktieren Sie uns!",
+   "GLS-Anmeldung",
+   "Bewerbung – GLS-Gruppe",
+   "Kostenlose Beratung"
+  ],
+  "has_courses_deadlink": false,
+  "jsonld": 0
+ },
+ "/de/faq": {
+  "status": 200,
+  "title": "FAQ – Deutschkurse bei GLS in Marokko",
+  "description": "Antworten auf häufige Fragen zu den Deutschkursen von GLS in Marokko: Niveaus, Kurszeiten, Preise, Anmeldung, Online-Kurse sowie ÖSD- und Goethe-Prüfungen.",
+  "canonical": "https://gls-sprachzentrum.ma/de/faq",
+  "hreflang": [
+   "fr",
+   "en",
+   "de",
+   "ar",
+   "x-default"
+  ],
+  "h1": [
+   "Häufig gestellte Fragen"
+  ],
+  "h2": [
+   "Heute anfangen!",
+   "Fragen zur Goethe-Prüfung?Kontaktieren Sie uns!",
+   "GLS-Anmeldung",
+   "Bewerbung – GLS-Gruppe",
+   "Kostenlose Beratung"
+  ],
+  "has_courses_deadlink": false,
+  "jsonld": 0
+ },
+ "/de/feedback": {
+  "status": 200,
+  "title": "Ihr Feedback | GLS Sprachenzentrum",
+  "description": "Deutschschule und Sprachzentrum in Marokko: Deutschkurse A1–C1, Goethe-Vorbereitung, Zertifikate und Studienweg nach Deutschland. 6 Standorte.",
+  "canonical": "https://gls-sprachzentrum.ma/de/feedback",
+  "hreflang": [
+   "fr",
+   "en",
+   "de",
+   "ar",
+   "x-default"
+  ],
+  "h1": [
+   "Teilen Sie Ihr Feedback"
+  ],
+  "h2": [
+   "GLS-Anmeldung",
+   "Bewerbung – GLS-Gruppe",
+   "Kostenlose Beratung"
+  ],
+  "has_courses_deadlink": false,
+  "jsonld": 0
+ },
+ "/de/gls-inscription": {
+  "status": 200,
+  "title": "Anmeldung zum Deutschkurs | GLS Sprachenzentrum",
+  "description": "Melden Sie sich online für einen Deutschkurs bei GLS an: Zentrum, Niveau und Kurszeit wählen. Schnelle Rückmeldung von unserem Team.",
+  "canonical": "https://gls-sprachzentrum.ma/de/gls-inscription",
+  "hreflang": [
+   "fr",
+   "en",
+   "de",
+   "ar",
+   "x-default"
+  ],
+  "h1": [
+   "GLS-Anmeldung"
+  ],
+  "h2": [
+   "GLS-Anmeldung",
+   "Bewerbung – GLS-Gruppe",
+   "Kostenlose Beratung"
+  ],
+  "has_courses_deadlink": false,
+  "jsonld": 0
+ },
+ "/de/intensive-courses": {
+  "status": 200,
+  "title": "Deutsch-Intensivkurse in Marokko – A1 bis C1 | GLS",
+  "description": "Deutsch-Intensivkurse in Marokko von A1 bis C1: Gruppen von Montag bis Freitag in 6 GLS-Zentren, Vorbereitung auf ÖSD und Goethe. Online-Anmeldung.",
+  "canonical": "https://gls-sprachzentrum.ma/de/intensive-courses",
+  "hreflang": [
+   "fr",
+   "en",
+   "de",
+   "ar",
+   "x-default"
+  ],
+  "h1": [
+   "Intensive Deutschkurse – GLS Sprachenzentrum"
+  ],
+  "h2": [
+   "Intensive Deutschkurse",
+   "Kostenlose Beratung buchen",
+   "Heute anfangen!",
+   "Fragen zur Goethe-Prüfung?Kontaktieren Sie uns!",
+   "GLS-Anmeldung",
+   "Bewerbung – GLS-Gruppe",
+   "Kostenlose Beratung"
+  ],
+  "has_courses_deadlink": false,
+  "jsonld": 0
+ },
+ "/de/niveaux/a1": {
+  "status": 200,
+  "title": "Deutschkurs A1 für Anfänger in Marokko | GLS",
+  "description": "Deutschkurs A1 für Anfänger in Marokko: Lernen Sie bei GLS die Grundlagen der deutschen Sprache – in einem unserer 6 Zentren oder online, morgens bis abends.",
+  "canonical": "https://gls-sprachzentrum.ma/de/niveaux/a1",
+  "hreflang": [
+   "fr",
+   "en",
+   "de",
+   "ar",
+   "x-default"
+  ],
+  "h1": [
+   "Deutschkurs A1 – Deutsch für Anfänger"
+  ],
+  "h2": [
+   "Deutschkurs A1 – Vorteile",
+   "Informationen über unsere Deutschkurse",
+   "Deutsch A1 – Starten Sie Ihre Sprachreise",
+   "Ein klares und strukturiertes Programm",
+   "Deutsch sprechen ab der ersten Woche",
+   "Was Sie auf Niveau A1 lernen",
+   "Ihr Weg von GLS zur ÖSD-Prüfung",
+   "Bereit, Ihren A1-Kurs bei GLS zu beginnen?",
+   "GLS-Anmeldung",
+   "Bewerbung – GLS-Gruppe",
+   "Kostenlose Beratung"
+  ],
+  "has_courses_deadlink": false,
+  "jsonld": 0
+ },
+ "/de/niveaux/a2": {
+  "status": 200,
+  "title": "Deutschkurs A2 in Marokko | GLS Sprachenzentrum",
+  "description": "Deutschkurs A2 in Marokko: Festigen Sie Ihre Grundlagen, sprechen Sie über Alltagsthemen und bereiten Sie sich bei GLS auf B1 vor – vor Ort oder online.",
+  "canonical": "https://gls-sprachzentrum.ma/de/niveaux/a2",
+  "hreflang": [
+   "fr",
+   "en",
+   "de",
+   "ar",
+   "x-default"
+  ],
+  "h1": [
+   "Deutschkurs A2 – Grundlagen festigen"
+  ],
+  "h2": [
+   "Deutschkurs A2 – Vorteile",
+   "Informationen über unsere Deutschkurse",
+   "Deutsch A2 – Entwickeln Sie Ihre echte Kommunikation",
+   "Von A1-Grundlagen zu A2-Vertrauen",
+   "Mit mehr Leichtigkeit sprechen",
+   "Was Sie auf Niveau A2 lernen",
+   "Ihr Weg von GLS zur ÖSD-Prüfung",
+   "Bereit, Ihren A2-Kurs bei GLS zu beginnen?",
+   "GLS-Anmeldung",
+   "Bewerbung – GLS-Gruppe",
+   "Kostenlose Beratung"
+  ],
+  "has_courses_deadlink": false,
+  "jsonld": 0
+ },
+ "/de/niveaux/b1": {
+  "status": 200,
+  "title": "Deutschkurs B1 in Marokko | GLS Sprachenzentrum",
+  "description": "Deutschkurs B1 in Marokko: das Niveau, das meist für eine Ausbildung in Deutschland verlangt wird. Vorbereitung bei GLS und danach ÖSD- oder Goethe-Prüfung B1.",
+  "canonical": "https://gls-sprachzentrum.ma/de/niveaux/b1",
+  "hreflang": [
+   "fr",
+   "en",
+   "de",
+   "ar",
+   "x-default"
+  ],
+  "h1": [
+   "Deutschkurs B1 – Mittelstufe"
+  ],
+  "h2": [
+   "Deutschkurs B1 – Vorteile",
+   "Informationen über unsere Deutschkurse",
+   "Ihr Weg von GLS zur ÖSD-Prüfung",
+   "Deutsch B1 – Sprechen mit mehr Selbständigkeit",
+   "Von einfachem Deutsch zu praktischem Deutsch",
+   "Verbessern Sie Ihre tägliche Kommunikation",
+   "Erworbene Kompetenzen auf Niveau B1",
+   "Bereit, Ihren B1-Kurs bei GLS zu beginnen?",
+   "GLS-Anmeldung",
+   "Bewerbung – GLS-Gruppe",
+   "Kostenlose Beratung"
+  ],
+  "has_courses_deadlink": false,
+  "jsonld": 0
+ },
+ "/de/niveaux/b2": {
+  "status": 200,
+  "title": "Deutschkurs B2 in Marokko | GLS Sprachenzentrum",
+  "description": "Deutschkurs B2 in Marokko: oft verlangt für das Studienkolleg oder die Arbeit in Deutschland. Bereiten Sie sich bei GLS auf die ÖSD- oder Goethe-Prüfung B2 vor.",
+  "canonical": "https://gls-sprachzentrum.ma/de/niveaux/b2",
+  "hreflang": [
+   "fr",
+   "en",
+   "de",
+   "ar",
+   "x-default"
+  ],
+  "h1": [
+   "Deutschkurs B2 – gute Mittelstufe"
+  ],
+  "h2": [
+   "Deutschkurs B2 – Vorteile",
+   "Informationen über unsere Deutschkurse",
+   "Ihr Weg von GLS zur ÖSD-Prüfung",
+   "Deutsch B2 – Beherrschung und fortgeschrittene Kommunikation",
+   "Von funktionalem Deutsch zu fortgeschrittenem Deutsch",
+   "Entwickeln Sie Ihre Leichtigkeit und Präzision",
+   "Erworbene Kompetenzen auf Niveau B2",
+   "Bereit, Ihren B2-Kurs bei GLS zu beginnen?",
+   "GLS-Anmeldung",
+   "Bewerbung – GLS-Gruppe",
+   "Kostenlose Beratung"
+  ],
+  "has_courses_deadlink": false,
+  "jsonld": 0
+ },
+ "/de/niveaux/c1": {
+  "status": 200,
+  "title": "Deutschkurs C1 in Marokko | GLS Sprachenzentrum",
+  "description": "Deutschkurs C1 in Marokko: sicheres, präzises Deutsch für Studium und Beruf in Deutschland. Gruppen in den GLS-Zentren und online.",
+  "canonical": "https://gls-sprachzentrum.ma/de/niveaux/c1",
+  "hreflang": [
+   "fr",
+   "en",
+   "de",
+   "ar",
+   "x-default"
+  ],
+  "h1": [
+   "Deutschkurs C1 – fortgeschrittene Sprachkenntnisse"
+  ],
+  "h2": [
+   "Deutschkurs C1 – Vorteile",
+   "Informationen über unsere Deutschkurse",
+   "Ihr Weg von GLS zur ÖSD-Prüfung",
+   "Deutsch C1 – Fortgeschrittene Beherrschung und Autonomie",
+   "Von fortgeschrittenem Deutsch zu expertenhafter Beherrschung",
+   "Perfektionieren Sie Ihre Flüssigkeit und Ihren Stil",
+   "Erworbene Kompetenzen auf Niveau C1",
+   "Bereit, Ihren C1-Kurs bei GLS zu beginnen?",
+   "GLS-Anmeldung",
+   "Bewerbung – GLS-Gruppe",
+   "Kostenlose Beratung"
+  ],
+  "has_courses_deadlink": false,
+  "jsonld": 0
+ },
+ "/de/online-courses": {
+  "status": 200,
+  "title": "Deutschkurs online – Deutsch online lernen (A1–C1) | GLS",
+  "description": "Deutsch online lernen mit GLS: Live-Deutschkurse in Gruppen von A1 bis C1, morgens, mittags, nachmittags oder abends – überall in Marokko.",
+  "canonical": "https://gls-sprachzentrum.ma/de/online-courses",
+  "hreflang": [
+   "fr",
+   "en",
+   "de",
+   "ar",
+   "x-default"
+  ],
+  "h1": [
+   "Deutsch online lernen"
+  ],
+  "h2": [
+   "Informationen zu unseren Online-Kursen",
+   "Highlights der Online-Kurse",
+   "Unsere Gruppen – Online-Deutschkurse",
+   "Vormittagsgruppen",
+   "Mittagsgruppen",
+   "Nachmittagsgruppen",
+   "Abendgruppen",
+   "GLS ist auch online!",
+   "Erfahren Sie mehr über unsere Online-Deutschkurse",
+   "9onsol Talks – Der deutsche Traum | Folge 1",
+   "Folgenübersicht",
+   "Ganz einfach!Man muss es nicht kompliziert machen.",
+   "WhatsApp-Support",
+   "GLS-Anmeldung",
+   "Bewerbung – GLS-Gruppe",
+   "Kostenlose Beratung"
+  ],
+  "has_courses_deadlink": false,
+  "jsonld": 0
+ },
+ "/de/partners/fc-marokko": {
+  "status": 200,
+  "title": "FC Marokko – Offizieller Partner | GLS Sprachenzentrum",
+  "description": "GLS Sprachenzentrum und FC Marokko: eine offizielle Partnerschaft, die deutsche Sprache, Sport und Jugend in Marokko verbindet.",
+  "canonical": "https://gls-sprachzentrum.ma/de/partners/fc-marokko",
+  "hreflang": [
+   "fr",
+   "en",
+   "de",
+   "ar",
+   "x-default"
+  ],
+  "h1": [
+   "GLS x FC Marokko"
+  ],
+  "h2": [
+   "Zwei Institutionen, eine Mission: junge Menschen wachsen lassen.",
+   "FC Marokko Herne in Deutschland",
+   "Drei Handlungsfelder, ein gemeinsames Ziel.",
+   "Auf dem Platz mit FC Marokko",
+   "Werden Sie unser nächster Partner.",
+   "GLS-Anmeldung",
+   "Bewerbung – GLS-Gruppe",
+   "Kostenlose Beratung"
+  ],
+  "has_courses_deadlink": false,
+  "jsonld": 0
+ },
+ "/de/pricing": {
+  "status": 200,
+  "title": "Deutschkurs-Preise in Marokko | GLS Sprachenzentrum",
+  "description": "Preise der Deutschkurse bei GLS in Marokko: 1.300 bis 1.400 DH pro Monat in unseren Zentren, 1.000 DH pro Monat online, plus einmalig 500 DH Anmeldegebühr.",
+  "canonical": "https://gls-sprachzentrum.ma/de/pricing",
+  "hreflang": [
+   "fr",
+   "en",
+   "de",
+   "ar",
+   "x-default"
+  ],
+  "h1": [
+   "Einfache und erschwingliche Preise für alle Studierenden"
+  ],
+  "h2": [
+   "Online-Kurse",
+   "Worauf warten Sie noch?",
+   "GLS-Anmeldung",
+   "Bewerbung – GLS-Gruppe",
+   "Kostenlose Beratung"
+  ],
+  "has_courses_deadlink": false,
+  "jsonld": 0
+ },
+ "/de/privacy": {
+  "status": 200,
+  "title": "Datenschutzrichtlinie",
+  "description": "Deutschschule und Sprachzentrum in Marokko: Deutschkurse A1–C1, Goethe-Vorbereitung, Zertifikate und Studienweg nach Deutschland. 6 Standorte.",
+  "canonical": "https://gls-sprachzentrum.ma/de/privacy",
+  "hreflang": [
+   "fr",
+   "en",
+   "de",
+   "ar",
+   "x-default"
+  ],
+  "h1": [
+   "Datenschutzrichtlinie"
+  ],
+  "h2": [
+   "Datenschutzrichtlinie des GLS Sprachenzentrum",
+   "Fragen zur Goethe-Prüfung?Kontaktieren Sie uns!",
+   "GLS-Anmeldung",
+   "Bewerbung – GLS-Gruppe",
+   "Kostenlose Beratung"
+  ],
+  "has_courses_deadlink": false,
+  "jsonld": 0
+ },
+ "/de/sites/marrakech": {
+  "status": 200,
+  "title": "Deutschkurs in Marrakesch – A1 bis C1 | GLS Sprachenzentrum",
+  "description": "GLS Sprachenzentrum Marrakesch: Deutschkurse von A1 bis C1, Gruppen vom Morgen bis zum Abend, Vorbereitung auf ÖSD und Goethe. Adresse, Kurszeiten und Anmeldung.",
+  "canonical": "https://gls-sprachzentrum.ma/de/sites/marrakech",
+  "hreflang": [
+   "fr",
+   "en",
+   "de",
+   "ar",
+   "x-default"
+  ],
+  "h1": [
+   "Deutschkurse in Marrakesch – GLS Sprachenzentrum"
+  ],
+  "h2": [
+   "Willkommen bei GLS Marrakech",
+   "Was wir anbieten",
+   "Informationen über unsere Deutschkurse",
+   "Unsere Gruppen – GLS Marrakech",
+   "10:00 – 12:00 • Vormittagsgruppen",
+   "15:00 – 17:00 • Mittagsgruppen",
+   "17:00 – 19:00 • Nachmittagsgruppen",
+   "19:00 – 21:00 • Abendgruppen",
+   "Deutshow – Folge 3Castings in Marrakech",
+   "Bereit, Ihre Deutschreisein Marrakech zu beginnen?",
+   "Google-Bewertungen – GLS Marrakech",
+   "Kontaktieren Sie uns",
+   "WhatsApp-Support",
+   "GLS-Anmeldung",
+   "Bewerbung – GLS-Gruppe",
+   "Kostenlose Beratung"
+  ],
+  "has_courses_deadlink": false,
+  "jsonld": 1
+ },
+ "/de/student-stories": {
+  "status": 200,
+  "title": "Erfahrungsberichte – GLS Sprachenzentrum",
+  "description": "Erfahren Sie, wie marokkanische Studierende dank der Unterstützung von GLS nach Deutschland kamen – Ausbildung, Studienkolleg, Arbeitsverträge, Universitätsstudium und mehr.",
+  "canonical": "https://gls-sprachzentrum.ma/de/student-stories",
+  "hreflang": [
+   "fr",
+   "en",
+   "de",
+   "ar",
+   "x-default"
+  ],
+  "h1": [
+   "Von Marokko nach Deutschland"
+  ],
+  "h2": [
+   "Entdecken Sie unsere Studierenden",
+   "GLS-Anmeldung",
+   "Bewerbung – GLS-Gruppe",
+   "Kostenlose Beratung"
+  ],
+  "has_courses_deadlink": false,
+  "jsonld": 0
+ },
+ "/de/studienkollegs": {
+  "status": 200,
+  "title": "Studienkollegs in Deutschland: Liste & Zulassung | GLS",
+  "description": "Alle staatlichen Studienkollegs in Deutschland mit Aufnahmebedingungen und Bewerbungsfristen. GLS bereitet Sie in Marokko auf das nötige Deutschniveau vor.",
+  "canonical": "https://gls-sprachzentrum.ma/de/studienkollegs",
+  "hreflang": [
+   "fr",
+   "en",
+   "de",
+   "ar",
+   "x-default"
+  ],
+  "h1": [
+   "Studienkollegs in Deutschland"
+  ],
+  "h2": [
+   "Studienkolleg des KIT (Karlsruher Institut für Technologie)",
+   "Was ist ein Studienkolleg?",
+   "Welches Deutschniveau braucht man für das Studienkolleg?",
+   "GLS-Anmeldung",
+   "Bewerbung – GLS-Gruppe",
+   "Kostenlose Beratung"
+  ],
+  "has_courses_deadlink": false,
+  "jsonld": 0
+ },
+ "/de/studienkollegs?page=1": {
+  "status": 200,
+  "title": "Studienkollegs in Deutschland: Liste & Zulassung | GLS",
+  "description": "Alle staatlichen Studienkollegs in Deutschland mit Aufnahmebedingungen und Bewerbungsfristen. GLS bereitet Sie in Marokko auf das nötige Deutschniveau vor.",
+  "canonical": "https://gls-sprachzentrum.ma/de/studienkollegs",
+  "hreflang": [
+   "fr",
+   "en",
+   "de",
+   "ar",
+   "x-default"
+  ],
+  "h1": [
+   "Studienkollegs in Deutschland"
+  ],
+  "h2": [
+   "Studienkolleg des KIT (Karlsruher Institut für Technologie)",
+   "Was ist ein Studienkolleg?",
+   "Welches Deutschniveau braucht man für das Studienkolleg?",
+   "GLS-Anmeldung",
+   "Bewerbung – GLS-Gruppe",
+   "Kostenlose Beratung"
+  ],
+  "has_courses_deadlink": false,
+  "jsonld": 0
+ },
+ "/de/studienkollegs?page=2": {
+  "status": 200,
+  "title": "Studienkollegs in Deutschland: Liste & Zulassung | GLS – Seite 2",
+  "description": "Alle staatlichen Studienkollegs in Deutschland mit Aufnahmebedingungen und Bewerbungsfristen. GLS bereitet Sie in Marokko auf das nötige Deutschniveau vor.",
+  "canonical": "https://gls-sprachzentrum.ma/de/studienkollegs?page=2",
+  "hreflang": [
+   "fr",
+   "en",
+   "de",
+   "ar",
+   "x-default"
+  ],
+  "h1": [
+   "Studienkollegs in Deutschland"
+  ],
+  "h2": [
+   "Studienkolleg des KIT (Karlsruher Institut für Technologie)",
+   "Was ist ein Studienkolleg?",
+   "Welches Deutschniveau braucht man für das Studienkolleg?",
+   "GLS-Anmeldung",
+   "Bewerbung – GLS-Gruppe",
+   "Kostenlose Beratung"
+  ],
+  "has_courses_deadlink": false,
+  "jsonld": 0
+ },
+ "/de/terms": {
+  "status": 200,
+  "title": "Allgemeine Geschäftsbedingungen",
+  "description": "Deutschschule und Sprachzentrum in Marokko: Deutschkurse A1–C1, Goethe-Vorbereitung, Zertifikate und Studienweg nach Deutschland. 6 Standorte.",
+  "canonical": "https://gls-sprachzentrum.ma/de/terms",
+  "hreflang": [
+   "fr",
+   "en",
+   "de",
+   "ar",
+   "x-default"
+  ],
+  "h1": [
+   "Allgemeine Geschäftsbedingungen"
+  ],
+  "h2": [
+   "Allgemeine Geschäftsbedingungen des GLS Sprachenzentrum",
+   "Fragen zur Goethe-Prüfung?Kontaktieren Sie uns!",
+   "GLS-Anmeldung",
+   "Bewerbung – GLS-Gruppe",
+   "Kostenlose Beratung"
+  ],
+  "has_courses_deadlink": false,
+  "jsonld": 0
+ },
+ "/en": {
+  "status": 200,
+  "title": "Learn German in Morocco | German Courses at GLS",
+  "description": "GLS Sprachenzentrum: German courses from A1 to C1 in Casablanca, Rabat, Marrakech, Kénitra, Salé, Agadir and online, with ÖSD and Goethe exam preparation.",
+  "canonical": "https://gls-sprachzentrum.ma/en",
+  "hreflang": [
+   "fr",
+   "en",
+   "de",
+   "ar",
+   "x-default"
+  ],
+  "h1": [
+   "L e a r n G e r m a n i n M o r o c c o Y o u r f i r s t s t e p t o w a r d s G e r m a n y"
+  ],
+  "h2": [
+   "Learn. Connect. Discover.",
+   "Our GLS Centers",
+   "Join Morocco&#039;s highest-rated German school",
+   "VIDEO TESTIMONIALS",
+   "Starting Soon!",
+   "Our Courses",
+   "Intensive German Courses",
+   "Online Courses &amp; Exams",
+   "Apprendre l’allemandAvecGLS Maroc",
+   "Welcome to9onsol's Talks",
+   "OUR VIDEOS",
+   "Our Cooperation Partners",
+   "Any questions?Contact us!",
+   "GLS Registration",
+   "Apply – GLS Group",
+   "Free Consultation"
+  ],
+  "has_courses_deadlink": false,
+  "jsonld": 1
+ },
+ "/en/about": {
+  "status": 200,
+  "title": "About GLS – German Language School in Morocco",
+  "description": "GLS Sprachenzentrum is a German language school in Morocco with centres in Casablanca, Rabat, Marrakech, Kénitra, Salé and Agadir, and online courses.",
+  "canonical": "https://gls-sprachzentrum.ma/en/about",
+  "hreflang": [
+   "fr",
+   "en",
+   "de",
+   "ar",
+   "x-default"
+  ],
+  "h1": [
+   "GLS Sprachenzentrum – The German language school in Morocco"
+  ],
+  "h2": [
+   "Learn German with experts in Morocco",
+   "Intensive Courses &amp; Online Courses",
+   "Fair and accessible prices",
+   "More than a school — a community",
+   "Exams &amp; Certifications",
+   "Start today!",
+   "Questions?Contact us!",
+   "GLS Registration",
+   "Apply – GLS Group",
+   "Free Consultation"
+  ],
+  "has_courses_deadlink": false,
+  "jsonld": 0
+ },
+ "/en/blog": {
+  "status": 200,
+  "title": "GLS Blog – Tips & Resources",
+  "description": "Practical tips, guides and news from GLS Sprachenzentrum to help you learn German and prepare your project in Germany.",
+  "canonical": "https://gls-sprachzentrum.ma/en/blog",
+  "hreflang": [
+   "fr",
+   "en",
+   "de",
+   "ar",
+   "x-default"
+  ],
+  "h1": [
+   "GLS Tips & Resources"
+  ],
+  "h2": [
+   "Latest Articles",
+   "Ready to start your German course?",
+   "GLS Registration",
+   "Apply – GLS Group",
+   "Free Consultation"
+  ],
+  "has_courses_deadlink": false,
+  "jsonld": 0
+ },
+ "/en/certificate-check": {
+  "status": 200,
+  "title": "Certificate Verification",
+  "description": "Check online that a GLS Sprachenzentrum certificate is genuine: enter the certificate number to display its details.",
+  "canonical": "https://gls-sprachzentrum.ma/en/certificate-check",
+  "hreflang": [
+   "fr",
+   "en",
+   "de",
+   "ar",
+   "x-default"
+  ],
+  "h1": [
+   "Verify a GLS Certificate"
+  ],
+  "h2": [
+   "GLS Registration",
+   "Apply – GLS Group",
+   "Free Consultation"
+  ],
+  "has_courses_deadlink": false,
+  "jsonld": 0
+ },
+ "/en/contact": {
+  "status": 200,
+  "title": "Contact | GLS Sprachenzentrum",
+  "description": "Contact GLS Sprachenzentrum: phone, WhatsApp and address of our German language centres in Casablanca, Rabat, Marrakech, Kénitra, Salé and Agadir.",
+  "canonical": "https://gls-sprachzentrum.ma/en/contact",
+  "hreflang": [
+   "fr",
+   "en",
+   "de",
+   "ar",
+   "x-default"
+  ],
+  "h1": [
+   "Contact us"
+  ],
+  "h2": [
+   "Our Centers in Morocco",
+   "Any questions?Contact us!",
+   "Send us a message",
+   "GLS Registration",
+   "Apply – GLS Group",
+   "Free Consultation"
+  ],
+  "has_courses_deadlink": false,
+  "jsonld": 0
+ },
+ "/en/demande-attestation": {
+  "status": 200,
+  "title": "Request a participation attestation | GLS Sprachenzentrum",
+  "description": "German language center in Morocco: intensive A1–C1 courses, Goethe exam prep and certifications. Six centers nationwide.",
+  "canonical": "https://gls-sprachzentrum.ma/en/demande-attestation",
+  "hreflang": [
+   "fr",
+   "en",
+   "de",
+   "ar",
+   "x-default"
+  ],
+  "h1": [
+   "Request your participation attestation"
+  ],
+  "h2": [
+   "GLS Registration",
+   "Apply – GLS Group",
+   "Free Consultation"
+  ],
+  "has_courses_deadlink": false,
+  "jsonld": 0
+ },
+ "/en/discover-your-level": {
+  "status": 200,
+  "title": "Free German Level Test Online (A1–C1) | GLS",
+  "description": "Free online German level test: answer short quizzes from A1 to C1 to find your German level, then choose the right GLS course.",
+  "canonical": "https://gls-sprachzentrum.ma/en/discover-your-level",
+  "hreflang": [
+   "fr",
+   "en",
+   "de",
+   "ar",
+   "x-default"
+  ],
+  "h1": [
+   "Discover your German level"
+  ],
+  "h2": [
+   "Select your Quiz!",
+   "Your GLS Level (A1 → C1)",
+   "Specialized German courses",
+   "Commencez dès aujourd’hui !",
+   "Any Questions?Contact us!",
+   "GLS Registration",
+   "Apply – GLS Group",
+   "Free Consultation"
+  ],
+  "has_courses_deadlink": false,
+  "jsonld": 0
+ },
+ "/en/exams/gls": {
+  "status": 200,
+  "title": "GLS Exam | Coming Soon",
+  "description": "The GLS exam is coming soon to Morocco. Find out what changes and start preparing now with GLS German courses from A1 to C1.",
+  "canonical": "https://gls-sprachzentrum.ma/en/exams/gls",
+  "hreflang": [
+   "fr",
+   "en",
+   "de",
+   "ar",
+   "x-default"
+  ],
+  "h1": [
+   "A big change is coming.The official GLS exam – coming soon to Morocco!"
+  ],
+  "h2": [
+   "GLS Registration",
+   "Apply – GLS Group",
+   "Free Consultation"
+  ],
+  "has_courses_deadlink": false,
+  "jsonld": 0
+ },
+ "/en/exams/goethe": {
+  "status": 200,
+  "title": "Goethe Exam Preparation in Morocco (A1–C1) | GLS",
+  "description": "Prepare for the Goethe-Zertifikat in Morocco with GLS: German courses A1 to C1, mock exams and help registering for the official Goethe exam.",
+  "canonical": "https://gls-sprachzentrum.ma/en/exams/goethe",
+  "hreflang": [
+   "fr",
+   "en",
+   "de",
+   "ar",
+   "x-default"
+  ],
+  "h1": [
+   "Goethe exam preparation in Morocco"
+  ],
+  "h2": [
+   "Your journey from GLS courses to the Goethe exam",
+   "Your path from GLS exams to Goethe certificate",
+   "What you must master before the Goethe exam",
+   "After passing your level exam",
+   "All exams on site!",
+   "Questions about the Goethe exam?Contact us!",
+   "GLS Registration",
+   "Apply – GLS Group",
+   "Free Consultation"
+  ],
+  "has_courses_deadlink": false,
+  "jsonld": 0
+ },
+ "/en/exams/osd": {
+  "status": 200,
+  "title": "ÖSD Exam in Morocco: B1 & B2 Preparation | GLS",
+  "description": "Prepare for the ÖSD exam in Morocco with GLS: German courses A1 to B2, internal mock exams, then registration for the official ÖSD exam. 6 centres and online.",
+  "canonical": "https://gls-sprachzentrum.ma/en/exams/osd",
+  "hreflang": [
+   "fr",
+   "en",
+   "de",
+   "ar",
+   "x-default"
+  ],
+  "h1": [
+   "ÖSD exam in Morocco – preparation and certification"
+  ],
+  "h2": [
+   "Your journey from GLS courses to the ÖSD exam",
+   "Your path from GLS courses to ÖSD certificate",
+   "What you must master before the ÖSD exam",
+   "ÖSD B1 exam (ÖSD Zertifikat B1)",
+   "ÖSD B2 exam (ÖSD Zertifikat B2)",
+   "After passing your level exam",
+   "All exams on site!",
+   "Questions about the ÖSD exam?&lt;br&gt;Contact us!",
+   "GLS Registration",
+   "Apply – GLS Group",
+   "Free Consultation"
+  ],
+  "has_courses_deadlink": false,
+  "jsonld": 0
+ },
+ "/en/faq": {
+  "status": 200,
+  "title": "FAQ – German Courses at GLS in Morocco",
+  "description": "Answers to frequent questions about GLS German courses in Morocco: levels, schedules, prices, registration, online courses and ÖSD or Goethe exams.",
+  "canonical": "https://gls-sprachzentrum.ma/en/faq",
+  "hreflang": [
+   "fr",
+   "en",
+   "de",
+   "ar",
+   "x-default"
+  ],
+  "h1": [
+   "Frequently Asked Questions"
+  ],
+  "h2": [
+   "Get started today!",
+   "Questions about the Goethe exam?Contact us!",
+   "GLS Registration",
+   "Apply – GLS Group",
+   "Free Consultation"
+  ],
+  "has_courses_deadlink": false,
+  "jsonld": 0
+ },
+ "/en/feedback": {
+  "status": 200,
+  "title": "Your feedback | GLS Sprachenzentrum",
+  "description": "German language center in Morocco: intensive A1–C1 courses, Goethe exam prep and certifications. Six centers nationwide.",
+  "canonical": "https://gls-sprachzentrum.ma/en/feedback",
+  "hreflang": [
+   "fr",
+   "en",
+   "de",
+   "ar",
+   "x-default"
+  ],
+  "h1": [
+   "Share your feedback"
+  ],
+  "h2": [
+   "GLS Registration",
+   "Apply – GLS Group",
+   "Free Consultation"
+  ],
+  "has_courses_deadlink": false,
+  "jsonld": 0
+ },
+ "/en/gls-inscription": {
+  "status": 200,
+  "title": "Enrol in a German course | GLS Sprachenzentrum",
+  "description": "Enrol online in a GLS German course: choose your centre, level and schedule. Quick reply from our team.",
+  "canonical": "https://gls-sprachzentrum.ma/en/gls-inscription",
+  "hreflang": [
+   "fr",
+   "en",
+   "de",
+   "ar",
+   "x-default"
+  ],
+  "h1": [
+   "GLS Registration"
+  ],
+  "h2": [
+   "GLS Registration",
+   "Apply – GLS Group",
+   "Free Consultation"
+  ],
+  "has_courses_deadlink": false,
+  "jsonld": 0
+ },
+ "/en/intensive-courses": {
+  "status": 200,
+  "title": "Intensive German Courses in Morocco – A1 to C1 | GLS",
+  "description": "Intensive German courses in Morocco from A1 to C1: Monday to Friday groups in 6 GLS centres, with ÖSD and Goethe exam preparation. Register online.",
+  "canonical": "https://gls-sprachzentrum.ma/en/intensive-courses",
+  "hreflang": [
+   "fr",
+   "en",
+   "de",
+   "ar",
+   "x-default"
+  ],
+  "h1": [
+   "Intensive German Courses – GLS Sprachenzentrum"
+  ],
+  "h2": [
+   "Intensive German Courses",
+   "Book a Free Consultation",
+   "Start Today!",
+   "Questions about the Goethe exam?Contact us!",
+   "GLS Registration",
+   "Apply – GLS Group",
+   "Free Consultation"
+  ],
+  "has_courses_deadlink": false,
+  "jsonld": 0
+ },
+ "/en/niveaux/a1": {
+  "status": 200,
+  "title": "German A1 Course for Beginners in Morocco | GLS",
+  "description": "German A1 course for beginners in Morocco: learn the basics of German in small steps with GLS, in one of our 6 centres or online. Groups from morning to evening.",
+  "canonical": "https://gls-sprachzentrum.ma/en/niveaux/a1",
+  "hreflang": [
+   "fr",
+   "en",
+   "de",
+   "ar",
+   "x-default"
+  ],
+  "h1": [
+   "German A1 course – beginner level"
+  ],
+  "h2": [
+   "German Course A1 – Advantages",
+   "Information about our German courses",
+   "German A1 – Start Your Language Journey",
+   "A Clear and Structured Program",
+   "Speak German From the First Week",
+   "What You Learn at Level A1",
+   "Your Path from GLS to ÖSD Exam",
+   "Ready to start your A1 course with GLS?",
+   "GLS Registration",
+   "Apply – GLS Group",
+   "Free Consultation"
+  ],
+  "has_courses_deadlink": false,
+  "jsonld": 0
+ },
+ "/en/niveaux/a2": {
+  "status": 200,
+  "title": "German A2 Course in Morocco | GLS Sprachenzentrum",
+  "description": "German A2 course in Morocco: strengthen your basics, speak about everyday topics and prepare for B1 with GLS, in our 6 centres or online.",
+  "canonical": "https://gls-sprachzentrum.ma/en/niveaux/a2",
+  "hreflang": [
+   "fr",
+   "en",
+   "de",
+   "ar",
+   "x-default"
+  ],
+  "h1": [
+   "German A2 course – build your foundations"
+  ],
+  "h2": [
+   "German Course A2 – Advantages",
+   "Information about our German courses",
+   "German A2 – Develop Your Real Communication",
+   "From A1 Basics to A2 Confidence",
+   "Speak With More Ease",
+   "What You Learn at Level A2",
+   "Your Path from GLS to ÖSD Exam",
+   "Ready to start your A2 course with GLS?",
+   "GLS Registration",
+   "Apply – GLS Group",
+   "Free Consultation"
+  ],
+  "has_courses_deadlink": false,
+  "jsonld": 0
+ },
+ "/en/niveaux/b1": {
+  "status": 200,
+  "title": "German B1 Course in Morocco | GLS Sprachenzentrum",
+  "description": "German B1 course in Morocco: the level usually required for an Ausbildung in Germany. Prepare with GLS, then sit the ÖSD or Goethe B1 exam.",
+  "canonical": "https://gls-sprachzentrum.ma/en/niveaux/b1",
+  "hreflang": [
+   "fr",
+   "en",
+   "de",
+   "ar",
+   "x-default"
+  ],
+  "h1": [
+   "German B1 course – intermediate level"
+  ],
+  "h2": [
+   "German Course B1 – Advantages",
+   "Information about our German courses",
+   "Your Path from GLS to ÖSD Exam",
+   "German B1 – Speak With More Independence",
+   "Move From Simple German to Practical German",
+   "Improve Your Daily Communication",
+   "Skills Acquired at Level B1",
+   "Ready to start your B1 course with GLS?",
+   "GLS Registration",
+   "Apply – GLS Group",
+   "Free Consultation"
+  ],
+  "has_courses_deadlink": false,
+  "jsonld": 0
+ },
+ "/en/niveaux/b2": {
+  "status": 200,
+  "title": "German B2 Course in Morocco | GLS Sprachenzentrum",
+  "description": "German B2 course in Morocco: the level often required for a Studienkolleg or work in Germany. Prepare with GLS for the ÖSD or Goethe B2 exam.",
+  "canonical": "https://gls-sprachzentrum.ma/en/niveaux/b2",
+  "hreflang": [
+   "fr",
+   "en",
+   "de",
+   "ar",
+   "x-default"
+  ],
+  "h1": [
+   "German B2 course – upper-intermediate level"
+  ],
+  "h2": [
+   "German Course B2 – Advantages",
+   "Information about our German courses",
+   "Your Path from GLS to ÖSD Exam",
+   "German B2 – Mastery and Advanced Communication",
+   "From Functional German to Advanced German",
+   "Develop Your Ease and Precision",
+   "Skills Acquired at Level B2",
+   "Ready to start your B2 course with GLS?",
+   "GLS Registration",
+   "Apply – GLS Group",
+   "Free Consultation"
+  ],
+  "has_courses_deadlink": false,
+  "jsonld": 0
+ },
+ "/en/niveaux/c1": {
+  "status": 200,
+  "title": "German C1 Course in Morocco | GLS Sprachenzentrum",
+  "description": "German C1 course in Morocco: fluent, precise German for university studies and professional life in Germany. Groups in GLS centres and online.",
+  "canonical": "https://gls-sprachzentrum.ma/en/niveaux/c1",
+  "hreflang": [
+   "fr",
+   "en",
+   "de",
+   "ar",
+   "x-default"
+  ],
+  "h1": [
+   "German C1 course – advanced level"
+  ],
+  "h2": [
+   "German Course C1 – Advantages",
+   "Information about our German courses",
+   "Your Path from GLS to ÖSD Exam",
+   "German C1 – Advanced Mastery and Autonomy",
+   "From Advanced German to Expert Mastery",
+   "Perfect Your Fluency and Style",
+   "Skills Acquired at Level C1",
+   "Ready to start your C1 course with GLS?",
+   "GLS Registration",
+   "Apply – GLS Group",
+   "Free Consultation"
+  ],
+  "has_courses_deadlink": false,
+  "jsonld": 0
+ },
+ "/en/online-courses": {
+  "status": 200,
+  "title": "Online German Courses – Learn German Online (A1–C1) | GLS",
+  "description": "Learn German online with GLS: live online German courses in groups, from A1 to C1, with morning, midday, afternoon and evening schedules, anywhere in Morocco.",
+  "canonical": "https://gls-sprachzentrum.ma/en/online-courses",
+  "hreflang": [
+   "fr",
+   "en",
+   "de",
+   "ar",
+   "x-default"
+  ],
+  "h1": [
+   "Learn German online"
+  ],
+  "h2": [
+   "Information about our online courses",
+   "Highlights of online courses",
+   "Our groups – Online German courses",
+   "Morning groups",
+   "Midday groups",
+   "Afternoon groups",
+   "Evening groups",
+   "GLS is also online!",
+   "Learn more about our online German courses",
+   "9onsol Talks – The German dream | Episode 1",
+   "Episode overview",
+   "Ganz einfach!No need to complicate things.",
+   "WhatsApp Support",
+   "GLS Registration",
+   "Apply – GLS Group",
+   "Free Consultation"
+  ],
+  "has_courses_deadlink": false,
+  "jsonld": 0
+ },
+ "/en/partners/fc-marokko": {
+  "status": 200,
+  "title": "FC Marokko – Official Partner | GLS Sprachenzentrum",
+  "description": "GLS Sprachenzentrum and FC Marokko: an official partnership bringing together the German language, sport and young people in Morocco.",
+  "canonical": "https://gls-sprachzentrum.ma/en/partners/fc-marokko",
+  "hreflang": [
+   "fr",
+   "en",
+   "de",
+   "ar",
+   "x-default"
+  ],
+  "h1": [
+   "GLS x FC Marokko"
+  ],
+  "h2": [
+   "Two institutions, one mission: helping young people grow.",
+   "FC Marokko Herne in Germany",
+   "Three fields of action, one shared goal.",
+   "On the field with FC Marokko",
+   "Become our next partner.",
+   "GLS Registration",
+   "Apply – GLS Group",
+   "Free Consultation"
+  ],
+  "has_courses_deadlink": false,
+  "jsonld": 0
+ },
+ "/en/pricing": {
+  "status": 200,
+  "title": "German Course Prices in Morocco | GLS Sprachenzentrum",
+  "description": "German course prices at GLS in Morocco: 1,300 to 1,400 DH per month in our centres, 1,000 DH per month online, plus a one-time 500 DH registration fee.",
+  "canonical": "https://gls-sprachzentrum.ma/en/pricing",
+  "hreflang": [
+   "fr",
+   "en",
+   "de",
+   "ar",
+   "x-default"
+  ],
+  "h1": [
+   "Simple and affordable rates for all students"
+  ],
+  "h2": [
+   "Online Courses",
+   "What are you waiting for?",
+   "GLS Registration",
+   "Apply – GLS Group",
+   "Free Consultation"
+  ],
+  "has_courses_deadlink": false,
+  "jsonld": 0
+ },
+ "/en/privacy": {
+  "status": 200,
+  "title": "Privacy Policy",
+  "description": "German language center in Morocco: intensive A1–C1 courses, Goethe exam prep and certifications. Six centers nationwide.",
+  "canonical": "https://gls-sprachzentrum.ma/en/privacy",
+  "hreflang": [
+   "fr",
+   "en",
+   "de",
+   "ar",
+   "x-default"
+  ],
+  "h1": [
+   "Privacy Policy"
+  ],
+  "h2": [
+   "Privacy Policy of GLS Sprachenzentrum",
+   "Questions about the Goethe exam?Contact us!",
+   "GLS Registration",
+   "Apply – GLS Group",
+   "Free Consultation"
+  ],
+  "has_courses_deadlink": false,
+  "jsonld": 0
+ },
+ "/en/sites/marrakech": {
+  "status": 200,
+  "title": "German Courses in Marrakech – GLS German Language School",
+  "description": "GLS Sprachenzentrum Marrakech: German courses from A1 to C1, groups from morning to evening, ÖSD and Goethe exam preparation. Address, schedules and registration.",
+  "canonical": "https://gls-sprachzentrum.ma/en/sites/marrakech",
+  "hreflang": [
+   "fr",
+   "en",
+   "de",
+   "ar",
+   "x-default"
+  ],
+  "h1": [
+   "German courses in Marrakech – GLS Sprachenzentrum"
+  ],
+  "h2": [
+   "Welcome to GLS Marrakech",
+   "What we offer",
+   "Information about our German courses",
+   "Our groups – GLS Marrakech",
+   "10:00 – 12:00 • Morning groups",
+   "15:00 – 17:00 • Midday groups",
+   "17:00 – 19:00 • Afternoon groups",
+   "19:00 – 21:00 • Evening groups",
+   "Deutshow – Episode 3Auditions in Marrakech",
+   "Ready to start your German journeyin Marrakech?",
+   "Google reviews – GLS Marrakech",
+   "Contact us",
+   "WhatsApp Support",
+   "GLS Registration",
+   "Apply – GLS Group",
+   "Free Consultation"
+  ],
+  "has_courses_deadlink": false,
+  "jsonld": 1
+ },
+ "/en/student-stories": {
+  "status": 200,
+  "title": "Student Stories – GLS Sprachenzentrum",
+  "description": "Discover how Moroccan students were able to join Germany thanks to GLS support – Ausbildung, Studienkolleg, work contracts, university studies and more.",
+  "canonical": "https://gls-sprachzentrum.ma/en/student-stories",
+  "hreflang": [
+   "fr",
+   "en",
+   "de",
+   "ar",
+   "x-default"
+  ],
+  "h1": [
+   "From Morocco to Germany"
+  ],
+  "h2": [
+   "Discover Our Students",
+   "GLS Registration",
+   "Apply – GLS Group",
+   "Free Consultation"
+  ],
+  "has_courses_deadlink": false,
+  "jsonld": 0
+ },
+ "/en/studienkollegs": {
+  "status": 200,
+  "title": "Studienkollegs in Germany: list, admission and preparation | GLS",
+  "description": "All public Studienkollegs in Germany: admission requirements, deadlines, preparatory courses. GLS prepares you for the German level required to study in Germany.",
+  "canonical": "https://gls-sprachzentrum.ma/en/studienkollegs",
+  "hreflang": [
+   "fr",
+   "en",
+   "de",
+   "ar",
+   "x-default"
+  ],
+  "h1": [
+   "Studienkollegs in Germany"
+  ],
+  "h2": [
+   "Studienkolleg des KIT (Karlsruher Institut für Technologie)",
+   "What is a Studienkolleg?",
+   "What German level do you need for a Studienkolleg?",
+   "GLS Registration",
+   "Apply – GLS Group",
+   "Free Consultation"
+  ],
+  "has_courses_deadlink": false,
+  "jsonld": 0
+ },
+ "/en/studienkollegs?page=1": {
+  "status": 200,
+  "title": "Studienkollegs in Germany: list, admission and preparation | GLS",
+  "description": "All public Studienkollegs in Germany: admission requirements, deadlines, preparatory courses. GLS prepares you for the German level required to study in Germany.",
+  "canonical": "https://gls-sprachzentrum.ma/en/studienkollegs",
+  "hreflang": [
+   "fr",
+   "en",
+   "de",
+   "ar",
+   "x-default"
+  ],
+  "h1": [
+   "Studienkollegs in Germany"
+  ],
+  "h2": [
+   "Studienkolleg des KIT (Karlsruher Institut für Technologie)",
+   "What is a Studienkolleg?",
+   "What German level do you need for a Studienkolleg?",
+   "GLS Registration",
+   "Apply – GLS Group",
+   "Free Consultation"
+  ],
+  "has_courses_deadlink": false,
+  "jsonld": 0
+ },
+ "/en/studienkollegs?page=2": {
+  "status": 200,
+  "title": "Studienkollegs in Germany: list, admission and preparation | GLS – page 2",
+  "description": "All public Studienkollegs in Germany: admission requirements, deadlines, preparatory courses. GLS prepares you for the German level required to study in Germany.",
+  "canonical": "https://gls-sprachzentrum.ma/en/studienkollegs?page=2",
+  "hreflang": [
+   "fr",
+   "en",
+   "de",
+   "ar",
+   "x-default"
+  ],
+  "h1": [
+   "Studienkollegs in Germany"
+  ],
+  "h2": [
+   "Studienkolleg des KIT (Karlsruher Institut für Technologie)",
+   "What is a Studienkolleg?",
+   "What German level do you need for a Studienkolleg?",
+   "GLS Registration",
+   "Apply – GLS Group",
+   "Free Consultation"
+  ],
+  "has_courses_deadlink": false,
+  "jsonld": 0
+ },
+ "/en/terms": {
+  "status": 200,
+  "title": "Terms and Conditions",
+  "description": "German language center in Morocco: intensive A1–C1 courses, Goethe exam prep and certifications. Six centers nationwide.",
+  "canonical": "https://gls-sprachzentrum.ma/en/terms",
+  "hreflang": [
+   "fr",
+   "en",
+   "de",
+   "ar",
+   "x-default"
+  ],
+  "h1": [
+   "Terms and Conditions"
+  ],
+  "h2": [
+   "Terms and Conditions of GLS Sprachenzentrum",
+   "Questions about the Goethe exam?Contact us!",
+   "GLS Registration",
+   "Apply – GLS Group",
+   "Free Consultation"
+  ],
+  "has_courses_deadlink": false,
+  "jsonld": 0
+ },
+ "/fr": {
+  "status": 200,
+  "title": "Centre allemand au Maroc – Apprendre l'allemand | GLS",
+  "description": "GLS Sprachenzentrum, centre allemand au Maroc : cours d'allemand A1 à C1 à Casablanca, Rabat, Marrakech, Kénitra, Salé, Agadir et en ligne.",
+  "canonical": "https://gls-sprachzentrum.ma/fr",
+  "hreflang": [
+   "fr",
+   "en",
+   "de",
+   "ar",
+   "x-default"
+  ],
+  "h1": [
+   "C e n t r e a l l e m a n d a u M a r o c A p p r e n d r e l ' a l l e m a n d a v e c G L S"
+  ],
+  "h2": [
+   "Apprendre. Connecter. Découvrir.",
+   "Nos centres d’allemand au Maroc",
+   "Rejoignez l&#039;école d&#039;allemand la mieux notée au Maroc",
+   "TÉMOIGNAGES VIDÉO",
+   "Bientôt disponible !",
+   "Nos cours",
+   "Cours intensifs d&#039;allemand",
+   "Cours en ligne &amp; examens",
+   "Apprendre l'allemandAvecGLS Maroc",
+   "Willkommen to9onsol's Talks",
+   "NOS VIDÉOS",
+   "Nos partenaires de coopération",
+   "Des questions ?Contactez-nous !",
+   "Inscription GLS",
+   "Apply – Groupe GLS",
+   "Consultation gratuite"
+  ],
+  "has_courses_deadlink": false,
+  "jsonld": 1
+ },
+ "/fr/about": {
+  "status": 200,
+  "title": "À propos de GLS – École de langue allemande au Maroc",
+  "description": "GLS Sprachenzentrum, école de langue allemande au Maroc : notre équipe, nos 6 centres, nos méthodes et nos certifications Goethe et ÖSD.",
+  "canonical": "https://gls-sprachzentrum.ma/fr/about",
+  "hreflang": [
+   "fr",
+   "en",
+   "de",
+   "ar",
+   "x-default"
+  ],
+  "h1": [
+   "GLS Sprachenzentrum – L’école de langue allemande au Maroc"
+  ],
+  "h2": [
+   "Apprenez l’allemand avec les experts au Maroc",
+   "Cours Intensifs &amp; Cours en Ligne",
+   "Des prix justes et accessibles",
+   "Plus qu’une école — une communauté",
+   "Examens &amp; Certifications",
+   "Commencez dès aujourd’hui !",
+   "Des questions ?Contactez-nous !",
+   "Inscription GLS",
+   "Apply – Groupe GLS",
+   "Consultation gratuite"
+  ],
+  "has_courses_deadlink": false,
+  "jsonld": 0
+ },
+ "/fr/blog": {
+  "status": 200,
+  "title": "Blog GLS – Conseils & Ressources",
+  "description": "Conseils pratiques, guides et actualités du GLS Sprachenzentrum pour vous aider à apprendre l’allemand et préparer votre projet en Allemagne.",
+  "canonical": "https://gls-sprachzentrum.ma/fr/blog",
+  "hreflang": [
+   "fr",
+   "en",
+   "de",
+   "ar",
+   "x-default"
+  ],
+  "h1": [
+   "Conseils & Ressources GLS"
+  ],
+  "h2": [
+   "Derniers Articles",
+   "Prêt à commencer votre cours d’allemand ?",
+   "Inscription GLS",
+   "Apply – Groupe GLS",
+   "Consultation gratuite"
+  ],
+  "has_courses_deadlink": false,
+  "jsonld": 0
+ },
+ "/fr/certificate-check": {
+  "status": 200,
+  "title": "Vérification de Certificat",
+  "description": "Vérifiez en ligne l’authenticité d’un certificat GLS Sprachenzentrum : saisissez le numéro du certificat pour afficher ses informations.",
+  "canonical": "https://gls-sprachzentrum.ma/fr/certificate-check",
+  "hreflang": [
+   "fr",
+   "en",
+   "de",
+   "ar",
+   "x-default"
+  ],
+  "h1": [
+   "Vérifier un Certificat GLS"
+  ],
+  "h2": [
+   "Inscription GLS",
+   "Apply – Groupe GLS",
+   "Consultation gratuite"
+  ],
+  "has_courses_deadlink": false,
+  "jsonld": 0
+ },
+ "/fr/contact": {
+  "status": 200,
+  "title": "Contact | GLS Sprachenzentrum",
+  "description": "Contactez GLS Sprachenzentrum : adresses, horaires et téléphones de nos 6 centres au Maroc (Casablanca, Rabat, Marrakech, Kénitra, Salé, Agadir) et formulaire de contact.",
+  "canonical": "https://gls-sprachzentrum.ma/fr/contact",
+  "hreflang": [
+   "fr",
+   "en",
+   "de",
+   "ar",
+   "x-default"
+  ],
+  "h1": [
+   "Contactez-nous"
+  ],
+  "h2": [
+   "Nos Centres au Maroc",
+   "Des questions ?Contactez-nous !",
+   "Envoyez-nous un message",
+   "Inscription GLS",
+   "Apply – Groupe GLS",
+   "Consultation gratuite"
+  ],
+  "has_courses_deadlink": false,
+  "jsonld": 0
+ },
+ "/fr/demande-attestation": {
+  "status": 200,
+  "title": "Demande d'attestation de participation | GLS Sprachenzentrum",
+  "description": "Centre de langue allemande au Maroc : cours intensifs A1–C1, préparation Goethe et certifications. 6 centres au Maroc.",
+  "canonical": "https://gls-sprachzentrum.ma/fr/demande-attestation",
+  "hreflang": [
+   "fr",
+   "en",
+   "de",
+   "ar",
+   "x-default"
+  ],
+  "h1": [
+   "Demandez votre attestation de participation"
+  ],
+  "h2": [
+   "Inscription GLS",
+   "Apply – Groupe GLS",
+   "Consultation gratuite"
+  ],
+  "has_courses_deadlink": false,
+  "jsonld": 0
+ },
+ "/fr/discover-your-level": {
+  "status": 200,
+  "title": "Test de niveau d’allemand gratuit en ligne (A1–C1) | GLS",
+  "description": "Évaluez votre niveau d’allemand gratuitement en ligne, du A1 au C1, et trouvez le cours GLS adapté. Résultat immédiat.",
+  "canonical": "https://gls-sprachzentrum.ma/fr/discover-your-level",
+  "hreflang": [
+   "fr",
+   "en",
+   "de",
+   "ar",
+   "x-default"
+  ],
+  "h1": [
+   "Découvrez votre niveau d’allemand"
+  ],
+  "h2": [
+   "Choisissez votre test",
+   "Votre niveau GLS (A1 → C1)",
+   "Cours d’allemand spécialisés",
+   "Commencez dès aujourd’hui !",
+   "Des Questions ?Contactez-nous !",
+   "Inscription GLS",
+   "Apply – Groupe GLS",
+   "Consultation gratuite"
+  ],
+  "has_courses_deadlink": false,
+  "jsonld": 0
+ },
+ "/fr/exams/gls": {
+  "status": 200,
+  "title": "Examen GLS | Bientôt Disponible",
+  "description": "L’examen GLS arrive bientôt au Maroc. Découvrez ce qui change et préparez-vous dès maintenant avec les cours d’allemand GLS, du A1 au C1.",
+  "canonical": "https://gls-sprachzentrum.ma/fr/exams/gls",
+  "hreflang": [
+   "fr",
+   "en",
+   "de",
+   "ar",
+   "x-default"
+  ],
+  "h1": [
+   "Un grand changement arrive.L’examen officiel GLS – bientôt au Maroc !"
+  ],
+  "h2": [
+   "Inscription GLS",
+   "Apply – Groupe GLS",
+   "Consultation gratuite"
+  ],
+  "has_courses_deadlink": false,
+  "jsonld": 0
+ },
+ "/fr/exams/goethe": {
+  "status": 200,
+  "title": "Examen Goethe au Maroc : préparation et certificat | GLS",
+  "description": "Préparez l’examen Goethe (A1 à C1) au Maroc avec GLS : préparation interne, examens blancs, inscription et calendrier des sessions. Obtenez votre Goethe-Zertifikat.",
+  "canonical": "https://gls-sprachzentrum.ma/fr/exams/goethe",
+  "hreflang": [
+   "fr",
+   "en",
+   "de",
+   "ar",
+   "x-default"
+  ],
+  "h1": [
+   "Examen Goethe au Maroc – préparation et certification"
+  ],
+  "h2": [
+   "Votre parcours des cours GLS à l’examen Goethe",
+   "Votre chemin des examens GLS au certificat Goethe",
+   "Ce que vous devez réussir avant l’examen Goethe",
+   "Après avoir réussi l&#039;examen de niveau",
+   "Tous les examens sur place !",
+   "Des Questions sur l’examen Goethe ?Contactez-nous !",
+   "Inscription GLS",
+   "Apply – Groupe GLS",
+   "Consultation gratuite"
+  ],
+  "has_courses_deadlink": false,
+  "jsonld": 0
+ },
+ "/fr/exams/osd": {
+  "status": 200,
+  "title": "Examen ÖSD au Maroc : préparation et certification | GLS",
+  "description": "Passez l’examen ÖSD au Maroc avec GLS : préparation en interne, sessions sur place dans nos centres, certificat reconnu en Allemagne et en Autriche.",
+  "canonical": "https://gls-sprachzentrum.ma/fr/exams/osd",
+  "hreflang": [
+   "fr",
+   "en",
+   "de",
+   "ar",
+   "x-default"
+  ],
+  "h1": [
+   "Examen ÖSD au Maroc – préparation et certification"
+  ],
+  "h2": [
+   "Votre parcours des cours GLS à l’examen ÖSD",
+   "Votre chemin des examens GLS au certificat ÖSD",
+   "Ce que vous devez réussir avant l’examen ÖSD",
+   "Examen ÖSD B1 (ÖSD Zertifikat B1)",
+   "Examen ÖSD B2 (ÖSD Zertifikat B2)",
+   "Après avoir réussi l&#039;examen de niveau",
+   "Tous les examens en interne !",
+   "Des Questions ? Contactez-nous !",
+   "Inscription GLS",
+   "Apply – Groupe GLS",
+   "Consultation gratuite"
+  ],
+  "has_courses_deadlink": false,
+  "jsonld": 0
+ },
+ "/fr/faq": {
+  "status": 200,
+  "title": "FAQ – Questions fréquentes sur les cours d’allemand GLS",
+  "description": "Réponses aux questions fréquentes sur les cours d’allemand GLS au Maroc : niveaux, inscription, horaires, tarifs, examens Goethe et ÖSD, Ausbildung et études en Allemagne.",
+  "canonical": "https://gls-sprachzentrum.ma/fr/faq",
+  "hreflang": [
+   "fr",
+   "en",
+   "de",
+   "ar",
+   "x-default"
+  ],
+  "h1": [
+   "Foire Aux Questions"
+  ],
+  "h2": [
+   "Commencez dès aujourd’hui !",
+   "Des Questions sur l’examen Goethe ?Contactez-nous !",
+   "Inscription GLS",
+   "Apply – Groupe GLS",
+   "Consultation gratuite"
+  ],
+  "has_courses_deadlink": false,
+  "jsonld": 0
+ },
+ "/fr/feedback": {
+  "status": 200,
+  "title": "Votre avis | GLS Sprachenzentrum",
+  "description": "Centre de langue allemande au Maroc : cours intensifs A1–C1, préparation Goethe et certifications. 6 centres au Maroc.",
+  "canonical": "https://gls-sprachzentrum.ma/fr/feedback",
+  "hreflang": [
+   "fr",
+   "en",
+   "de",
+   "ar",
+   "x-default"
+  ],
+  "h1": [
+   "Partagez votre avis"
+  ],
+  "h2": [
+   "Inscription GLS",
+   "Apply – Groupe GLS",
+   "Consultation gratuite"
+  ],
+  "has_courses_deadlink": false,
+  "jsonld": 0
+ },
+ "/fr/gls-inscription": {
+  "status": 200,
+  "title": "Inscription aux cours d’allemand | GLS Sprachenzentrum",
+  "description": "Inscrivez-vous en ligne à un cours d’allemand GLS : choisissez votre centre, votre niveau et vos horaires. Réponse rapide de notre équipe.",
+  "canonical": "https://gls-sprachzentrum.ma/fr/gls-inscription",
+  "hreflang": [
+   "fr",
+   "en",
+   "de",
+   "ar",
+   "x-default"
+  ],
+  "h1": [
+   "Inscription GLS"
+  ],
+  "h2": [
+   "Inscription GLS",
+   "Apply – Groupe GLS",
+   "Consultation gratuite"
+  ],
+  "has_courses_deadlink": false,
+  "jsonld": 0
+ },
+ "/fr/intensive-courses": {
+  "status": 200,
+  "title": "Cours d’allemand intensifs A1 à C1 au Maroc | GLS",
+  "description": "Cours d’allemand intensifs et formation en allemand au Maroc, du niveau A1 au C1 dans 6 centres, préparation aux examens Goethe et ÖSD. Inscription en ligne.",
+  "canonical": "https://gls-sprachzentrum.ma/fr/intensive-courses",
+  "hreflang": [
+   "fr",
+   "en",
+   "de",
+   "ar",
+   "x-default"
+  ],
+  "h1": [
+   "Cours d’allemand intensifs – A1 à C1"
+  ],
+  "h2": [
+   "Cours Intensifs d’Allemand",
+   "Réservez une Consultation Gratuite",
+   "Commencez dès Aujourd’hui !",
+   "Des Questions sur l’examen Goethe ?Contactez-nous !",
+   "Inscription GLS",
+   "Apply – Groupe GLS",
+   "Consultation gratuite"
+  ],
+  "has_courses_deadlink": false,
+  "jsonld": 0
+ },
+ "/fr/niveaux/a1": {
+  "status": 200,
+  "title": "Cours d’allemand A1 pour débutants au Maroc | GLS",
+  "description": "Cours d’allemand A1 pour débutants à Casablanca, Rabat, Marrakech, Kénitra, Salé, Agadir et en ligne : objectifs du niveau, durée, horaires et préparation à l’examen A1.",
+  "canonical": "https://gls-sprachzentrum.ma/fr/niveaux/a1",
+  "hreflang": [
+   "fr",
+   "en",
+   "de",
+   "ar",
+   "x-default"
+  ],
+  "h1": [
+   "Cours d’allemand A1 – niveau débutant"
+  ],
+  "h2": [
+   "Cours d’Allemand A1 – Avantages",
+   "Information sur nos cours d’Allemand",
+   "Allemand A1 – Commencez Votre Parcours Linguistique",
+   "Un Programme Clair et Structuré",
+   "Parlez Allemand Dès la Première Semaine",
+   "Ce Que Vous Apprenez au Niveau A1",
+   "Votre Parcours du GLS à l’Examen ÖSD",
+   "Prêt à commencer votre cours A1 avec GLS ?",
+   "Inscription GLS",
+   "Apply – Groupe GLS",
+   "Consultation gratuite"
+  ],
+  "has_courses_deadlink": false,
+  "jsonld": 0
+ },
+ "/fr/niveaux/a2": {
+  "status": 200,
+  "title": "Cours d’allemand A2 au Maroc | GLS Sprachenzentrum",
+  "description": "Cours d’allemand A2 dans nos 6 centres au Maroc et en ligne : consolidez vos bases, objectifs du niveau, durée, horaires et préparation à l’examen A2.",
+  "canonical": "https://gls-sprachzentrum.ma/fr/niveaux/a2",
+  "hreflang": [
+   "fr",
+   "en",
+   "de",
+   "ar",
+   "x-default"
+  ],
+  "h1": [
+   "Cours d’allemand A2 – consolidez vos bases"
+  ],
+  "h2": [
+   "Cours d’Allemand A2 – Avantages",
+   "Information sur nos cours d’Allemand",
+   "Allemand A2 – Développez Votre Communication Réelle",
+   "Des Bases A1 à une Aisance A2",
+   "Parlez Avec Plus d’Aisance",
+   "Ce Que Vous Apprenez au Niveau A2",
+   "Votre Parcours du GLS à l’Examen ÖSD",
+   "Prêt à commencer votre cours A2 avec GLS ?",
+   "Inscription GLS",
+   "Apply – Groupe GLS",
+   "Consultation gratuite"
+  ],
+  "has_courses_deadlink": false,
+  "jsonld": 0
+ },
+ "/fr/niveaux/b1": {
+  "status": 200,
+  "title": "Cours d’allemand B1 au Maroc | GLS Sprachenzentrum",
+  "description": "Cours d’allemand B1 au Maroc et en ligne : niveau intermédiaire requis pour l’Ausbildung et de nombreux visas. Objectifs, durée, horaires et préparation à l’examen B1.",
+  "canonical": "https://gls-sprachzentrum.ma/fr/niveaux/b1",
+  "hreflang": [
+   "fr",
+   "en",
+   "de",
+   "ar",
+   "x-default"
+  ],
+  "h1": [
+   "Cours d’allemand B1 – niveau intermédiaire"
+  ],
+  "h2": [
+   "Cours d’Allemand B1 – Avantages",
+   "Information sur nos cours d’Allemand",
+   "Votre Parcours du GLS à l’Examen ÖSD",
+   "Allemand B1 – Parlez Avec Plus d’Autonomie",
+   "Passez d’un Allemand Simple à un Allemand Pratique",
+   "Améliorez Votre Communication Quotidienne",
+   "Compétences Acquises au Niveau B1",
+   "Prêt à commencer votre cours B1 avec GLS ?",
+   "Inscription GLS",
+   "Apply – Groupe GLS",
+   "Consultation gratuite"
+  ],
+  "has_courses_deadlink": false,
+  "jsonld": 0
+ },
+ "/fr/niveaux/b2": {
+  "status": 200,
+  "title": "Cours d’allemand B2 au Maroc | GLS Sprachenzentrum",
+  "description": "Cours d’allemand B2 au Maroc et en ligne : le niveau avancé demandé par les Studienkollegs et les universités. Objectifs, durée, horaires et préparation à l’examen B2.",
+  "canonical": "https://gls-sprachzentrum.ma/fr/niveaux/b2",
+  "hreflang": [
+   "fr",
+   "en",
+   "de",
+   "ar",
+   "x-default"
+  ],
+  "h1": [
+   "Cours d’allemand B2 – niveau avancé"
+  ],
+  "h2": [
+   "Cours d’Allemand B2 – Avantages",
+   "Information sur nos cours d’Allemand",
+   "Votre Parcours du GLS à l’Examen ÖSD",
+   "Allemand B2 – Maîtrise et Communication Avancée",
+   "D’un Allemand Fonctionnel à un Allemand Avancé",
+   "Développez Votre Aisance et Votre Précision",
+   "Compétences Acquises au Niveau B2",
+   "Prêt à commencer votre cours B2 avec GLS ?",
+   "Inscription GLS",
+   "Apply – Groupe GLS",
+   "Consultation gratuite"
+  ],
+  "has_courses_deadlink": false,
+  "jsonld": 0
+ },
+ "/fr/niveaux/c1": {
+  "status": 200,
+  "title": "Cours d’allemand C1 au Maroc | GLS Sprachenzentrum",
+  "description": "Cours d’allemand C1 au Maroc et en ligne : niveau supérieur pour les études et la vie professionnelle en Allemagne. Objectifs, durée, horaires et préparation à l’examen C1.",
+  "canonical": "https://gls-sprachzentrum.ma/fr/niveaux/c1",
+  "hreflang": [
+   "fr",
+   "en",
+   "de",
+   "ar",
+   "x-default"
+  ],
+  "h1": [
+   "Cours d’allemand C1 – niveau supérieur"
+  ],
+  "h2": [
+   "Cours d’Allemand C1 – Avantages",
+   "Information sur nos cours d’Allemand",
+   "Votre Parcours du GLS à l’Examen ÖSD",
+   "Allemand C1 – Maîtrise Avancée et Autonomie",
+   "D’un Allemand Avancé à une Maîtrise Experte",
+   "Perfectionnez Votre Aisance et Votre Style",
+   "Compétences Acquises au Niveau C1",
+   "Prêt à commencer votre cours C1 avec GLS ?",
+   "Inscription GLS",
+   "Apply – Groupe GLS",
+   "Consultation gratuite"
+  ],
+  "has_courses_deadlink": false,
+  "jsonld": 0
+ },
+ "/fr/online-courses": {
+  "status": 200,
+  "title": "Cours d’allemand en ligne A1 à C1 | GLS Sprachenzentrum",
+  "description": "Apprenez l’allemand en ligne avec GLS : cours d’allemand à distance en groupes, du A1 au C1, horaires matin, midi et soir, certification à la clé.",
+  "canonical": "https://gls-sprachzentrum.ma/fr/online-courses",
+  "hreflang": [
+   "fr",
+   "en",
+   "de",
+   "ar",
+   "x-default"
+  ],
+  "h1": [
+   "Apprenez l’allemand en ligne"
+  ],
+  "h2": [
+   "Informations sur nos cours en ligne",
+   "Points forts des cours en ligne",
+   "Nos groupes – Cours d’allemand en ligne",
+   "Groupes du matin",
+   "Groupes de midi",
+   "Groupes de l’après-midi",
+   "Groupes du soir",
+   "GLS est aussi en ligne !",
+   "En savoir plus sur nos cours d’allemand en ligne",
+   "9onsol Talks – Le rêve allemand | Épisode 1",
+   "Aperçu de l’épisode",
+   "Ganz einfach !Pas besoin de compliquer les choses.",
+   "Support WhatsApp",
+   "Inscription GLS",
+   "Apply – Groupe GLS",
+   "Consultation gratuite"
+  ],
+  "has_courses_deadlink": false,
+  "jsonld": 0
+ },
+ "/fr/partners/fc-marokko": {
+  "status": 200,
+  "title": "FC Marokko – Partenaire officiel | GLS Sprachenzentrum",
+  "description": "GLS Sprachenzentrum et FC Marokko : un partenariat officiel qui réunit la langue allemande, le sport et la jeunesse au Maroc.",
+  "canonical": "https://gls-sprachzentrum.ma/fr/partners/fc-marokko",
+  "hreflang": [
+   "fr",
+   "en",
+   "de",
+   "ar",
+   "x-default"
+  ],
+  "h1": [
+   "GLS x FC Marokko"
+  ],
+  "h2": [
+   "Deux institutions, une seule mission : faire grandir les jeunes.",
+   "FC Marokko Herne en Allemagne",
+   "Trois terrains d’action pour un même objectif.",
+   "Sur le terrain avec FC Marokko",
+   "Devenez notre prochain partenaire.",
+   "Inscription GLS",
+   "Apply – Groupe GLS",
+   "Consultation gratuite"
+  ],
+  "has_courses_deadlink": false,
+  "jsonld": 0
+ },
+ "/fr/pricing": {
+  "status": 200,
+  "title": "Tarifs des cours d’allemand au Maroc | GLS Sprachenzentrum",
+  "description": "Prix et tarifs des cours d’allemand GLS au Maroc : cours intensifs, cours en ligne et préparation aux examens. Tarifs clairs, sans frais cachés.",
+  "canonical": "https://gls-sprachzentrum.ma/fr/pricing",
+  "hreflang": [
+   "fr",
+   "en",
+   "de",
+   "ar",
+   "x-default"
+  ],
+  "h1": [
+   "Tarifs simples et abordables pour tous les étudiants"
+  ],
+  "h2": [
+   "Cours en Ligne",
+   "Qu’attendez-vous ?",
+   "Inscription GLS",
+   "Apply – Groupe GLS",
+   "Consultation gratuite"
+  ],
+  "has_courses_deadlink": false,
+  "jsonld": 0
+ },
+ "/fr/privacy": {
+  "status": 200,
+  "title": "Politique de confidentialité",
+  "description": "Centre de langue allemande au Maroc : cours intensifs A1–C1, préparation Goethe et certifications. 6 centres au Maroc.",
+  "canonical": "https://gls-sprachzentrum.ma/fr/privacy",
+  "hreflang": [
+   "fr",
+   "en",
+   "de",
+   "ar",
+   "x-default"
+  ],
+  "h1": [
+   "Politique de confidentialité"
+  ],
+  "h2": [
+   "Politique de confidentialité de GLS Sprachenzentrum",
+   "Des Questions sur l’examen Goethe ?Contactez-nous !",
+   "Inscription GLS",
+   "Apply – Groupe GLS",
+   "Consultation gratuite"
+  ],
+  "has_courses_deadlink": false,
+  "jsonld": 0
+ },
+ "/fr/sites/marrakech": {
+  "status": 200,
+  "title": "Centre allemand à Marrakech – Cours d’allemand GLS",
+  "description": "Centre allemand GLS à Marrakech : cours d’allemand A1 à C1, groupes du matin au soir, préparation aux examens ÖSD et Goethe. Adresse, horaires et inscription.",
+  "canonical": "https://gls-sprachzentrum.ma/fr/sites/marrakech",
+  "hreflang": [
+   "fr",
+   "en",
+   "de",
+   "ar",
+   "x-default"
+  ],
+  "h1": [
+   "Centre allemand GLS à Marrakech – cours d’allemand A1 à C1"
+  ],
+  "h2": [
+   "Bienvenue au GLS Marrakech",
+   "Ce que nous offrons",
+   "Informations sur nos cours d’allemand",
+   "Nos groupes – GLS Marrakech",
+   "10h00 – 12h00 • Groupes du matin",
+   "15h00 – 17h00 • Groupes de la mi-journée",
+   "17h00 – 19h00 • Groupes d’après-midi",
+   "19h00 – 21h00 • Groupes du soir",
+   "Deutshow – Épisode 1Auditions à Marrakech",
+   "Prêt à commencer votre parcours en allemandà Marrakech ?",
+   "Avis Google – GLS Marrakech",
+   "Nous contacter",
+   "Support WhatsApp",
+   "Inscription GLS",
+   "Apply – Groupe GLS",
+   "Consultation gratuite"
+  ],
+  "has_courses_deadlink": false,
+  "jsonld": 1
+ },
+ "/fr/student-stories": {
+  "status": 200,
+  "title": "Témoignages : du Maroc à l’Allemagne (Ausbildung, Studienkolleg) | GLS",
+  "description": "Ils ont appris l’allemand chez GLS et sont partis en Allemagne : Ausbildung, Studienkolleg, études et contrats de travail. Découvrez leurs parcours.",
+  "canonical": "https://gls-sprachzentrum.ma/fr/student-stories",
+  "hreflang": [
+   "fr",
+   "en",
+   "de",
+   "ar",
+   "x-default"
+  ],
+  "h1": [
+   "Du Maroc à l’Allemagne"
+  ],
+  "h2": [
+   "Découvrez Nos Étudiants",
+   "Inscription GLS",
+   "Apply – Groupe GLS",
+   "Consultation gratuite"
+  ],
+  "has_courses_deadlink": false,
+  "jsonld": 0
+ },
+ "/fr/studienkollegs": {
+  "status": 200,
+  "title": "Studienkolleg en Allemagne : liste, admission et préparation | GLS",
+  "description": "Tous les Studienkollegs en Allemagne : conditions d’admission, dates limites, cours préparatoires. GLS vous prépare au niveau d’allemand requis pour étudier en Allemagne.",
+  "canonical": "https://gls-sprachzentrum.ma/fr/studienkollegs",
+  "hreflang": [
+   "fr",
+   "en",
+   "de",
+   "ar",
+   "x-default"
+  ],
+  "h1": [
+   "Studienkollegs en Allemagne"
+  ],
+  "h2": [
+   "Studienkolleg des KIT (Karlsruher Institut für Technologie)",
+   "Qu’est-ce qu’un Studienkolleg ?",
+   "Quel niveau d’allemand pour un Studienkolleg ?",
+   "Inscription GLS",
+   "Apply – Groupe GLS",
+   "Consultation gratuite"
+  ],
+  "has_courses_deadlink": false,
+  "jsonld": 0
+ },
+ "/fr/studienkollegs?page=1": {
+  "status": 200,
+  "title": "Studienkolleg en Allemagne : liste, admission et préparation | GLS",
+  "description": "Tous les Studienkollegs en Allemagne : conditions d’admission, dates limites, cours préparatoires. GLS vous prépare au niveau d’allemand requis pour étudier en Allemagne.",
+  "canonical": "https://gls-sprachzentrum.ma/fr/studienkollegs",
+  "hreflang": [
+   "fr",
+   "en",
+   "de",
+   "ar",
+   "x-default"
+  ],
+  "h1": [
+   "Studienkollegs en Allemagne"
+  ],
+  "h2": [
+   "Studienkolleg des KIT (Karlsruher Institut für Technologie)",
+   "Qu’est-ce qu’un Studienkolleg ?",
+   "Quel niveau d’allemand pour un Studienkolleg ?",
+   "Inscription GLS",
+   "Apply – Groupe GLS",
+   "Consultation gratuite"
+  ],
+  "has_courses_deadlink": false,
+  "jsonld": 0
+ },
+ "/fr/studienkollegs?page=2": {
+  "status": 200,
+  "title": "Studienkolleg en Allemagne : liste, admission et préparation | GLS – page 2",
+  "description": "Tous les Studienkollegs en Allemagne : conditions d’admission, dates limites, cours préparatoires. GLS vous prépare au niveau d’allemand requis pour étudier en Allemagne.",
+  "canonical": "https://gls-sprachzentrum.ma/fr/studienkollegs?page=2",
+  "hreflang": [
+   "fr",
+   "en",
+   "de",
+   "ar",
+   "x-default"
+  ],
+  "h1": [
+   "Studienkollegs en Allemagne"
+  ],
+  "h2": [
+   "Studienkolleg des KIT (Karlsruher Institut für Technologie)",
+   "Qu’est-ce qu’un Studienkolleg ?",
+   "Quel niveau d’allemand pour un Studienkolleg ?",
+   "Inscription GLS",
+   "Apply – Groupe GLS",
+   "Consultation gratuite"
+  ],
+  "has_courses_deadlink": false,
+  "jsonld": 0
+ },
+ "/fr/terms": {
+  "status": 200,
+  "title": "Conditions Générales",
+  "description": "Centre de langue allemande au Maroc : cours intensifs A1–C1, préparation Goethe et certifications. 6 centres au Maroc.",
+  "canonical": "https://gls-sprachzentrum.ma/fr/terms",
+  "hreflang": [
+   "fr",
+   "en",
+   "de",
+   "ar",
+   "x-default"
+  ],
+  "h1": [
+   "Conditions Générales"
+  ],
+  "h2": [
+   "Conditions Générales de GLS Sprachenzentrum",
+   "Des Questions sur l’examen Goethe ?Contactez-nous !",
+   "Inscription GLS",
+   "Apply – Groupe GLS",
+   "Consultation gratuite"
+  ],
+  "has_courses_deadlink": false,
+  "jsonld": 0
+ }
+}

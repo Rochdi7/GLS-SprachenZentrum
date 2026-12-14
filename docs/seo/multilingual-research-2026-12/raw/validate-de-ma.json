@@ -1,0 +1,340 @@
+{
+    "id": "validate-de-ma",
+    "rows": [
+        {
+            "Keyword": "deutschkurs",
+            "Search Volume": "20",
+            "CPC": "0.19",
+            "Competition": "0.27",
+            "Intent": "",
+            "Keyword Difficulty Index": "0",
+            "Trends": "0.20,1.00,0.20,0.20,0.20,0.20,0.20,0.20,0.40,0.80,0.80,0.20"
+        },
+        {
+            "Keyword": "deutsch lernen",
+            "Search Volume": "720",
+            "CPC": "0.06",
+            "Competition": "0.31",
+            "Intent": "1",
+            "Keyword Difficulty Index": "69",
+            "Trends": "1.00,0.82,0.82,0.67,0.55,0.67,0.67,0.82,0.82,1.00,1.00,0.82"
+        },
+        {
+            "Keyword": "deutsch lernen online",
+            "Search Volume": "10",
+            "CPC": "0.16",
+            "Competition": "0.7",
+            "Intent": "",
+            "Keyword Difficulty Index": "0",
+            "Trends": "0.33,0.33,0.33,0.33,1.00,0.33,0.33,0.33,0.33,0.33,0.67,1.00"
+        },
+        {
+            "Keyword": "deutschkurs online",
+            "Search Volume": "20",
+            "CPC": "0.31",
+            "Competition": "0.77",
+            "Intent": "",
+            "Keyword Difficulty Index": "0",
+            "Trends": "0.20,0.20,0.60,0.20,0.20,0.60,0.20,0.20,0.20,0.20,0.20,1.00"
+        },
+        {
+            "Keyword": "sprachzentrum",
+            "Search Volume": "10",
+            "CPC": "0",
+            "Competition": "0.03",
+            "Intent": "",
+            "Keyword Difficulty Index": "0",
+            "Trends": "0.25,0.25,0.25,0.25,0.25,0.25,0.25,1.00,0.25,0.25,0.25,0.25"
+        },
+        {
+            "Keyword": "deutsch für anfänger",
+            "Search Volume": "20",
+            "CPC": "0.1",
+            "Competition": "0.13",
+            "Intent": "",
+            "Keyword Difficulty Index": "0",
+            "Trends": "0.57,0.14,0.14,0.14,0.14,0.14,0.14,0.14,1.00,0.14,0.14,0.14"
+        },
+        {
+            "Keyword": "deutsch a1",
+            "Search Volume": "110",
+            "CPC": "0.07",
+            "Competition": "0.16",
+            "Intent": "",
+            "Keyword Difficulty Index": "0",
+            "Trends": "0.43,0.43,0.43,0.81,1.00,1.00,0.67,0.52,0.52,0.43,0.24,0.43"
+        },
+        {
+            "Keyword": "deutsch a2",
+            "Search Volume": "30",
+            "CPC": "0.12",
+            "Competition": "0.18",
+            "Intent": "",
+            "Keyword Difficulty Index": "0",
+            "Trends": "0.44,0.56,0.44,0.11,0.11,1.00,0.56,0.11,0.11,0.33,0.44,0.11"
+        },
+        {
+            "Keyword": "deutsch b1",
+            "Search Volume": "50",
+            "CPC": "0.4",
+            "Competition": "0.38",
+            "Intent": "",
+            "Keyword Difficulty Index": "0",
+            "Trends": "0.03,0.03,0.03,0.06,0.03,0.22,0.03,0.03,0.03,0.03,0.22,1.00"
+        },
+        {
+            "Keyword": "deutsch b2",
+            "Search Volume": "70",
+            "CPC": "0.27",
+            "Competition": "0.32",
+            "Intent": "",
+            "Keyword Difficulty Index": "0",
+            "Trends": "0.04,0.01,0.03,0.06,0.01,0.04,0.01,0.01,0.01,0.01,0.03,1.00"
+        },
+        {
+            "Keyword": "deutschkurs a1",
+            "Search Volume": "10",
+            "CPC": "0.26",
+            "Competition": "0.42",
+            "Intent": "",
+            "Keyword Difficulty Index": "0",
+            "Trends": "0.25,0.25,0.25,0.25,0.25,0.25,0.25,0.25,0.25,0.25,0.25,1.00"
+        },
+        {
+            "Keyword": "deutschkurs b1",
+            "Search Volume": "20",
+            "CPC": "0",
+            "Competition": "0.14",
+            "Intent": "",
+            "Keyword Difficulty Index": "0",
+            "Trends": "0.14,0.14,0.14,1.00,0.14,0.14,0.14,0.14,1.00,0.14,0.14,0.14"
+        },
+        {
+            "Keyword": "deutschkurs b2",
+            "Search Volume": "20",
+            "CPC": "0.47",
+            "Competition": "0.63",
+            "Intent": "",
+            "Keyword Difficulty Index": "0",
+            "Trends": "1.00,0.11,0.11,0.33,0.33,0.11,0.11,0.11,0.11,0.11,0.33,0.33"
+        },
+        {
+            "Keyword": "goethe prüfung",
+            "Search Volume": "110",
+            "CPC": "0",
+            "Competition": "0.33",
+            "Intent": "",
+            "Keyword Difficulty Index": "0",
+            "Trends": "0.53,0.53,0.53,0.53,0.82,0.82,0.82,0.82,1.00,0.41,0.82,0.82"
+        },
+        {
+            "Keyword": "goethe prüfung b1",
+            "Search Volume": "480",
+            "CPC": "0.21",
+            "Competition": "0.02",
+            "Intent": "1",
+            "Keyword Difficulty Index": "27",
+            "Trends": "0.82,1.00,1.00,0.24,0.44,0.54,0.67,0.54,0.67,0.36,0.82,1.00"
+        },
+        {
+            "Keyword": "goethe prüfung b2",
+            "Search Volume": "880",
+            "CPC": "0.2",
+            "Competition": "0.02",
+            "Intent": "2,3",
+            "Keyword Difficulty Index": "25",
+            "Trends": "0.13,0.11,0.13,0.13,0.42,0.37,0.37,0.37,0.54,0.25,0.42,1.00"
+        },
+        {
+            "Keyword": "goethe zertifikat",
+            "Search Volume": "20",
+            "CPC": "0.11",
+            "Competition": "0.06",
+            "Intent": "",
+            "Keyword Difficulty Index": "0",
+            "Trends": "0.25,0.75,0.25,0.25,0.75,0.25,0.25,0.50,0.75,0.25,0.25,1.00"
+        },
+        {
+            "Keyword": "goethe zertifikat b1",
+            "Search Volume": "90",
+            "CPC": "0.3",
+            "Competition": "0.03",
+            "Intent": "",
+            "Keyword Difficulty Index": "0",
+            "Trends": "0.24,0.29,0.24,0.29,0.53,0.82,0.53,0.41,0.53,0.18,0.65,1.00"
+        },
+        {
+            "Keyword": "goethe zertifikat b2",
+            "Search Volume": "110",
+            "CPC": "0.27",
+            "Competition": "0.03",
+            "Intent": "",
+            "Keyword Difficulty Index": "0",
+            "Trends": "0.28,0.34,0.28,0.16,0.44,0.22,0.34,0.44,0.53,0.16,0.44,1.00"
+        },
+        {
+            "Keyword": "ösd prüfung a1",
+            "Search Volume": "90",
+            "CPC": "0.23",
+            "Competition": "0.04",
+            "Intent": "",
+            "Keyword Difficulty Index": "0",
+            "Trends": "0.79,0.64,0.64,0.64,0.50,0.50,0.29,0.64,0.79,0.79,1.00,0.79"
+        },
+        {
+            "Keyword": "ösd b2 prüfung",
+            "Search Volume": "210",
+            "CPC": "0.15",
+            "Competition": "0.04",
+            "Intent": "",
+            "Keyword Difficulty Index": "0",
+            "Trends": "0.66,0.44,0.53,1.00,0.53,0.66,0.44,0.81,0.81,0.81,0.81,0.66"
+        },
+        {
+            "Keyword": "ösd zertifikat b1",
+            "Search Volume": "20",
+            "CPC": "0",
+            "Competition": "0.33",
+            "Intent": "",
+            "Keyword Difficulty Index": "0",
+            "Trends": "0.20,0.20,0.20,1.00,0.80,0.20,0.20,0.20,0.20,0.60,0.20,0.20"
+        },
+        {
+            "Keyword": "ösd zertifikat b2",
+            "Search Volume": "20",
+            "CPC": "0",
+            "Competition": "0.02",
+            "Intent": "",
+            "Keyword Difficulty Index": "0",
+            "Trends": "0.20,0.20,0.20,0.20,1.00,0.20,0.40,0.20,0.20,0.40,1.00,0.20"
+        },
+        {
+            "Keyword": "ösd prüfung marokko",
+            "Search Volume": "0",
+            "CPC": "0",
+            "Competition": "0",
+            "Intent": "",
+            "Keyword Difficulty Index": "0",
+            "Trends": "0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00"
+        },
+        {
+            "Keyword": "ösd marokko",
+            "Search Volume": "90",
+            "CPC": "0",
+            "Competition": "0.33",
+            "Intent": "",
+            "Keyword Difficulty Index": "0",
+            "Trends": "0.79,0.50,0.50,0.36,0.50,0.50,0.64,0.79,0.79,0.79,0.64,1.00"
+        },
+        {
+            "Keyword": "studieren in deutschland",
+            "Search Volume": "10",
+            "CPC": "1.87",
+            "Competition": "0.85",
+            "Intent": "",
+            "Keyword Difficulty Index": "0",
+            "Trends": "0.33,0.33,0.33,0.33,0.33,0.33,0.33,0.33,0.33,0.33,1.00,1.00"
+        },
+        {
+            "Keyword": "ausbildung in deutschland",
+            "Search Volume": "590",
+            "CPC": "2.13",
+            "Competition": "0.81",
+            "Intent": "3",
+            "Keyword Difficulty Index": "68",
+            "Trends": "0.32,0.26,0.39,0.32,1.00,0.59,0.48,0.59,0.72,0.88,0.72,0.59"
+        },
+        {
+            "Keyword": "ausbildung deutschland",
+            "Search Volume": "40",
+            "CPC": "1.25",
+            "Competition": "0.31",
+            "Intent": "",
+            "Keyword Difficulty Index": "0",
+            "Trends": "0.06,0.06,0.06,0.06,0.12,0.06,0.24,0.06,0.18,0.06,0.53,1.00"
+        },
+        {
+            "Keyword": "studienkolleg marokko",
+            "Search Volume": "20",
+            "CPC": "0",
+            "Competition": "0.43",
+            "Intent": "",
+            "Keyword Difficulty Index": "0",
+            "Trends": "0.25,0.25,0.75,0.25,0.50,0.25,0.50,1.00,0.25,0.25,0.25,0.25"
+        },
+        {
+            "Keyword": "studienkolleg deutschland",
+            "Search Volume": "20",
+            "CPC": "0.61",
+            "Competition": "0.62",
+            "Intent": "",
+            "Keyword Difficulty Index": "0",
+            "Trends": "1.00,0.33,0.33,0.67,0.33,0.67,0.33,0.67,0.67,0.67,0.33,0.33"
+        },
+        {
+            "Keyword": "einstufungstest deutsch",
+            "Search Volume": "10",
+            "CPC": "0",
+            "Competition": "0.16",
+            "Intent": "",
+            "Keyword Difficulty Index": "0",
+            "Trends": "0.50,0.50,0.50,0.50,1.00,0.50,0.50,0.50,0.50,0.50,1.00,0.50"
+        },
+        {
+            "Keyword": "deutsch test",
+            "Search Volume": "90",
+            "CPC": "0.03",
+            "Competition": "0.16",
+            "Intent": "",
+            "Keyword Difficulty Index": "0",
+            "Trends": "0.01,0.08,0.06,0.01,0.01,0.02,0.08,0.02,0.01,0.01,0.02,1.00"
+        },
+        {
+            "Keyword": "telc b1",
+            "Search Volume": "320",
+            "CPC": "0.1",
+            "Competition": "0.07",
+            "Intent": "",
+            "Keyword Difficulty Index": "0",
+            "Trends": "0.54,0.54,0.54,0.54,0.67,0.81,0.81,0.67,0.54,0.54,0.81,1.00"
+        },
+        {
+            "Keyword": "telc b2",
+            "Search Volume": "590",
+            "CPC": "0.22",
+            "Competition": "0.07",
+            "Intent": "1",
+            "Keyword Difficulty Index": "15",
+            "Trends": "0.67,0.67,0.54,0.67,0.82,0.82,0.82,0.67,0.82,0.82,1.00,1.00"
+        },
+        {
+            "Keyword": "sprachkurs deutsch",
+            "Search Volume": "10",
+            "CPC": "0",
+            "Competition": "0.33",
+            "Intent": "",
+            "Keyword Difficulty Index": "0",
+            "Trends": "0.20,0.20,0.20,0.20,0.20,0.20,0.20,0.20,1.00,0.20,0.20,0.20"
+        }
+    ],
+    "units": 350,
+    "url": "https:\/\/www.semrush.com\/analytics\/keywordoverview\/?db=ma&export_columns=keyword%2Cvolume%2Ccpc%2Ccompetitive_density%2Cintent%2Ckeyword_difficulty%2Ctrend&q=deutschkurs%3Bdeutschkurs+marokko%3Bdeutschkurs+casablanca%3Bdeutschkurs+rabat%3Bdeutschkurs+marrakech%3Bdeutschkurs+agadir%3Bdeutsch+lernen%3Bdeutsch+lernen+marokko%3Bdeutsch+lernen+in+marokko%3Bdeutsch+lernen+online%3Bdeutschkurs+online%3Bsprachschule+marokko%3Bsprachschule+casablanca%3Bdeutsche+sprachschule%3Bsprachzentrum%3Bsprachzentrum+marokko%3Bdeutsches+sprachzentrum%3Bdeutsch+f%C3%BCr+anf%C3%A4nger%3Bintensivkurs+deutsch%3Bdeutsch+intensivkurs%3Bdeutsch+a1%3Bdeutsch+a2%3Bdeutsch+b1%3Bdeutsch+b2%3Bdeutsch+c1%3Bdeutschkurs+a1%3Bdeutschkurs+b1%3Bdeutschkurs+b2%3Bgoethe+pr%C3%BCfung%3Bgoethe+pr%C3%BCfung+b1%3Bgoethe+pr%C3%BCfung+b2%3Bgoethe+zertifikat%3Bgoethe+zertifikat+b1%3Bgoethe+zertifikat+b2%3B%C3%B6sd+pr%C3%BCfung+a1%3B%C3%B6sd+pr%C3%BCfung+a2%3B%C3%B6sd+pr%C3%BCfung+c1%3B%C3%B6sd+b2+pr%C3%BCfung%3B%C3%B6sd+zertifikat+b1%3B%C3%B6sd+zertifikat+b2%3B%C3%B6sd+pr%C3%BCfungstermine%3B%C3%B6sd+modellsatz+b1%3B%C3%B6sd+pr%C3%BCfung+marokko%3B%C3%B6sd+marokko%3Bstudieren+in+deutschland%3Bausbildung+in+deutschland%3Bausbildung+deutschland%3Bstudienkolleg+marokko%3Bstudienkolleg+voraussetzungen%3Bstudienkolleg+deutschland%3Beinstufungstest+deutsch%3Bdeutsch+test%3Btelc+b1%3Btelc+b2%3Bsprachkurs+deutsch",
+    "retrieved_at": "2026-12-14T00:08:06+00:00",
+    "cached": false,
+    "data_freshness": "Semrush report retrieved at 2026-12-14 00:08 UTC. The exact update date of the underlying search-volume data was not available.",
+    "report": "phrase_these",
+    "params": {
+        "database": "ma",
+        "export_columns": [
+            "keyword",
+            "volume",
+            "cpc",
+            "competitive_density",
+            "intent",
+            "keyword_difficulty",
+            "trend"
+        ],
+        "phrase": "deutschkurs;deutschkurs marokko;deutschkurs casablanca;deutschkurs rabat;deutschkurs marrakech;deutschkurs agadir;deutsch lernen;deutsch lernen marokko;deutsch lernen in marokko;deutsch lernen online;deutschkurs online;sprachschule marokko;sprachschule casablanca;deutsche sprachschule;sprachzentrum;sprachzentrum marokko;deutsches sprachzentrum;deutsch für anfänger;intensivkurs deutsch;deutsch intensivkurs;deutsch a1;deutsch a2;deutsch b1;deutsch b2;deutsch c1;deutschkurs a1;deutschkurs b1;deutschkurs b2;goethe prüfung;goethe prüfung b1;goethe prüfung b2;goethe zertifikat;goethe zertifikat b1;goethe zertifikat b2;ösd prüfung a1;ösd prüfung a2;ösd prüfung c1;ösd b2 prüfung;ösd zertifikat b1;ösd zertifikat b2;ösd prüfungstermine;ösd modellsatz b1;ösd prüfung marokko;ösd marokko;studieren in deutschland;ausbildung in deutschland;ausbildung deutschland;studienkolleg marokko;studienkolleg voraussetzungen;studienkolleg deutschland;einstufungstest deutsch;deutsch test;telc b1;telc b2;sprachkurs deutsch"
+    },
+    "no_data": false
+}

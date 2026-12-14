@@ -1,0 +1,160 @@
+{
+    "id": "validate-ar-ma-2",
+    "rows": [
+        {
+            "Keyword": "شهادة اللغة الالمانية",
+            "Search Volume": "10",
+            "CPC": "0",
+            "Competition": "0.08",
+            "Intent": "",
+            "Keyword Difficulty Index": "0",
+            "Trends": "1.00,0.33,0.67,0.33,0.33,0.33,0.67,0.33,0.33,0.33,0.33,0.33"
+        },
+        {
+            "Keyword": "الدراسة في المانيا",
+            "Search Volume": "140",
+            "CPC": "0.16",
+            "Competition": "0.26",
+            "Intent": "",
+            "Keyword Difficulty Index": "0",
+            "Trends": "1.00,0.54,0.54,0.42,0.35,0.35,0.42,0.65,0.65,0.65,0.54,0.42"
+        },
+        {
+            "Keyword": "الدراسة في ألمانيا",
+            "Search Volume": "20",
+            "CPC": "0.22",
+            "Competition": "0.33",
+            "Intent": "",
+            "Keyword Difficulty Index": "0",
+            "Trends": "0.11,0.11,0.11,0.11,0.11,0.78,0.11,0.11,1.00,0.44,0.11,0.11"
+        },
+        {
+            "Keyword": "الدراسة في المانيا للمغاربة",
+            "Search Volume": "20",
+            "CPC": "0",
+            "Competition": "0.11",
+            "Intent": "",
+            "Keyword Difficulty Index": "0",
+            "Trends": "0.29,0.29,0.14,0.29,0.14,0.14,0.14,0.43,1.00,0.14,0.43,0.14"
+        },
+        {
+            "Keyword": "العمل في المانيا",
+            "Search Volume": "20",
+            "CPC": "0.31",
+            "Competition": "0.39",
+            "Intent": "",
+            "Keyword Difficulty Index": "0",
+            "Trends": "0.20,0.60,0.20,0.20,0.80,0.20,0.20,0.20,0.20,0.40,1.00,0.20"
+        },
+        {
+            "Keyword": "الهجرة الى المانيا",
+            "Search Volume": "70",
+            "CPC": "0.32",
+            "Competition": "0.09",
+            "Intent": "",
+            "Keyword Difficulty Index": "0",
+            "Trends": "0.34,1.00,0.03,0.22,0.16,0.03,0.03,0.03,0.03,0.03,0.22,0.22"
+        },
+        {
+            "Keyword": "اوسبيلدونغ",
+            "Search Volume": "140",
+            "CPC": "0",
+            "Competition": "0.33",
+            "Intent": "",
+            "Keyword Difficulty Index": "0",
+            "Trends": "0.81,0.67,1.00,0.52,0.67,0.67,0.43,0.81,0.81,1.00,0.67,0.67"
+        },
+        {
+            "Keyword": "التكوين المهني في المانيا",
+            "Search Volume": "140",
+            "CPC": "0.4",
+            "Competition": "0.14",
+            "Intent": "",
+            "Keyword Difficulty Index": "0",
+            "Trends": "0.82,0.65,0.82,0.82,0.82,0.82,0.53,0.82,0.82,1.00,0.82,0.65"
+        },
+        {
+            "Keyword": "شتودينكوليج",
+            "Search Volume": "0",
+            "CPC": "0",
+            "Competition": "0",
+            "Intent": "",
+            "Keyword Difficulty Index": "0",
+            "Trends": "0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00"
+        },
+        {
+            "Keyword": "تعلم الالمانية اونلاين",
+            "Search Volume": "0",
+            "CPC": "0",
+            "Competition": "0",
+            "Intent": "",
+            "Keyword Difficulty Index": "0",
+            "Trends": "0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00"
+        },
+        {
+            "Keyword": "المانيا",
+            "Search Volume": "2900",
+            "CPC": "1.01",
+            "Competition": "0.33",
+            "Intent": "1",
+            "Keyword Difficulty Index": "50",
+            "Trends": "0.20,0.16,0.20,0.16,0.20,0.20,0.20,1.00,0.30,0.24,0.24,0.20"
+        },
+        {
+            "Keyword": "almania",
+            "Search Volume": "1900",
+            "CPC": "0",
+            "Competition": "0.33",
+            "Intent": "1",
+            "Keyword Difficulty Index": "35",
+            "Trends": "0.23,0.16,0.16,0.16,0.20,0.16,0.16,1.00,0.23,0.20,0.30,0.20"
+        },
+        {
+            "Keyword": "visa ausbildung",
+            "Search Volume": "30",
+            "CPC": "0",
+            "Competition": "0.04",
+            "Intent": "",
+            "Keyword Difficulty Index": "0",
+            "Trends": "0.11,0.11,0.11,0.11,0.33,0.22,0.11,0.11,0.11,0.22,1.00,0.78"
+        },
+        {
+            "Keyword": "visa ausbildung maroc",
+            "Search Volume": "20",
+            "CPC": "0",
+            "Competition": "0.33",
+            "Intent": "",
+            "Keyword Difficulty Index": "0",
+            "Trends": "0.20,0.20,0.40,1.00,0.20,0.20,1.00,0.20,0.40,0.40,0.20,0.20"
+        },
+        {
+            "Keyword": "contrat de travail en allemagne",
+            "Search Volume": "20",
+            "CPC": "0.32",
+            "Competition": "0.51",
+            "Intent": "",
+            "Keyword Difficulty Index": "0",
+            "Trends": "0.29,0.14,0.29,0.14,0.14,0.71,0.14,0.57,0.14,1.00,0.14,0.14"
+        }
+    ],
+    "units": 150,
+    "url": "https:\/\/www.semrush.com\/analytics\/keywordoverview\/?db=ma&export_columns=keyword%2Cvolume%2Ccpc%2Ccompetitive_density%2Cintent%2Ckeyword_difficulty%2Ctrend&q=%D8%B4%D9%87%D8%A7%D8%AF%D8%A9+%D8%A7%D9%84%D9%84%D8%BA%D8%A9+%D8%A7%D9%84%D8%A7%D9%84%D9%85%D8%A7%D9%86%D9%8A%D8%A9%3B%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9+%D9%81%D9%8A+%D8%A7%D9%84%D9%85%D8%A7%D9%86%D9%8A%D8%A7%3B%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9+%D9%81%D9%8A+%D8%A3%D9%84%D9%85%D8%A7%D9%86%D9%8A%D8%A7%3B%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9+%D9%81%D9%8A+%D8%A7%D9%84%D9%85%D8%A7%D9%86%D9%8A%D8%A7+%D9%84%D9%84%D9%85%D8%BA%D8%A7%D8%B1%D8%A8%D8%A9%3B%D8%A7%D9%84%D8%B9%D9%85%D9%84+%D9%81%D9%8A+%D8%A7%D9%84%D9%85%D8%A7%D9%86%D9%8A%D8%A7%3B%D8%A7%D9%84%D9%87%D8%AC%D8%B1%D8%A9+%D8%A7%D9%84%D9%89+%D8%A7%D9%84%D9%85%D8%A7%D9%86%D9%8A%D8%A7%3B%D8%A7%D9%88%D8%B3%D8%A8%D9%8A%D9%84%D8%AF%D9%88%D9%86%D8%BA%3B%D8%A7%D9%88%D8%B3%D8%A8%D9%8A%D9%84%D8%AF%D9%88%D9%86%D8%AC%3B%D8%A7%D9%84%D8%AA%D9%83%D9%88%D9%8A%D9%86+%D8%A7%D9%84%D9%85%D9%87%D9%86%D9%8A+%D9%81%D9%8A+%D8%A7%D9%84%D9%85%D8%A7%D9%86%D9%8A%D8%A7%3B%D8%B4%D8%AA%D9%88%D8%AF%D9%8A%D9%86%D9%83%D9%88%D9%84%D9%8A%D8%AC%3B%D8%B3%D8%AA%D9%88%D8%AF%D9%8A%D8%A7%D9%86%D9%83%D9%88%D9%84%D8%A7%D8%BA%3B%D8%A7%D9%84%D8%A7%D9%84%D9%85%D8%A7%D9%86%D9%8A%D8%A9+%D8%A7%D9%84%D8%AF%D8%A7%D8%B1+%D8%A7%D9%84%D8%A8%D9%8A%D8%B6%D8%A7%D8%A1%3B%D8%AA%D8%B9%D9%84%D9%85+%D8%A7%D9%84%D8%A7%D9%84%D9%85%D8%A7%D9%86%D9%8A%D8%A9+%D8%A7%D9%84%D8%AF%D8%A7%D8%B1+%D8%A7%D9%84%D8%A8%D9%8A%D8%B6%D8%A7%D8%A1%3B%D8%AA%D8%B9%D9%84%D9%85+%D8%A7%D9%84%D8%A7%D9%84%D9%85%D8%A7%D9%86%D9%8A%D8%A9+%D8%A7%D9%84%D8%B1%D8%A8%D8%A7%D8%B7%3B%D8%AA%D8%B9%D9%84%D9%85+%D8%A7%D9%84%D8%A7%D9%84%D9%85%D8%A7%D9%86%D9%8A%D8%A9+%D8%A7%D9%88%D9%86%D9%84%D8%A7%D9%8A%D9%86%3B%D8%A7%D9%84%D9%85%D8%A7%D9%86%D9%8A%D8%A7%3B9raya+f+almania%3Bkhedma+f+almania%3Blmania%3Balmania%3Bausbildung+f+almania%3Bvisa+ausbildung%3Bvisa+ausbildung+maroc%3Bcontrat+de+travail+en+allemagne",
+    "retrieved_at": "2026-12-14T00:08:24+00:00",
+    "cached": false,
+    "data_freshness": "Semrush report retrieved at 2026-12-14 00:08 UTC. The exact update date of the underlying search-volume data was not available.",
+    "report": "phrase_these",
+    "params": {
+        "database": "ma",
+        "export_columns": [
+            "keyword",
+            "volume",
+            "cpc",
+            "competitive_density",
+            "intent",
+            "keyword_difficulty",
+            "trend"
+        ],
+        "phrase": "شهادة اللغة الالمانية;الدراسة في المانيا;الدراسة في ألمانيا;الدراسة في المانيا للمغاربة;العمل في المانيا;الهجرة الى المانيا;اوسبيلدونغ;اوسبيلدونج;التكوين المهني في المانيا;شتودينكوليج;ستوديانكولاغ;الالمانية الدار البيضاء;تعلم الالمانية الدار البيضاء;تعلم الالمانية الرباط;تعلم الالمانية اونلاين;المانيا;9raya f almania;khedma f almania;lmania;almania;ausbildung f almania;visa ausbildung;visa ausbildung maroc;contrat de travail en allemagne"
+    },
+    "no_data": false
+}

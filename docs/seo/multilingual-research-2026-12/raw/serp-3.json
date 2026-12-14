@@ -1,0 +1,72 @@
+{
+    "id": "serp-3",
+    "rows": [
+        {
+            "Position": "1",
+            "Domain": "www.goethe.de",
+            "Url": "https:\/\/www.goethe.de\/ins\/ma\/de\/spr\/prf\/gzb2.cfm"
+        },
+        {
+            "Position": "2",
+            "Domain": "www.goethe.de",
+            "Url": "https:\/\/www.goethe.de\/ins\/ma\/de\/spr\/prf.html"
+        },
+        {
+            "Position": "3",
+            "Domain": "www.goethe.de",
+            "Url": "https:\/\/www.goethe.de\/ins\/ma\/fr\/spr\/prf.html"
+        },
+        {
+            "Position": "4",
+            "Domain": "www.goethe.de",
+            "Url": "https:\/\/www.goethe.de\/ins\/ma\/fr\/spr\/prf\/gzb2\/ue9.html"
+        },
+        {
+            "Position": "5",
+            "Domain": "www.prepmyfuture.com",
+            "Url": "https:\/\/www.prepmyfuture.com\/en\/pages\/goethe-b2"
+        },
+        {
+            "Position": "6",
+            "Domain": "www.goethe.de",
+            "Url": "https:\/\/www.goethe.de\/ins\/ma\/fr\/index.html"
+        },
+        {
+            "Position": "7",
+            "Domain": "www.scribd.com",
+            "Url": "https:\/\/www.scribd.com\/document\/781890743\/wrpdf"
+        },
+        {
+            "Position": "8",
+            "Domain": "learngerman.dw.com",
+            "Url": "https:\/\/learngerman.dw.com\/de\/goethe-zertifikat-b2\/a-66596498"
+        },
+        {
+            "Position": "9",
+            "Domain": "www.facebook.com",
+            "Url": "https:\/\/www.facebook.com\/GoetheInstitutMarokko\/posts\/b2-pr%C3%BCfung-tipps-tricks-f%C3%BCr-dein-goethe-zertifikat-b2du-willst-die-pr%C3%BCfung-goeth\/1142177997946193\/"
+        },
+        {
+            "Position": "10",
+            "Domain": "www.goethe.de",
+            "Url": "https:\/\/www.goethe.de\/ins\/ma\/de\/spr\/prf\/gzb2\/ue9.html"
+        }
+    ],
+    "units": 100,
+    "url": "https:\/\/www.semrush.com\/analytics\/keywordoverview\/?db=ma&display_limit=10&export_columns=position%2Cdomain%2Curl&q=goethe+pr%C3%BCfung+b2",
+    "retrieved_at": "2026-12-14T00:08:51+00:00",
+    "cached": false,
+    "data_freshness": "Semrush report retrieved at 2026-12-14 00:08 UTC. The exact update date of the underlying search-volume data was not available.",
+    "report": "phrase_organic",
+    "params": {
+        "database": "ma",
+        "display_limit": 10,
+        "export_columns": [
+            "position",
+            "domain",
+            "url"
+        ],
+        "phrase": "goethe prüfung b2"
+    },
+    "no_data": false
+}
