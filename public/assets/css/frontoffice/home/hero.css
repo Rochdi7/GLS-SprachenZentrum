@@ -168,13 +168,13 @@ max-width: 100%;
 display: block;
 text-align: center;
 white-space: nowrap;
-font-family: 'Noto Nastaliq Urdu', 'Scheherazade New', 'Amiri', serif;
+font-family: 'Aref Ruqaa', 'Amiri', serif;
 font-size: min(5vw, 64px);
 font-weight: 700;
-color: rgba(255,255,255,0.9);
+color: #fff;
 letter-spacing: 0;
-text-shadow: 0 2px 20px rgba(0,0,0,0.5);
-line-height: 1.7;
+text-shadow: 0 3px 18px rgba(0,0,0,0.55), 0 0 2px rgba(0,0,0,0.35);
+line-height: 1.45;
 max-width: 100%;
 overflow: hidden;
 margin-top: 0.5em;
@@ -372,4 +372,127 @@ margin: 0;
 line-height: 1;
 font-size: inherit;
 }
+}
+
+/* =========================================================
+HERO MOBILE LAYOUT (<= 767px)
+Stacked grid: badges row / title + Arabic line / badges row / photo.
+Replaces the old absolute badges (% of hero height) and the 220-280px
+margin under the title, which left a large empty gap on phones.
+========================================================= */
+@media (max-width: 767px){
+.hero{
+  --hero-zoom: 1.7;               /* photo width = zoom x hero width */
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-areas:
+    "b1 b3"
+    "in in"
+    "b2 b4";
+  align-content: start;
+  align-items: center;
+  column-gap: 12px;
+  row-gap: 14px;
+  min-height: 0;
+  margin: 0;
+  padding: 20px 16px;
+  /* Photo zone under the text: tall enough that the faces sit below the
+     text and above the intro card that overlaps the hero bottom.
+     Faces start ~77% up from the photo's bottom edge (photo is 4:3). */
+  padding-bottom: calc(var(--hero-zoom) * 75vw * 0.77 + 12px);
+}
+
+.hero__bg{
+  background-color: #141416;      /* fills above the photo, matches overlay */
+  background-size: calc(var(--hero-zoom) * 100%) auto;
+  background-position: 50% 100%;
+  transform: none;
+}
+/* Soft fade over the photo's top edge so it melts into the dark fill */
+.hero__bg::after{
+  content: "";
+  position: absolute;
+  left: 0; right: 0;
+  bottom: calc(var(--hero-zoom) * 75vw - 110px);
+  height: 180px;
+  background: linear-gradient(to bottom, #141416 0%, #141416 35%, rgba(20,20,22,0) 100%);
+  z-index: 1;
+  pointer-events: none;
+}
+
+.hero__inner{
+  grid-area: in;
+  position: relative;
+  top: auto; left: auto; right: auto;
+  width: 100%;
+  max-width: none;
+  padding: 0;
+  margin: 0;
+}
+
+.hero .hero-title.hero-title--animated{
+  margin: 0;
+  padding: 0;
+  gap: 0.1em;
+}
+
+.hero-title__top{
+  font-size: clamp(28px, 8.6vw, 42px);
+  line-height: 1.08;
+  white-space: normal;
+  text-wrap: balance;
+  overflow: visible;
+}
+.hero-word-group{ white-space: nowrap; }   /* wrap between words, never inside */
+
+.hero-title__bottom{
+  font-size: clamp(28px, 8.4vw, 40px);
+  line-height: 1.45;
+  margin-top: 0.15em;
+  white-space: normal;
+  overflow: visible;
+}
+
+.hero .badge{
+  position: relative;
+  inset: auto;
+  transform: none;
+  font-size: 0.85rem;
+  padding: 0.4rem 0.9rem;
+  z-index: 3;
+}
+.hero .b-blue  { grid-area: b1; justify-self: start; }
+.hero .b-orange{ grid-area: b3; justify-self: end; }
+.hero .b-green { grid-area: b2; justify-self: start; margin-left: 10%; }
+.hero .b-violet{ grid-area: b4; justify-self: end;   margin-right: 6%; }
+}
+
+@media (max-width: 600px){
+.hero{ --hero-zoom: 2.3; }
+}
+
+@media (max-width: 400px){
+.hero .badge{ font-size: 0.78rem; padding: 0.35rem 0.8rem; }
+}
+
+/* =========================================================
+HERO TITLE >= 768px: wrap instead of clipping
+The old nowrap + overflow:hidden at 7vw cut long titles
+("Apprendre l'alleman…", "Ihr erster Schritt Richtung Deutsch…").
+Keep the text in the centre band between the side badges and let it
+wrap between words (never inside a word).
+========================================================= */
+@media (min-width: 768px){
+.hero__inner{ max-width: min(1340px, 70vw); }
+.hero-word-group{ white-space: nowrap; }
+.hero-title__top{
+  font-size: min(4.6vw, 76px);
+  line-height: 1.02;
+  white-space: normal;
+  text-wrap: balance;
+  overflow: visible;
+}
+}
+@media (min-width: 768px) and (max-width: 900px){
+.hero-title__top{ font-size: 5.2vw; }
 }

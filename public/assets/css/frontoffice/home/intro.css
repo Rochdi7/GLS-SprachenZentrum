@@ -138,18 +138,6 @@
 }
 
 @media (max-width: 767px) {
-  .hero .hero-title {
-    margin-bottom: 220px !important;
-    position: relative;
-    z-index: 5;
-    display: block;
-  }
-
-  .hero .b-blue { left: 2% !important; top: 18% !important; bottom: auto !important; }
-  .hero .b-green { left: 8% !important; bottom: 64% !important; top: auto !important; z-index: 0; }
-  .hero .b-orange { right: 11% !important; top: 17% !important; bottom: auto !important; }
-  .hero .b-violet { right: 15% !important; top: auto !important; z-index: 0; }
-
   .intro-section {
     padding-left: 1rem;
     padding-right: 1rem;
@@ -202,18 +190,9 @@
 .intro-section h1 {
   font-size: 2rem !important;
 }
-  .hero .hero-title { margin-bottom: 280px !important; }
-  .hero .b-blue { left: 3% !important; top: 7% !important; }
-  .hero .b-green { left: 18% !important; top: 24% !important; z-index: 0; bottom: auto !important; }
-  .hero .b-orange { right: 1% !important; top: 7% !important; }
-  .hero .b-violet { right: 7% !important; top: 24% !important; bottom: auto !important; z-index: 0; }
 }
 
 @media (max-width: 479px){
-  .hero .badge{
-    font-size: 0.7rem !important;
-    padding: 0.25rem 0.65rem !important;
-  }
   .intro-logo {
     width: 222px !important;
     height: 150px !important;

@@ -44,7 +44,7 @@
     <link rel="stylesheet" href="{{ asset('assets/css/frontoffice/footer.css') }}">
     <link rel="stylesheet" href="{{ asset('assets/css/gls-form.css') }}">
     @if (app()->getLocale() == 'ar')
-        <link rel="stylesheet" href="{{ asset('assets/css/rtl.css') }}">
+        <link rel="stylesheet" href="{{ asset('assets/css/rtl.css') }}?v={{ @filemtime(public_path('assets/css/rtl.css')) ?: '1' }}">
     @endif
 
     {{-- Truly optional / below-the-fold CSS: deferred via print-swap with a <noscript>

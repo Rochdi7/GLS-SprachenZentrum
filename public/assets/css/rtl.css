@@ -141,3 +141,25 @@ html[dir="rtl"] .hero-title__top {
     line-height: 1.35 !important;
     letter-spacing: 0 !important;
 }
+
+/* Arabic hero lines run ~9.8em wide, much wider than the Latin title, so at the
+   Latin size (7vw) they slid under the side badges (Jawohl / Wunderbar on the
+   left, Guten Tag / Freunde on the right) and words looked cut ("المغ…").
+   The badges sit at percentages of the hero width, so size the text in vw to
+   keep both lines inside the free centre band between them. */
+html[dir="rtl"] .hero-title__top {
+    font-size: min(5.4vw, 96px);
+    overflow: visible;
+}
+@media (min-width: 768px) and (max-width: 900px) {
+    html[dir="rtl"] .hero-title__top { font-size: min(4.6vw, 56px); }
+}
+/* Phones: badges are stacked rows above/below the title (hero.css "HERO
+   MOBILE LAYOUT"), so the Arabic title can be large and wrap. */
+@media (max-width: 767px) {
+    html[dir="rtl"] .hero-title__top {
+        font-size: clamp(28px, 8.6vw, 42px);
+        white-space: normal;
+        line-height: 1.3 !important;
+    }
+}
