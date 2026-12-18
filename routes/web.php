@@ -53,6 +53,7 @@ Route::get('/media/{id}/{filename}', function ($id, $filename) {
         'site_hero',
         'site_logo',
         'blog_image',
+        'blog_images', // BlogPost::registerMediaCollections() name; without it the public blog list images returned 403
         'blog_cover',
         'certificate_image',
         'studienkolleg_image',
@@ -64,6 +65,11 @@ Route::get('/media/{id}/{filename}', function ($id, $filename) {
         if (!Auth::check()) {
             abort(403);
         }
+    }
+
+    // A DB row whose file is missing on disk must answer 404, not a 500 error.
+    if (!is_file($media->getPath())) {
+        abort(404);
     }
 
     return response()->file($media->getPath());

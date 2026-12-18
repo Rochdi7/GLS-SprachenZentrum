@@ -7,7 +7,6 @@
 @endpush
 
 <link rel="stylesheet" href="{{ asset('assets/css/frontoffice/sites/marrakech.css') }}">
-<link rel="stylesheet" href="{{ asset('assets/css/frontoffice/9onsol.css') }}">
 
 @section('content')
 

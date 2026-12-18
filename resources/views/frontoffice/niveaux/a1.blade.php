@@ -255,7 +255,7 @@
                     <h3 class="gls-path-card-title">{!! __('niveaux/a1.path_2_title') !!}</h3>
                     <div class="gls-path-text">{!! __('niveaux/a1.path_2_text') !!}</div>
                     <div class="gls-path-spacer"></div>
-                    <a href="/exams/osd" class="gls-path-button w-button">{{ __('niveaux/a1.path_2_btn') }}</a>
+                    <a href="{{ LaravelLocalization::localizeUrl(route('front.exams.osd')) }}" class="gls-path-button w-button">{{ __('niveaux/a1.path_2_btn') }}</a>
                 </div>
 
                 <!-- CARD 3 -->
@@ -264,7 +264,7 @@
                     <h3 class="gls-path-card-title">{!! __('niveaux/a1.path_3_title') !!}</h3>
                     <div class="gls-path-text">{!! __('niveaux/a1.path_3_text') !!}</div>
                     <div class="gls-path-spacer"></div>
-                    <a href="/exams/osd#dates" class="gls-path-button w-button">{{ __('niveaux/a1.path_3_btn') }}</a>
+                    <a href="{{ LaravelLocalization::localizeUrl(route('front.exams.osd')) }}#dates" class="gls-path-button w-button">{{ __('niveaux/a1.path_3_btn') }}</a>
                 </div>
 
                 <!-- CARD 4 -->
@@ -273,7 +273,7 @@
                     <h3 class="gls-path-card-title">{!! __('niveaux/a1.path_4_title') !!}</h3>
                     <div class="gls-path-text">{!! __('niveaux/a1.path_4_text') !!}</div>
                     <div class="gls-path-spacer"></div>
-                    <a href="/exams/osd" class="gls-path-button w-button">{{ __('niveaux/a1.path_4_btn') }}</a>
+                    <a href="{{ LaravelLocalization::localizeUrl(route('front.exams.osd')) }}" class="gls-path-button w-button">{{ __('niveaux/a1.path_4_btn') }}</a>
                 </div>
 
             </div>

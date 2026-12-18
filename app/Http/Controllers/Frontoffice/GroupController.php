@@ -14,7 +14,18 @@ class GroupController extends Controller
             return redirect()->route('front.online-courses');
         }
 
-        $site = Site::where('slug', $slug)->firstOrFail();
+        $site = Site::where('slug', $slug)->first();
+
+        // Legacy centre URLs without the "gls-" prefix (/fr/sites/rabat) were linked from the
+        // footer until 2026-10 and still 404. Send them permanently to the live centre page.
+        if (! $site) {
+            abort_if(str_starts_with($slug, 'gls-') || ! Site::where('slug', "gls-{$slug}")->exists(), 404);
+
+            return redirect()->to(
+                \Mcamara\LaravelLocalization\Facades\LaravelLocalization::localizeUrl(route('front.sites.show', "gls-{$slug}")),
+                301
+            );
+        }
 
         $view = str_replace('gls-', '', $slug);
 

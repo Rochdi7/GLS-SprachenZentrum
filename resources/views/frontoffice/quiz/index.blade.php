@@ -100,7 +100,7 @@
 
                         {{-- GLS HEADER (à cacher après start) --}}
                         <div class="quiz-hero" data-quiz-hero>
-                            <img src="{{ asset('build/images/logo/gls-noir.png') }}" alt="GLS Sprachenzentrum"
+                            <img src="{{ asset('assets/images/logo/gls-noir.avif') }}" alt="GLS Sprachenzentrum"
                                 class="quiz-hero_logo" loading="eager" />
 
                             <h1 class="quiz-hero_title">
@@ -177,7 +177,7 @@
                     @endphp
                     <div class="quiz-screen {{ !empty($quizResult) ? 'is-active' : '' }}" data-screen="result">
                         <div class="quiz-result">
-                            <img src="{{ asset('build/images/logo/gls-noir.png') }}" alt="GLS Sprachenzentrum"
+                            <img src="{{ asset('assets/images/logo/gls-noir.avif') }}" alt="GLS Sprachenzentrum"
                                 class="quiz-result_logo" loading="lazy" />
 
                             @if(!empty($quizResult))

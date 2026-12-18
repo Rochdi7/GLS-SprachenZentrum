@@ -250,7 +250,7 @@
                     <div class="gls-path-icon reveal delay-3">@include('frontoffice.svg.info-arrow')</div>
                     <h3 class="gls-path-card-title fade-blur-title reveal delay-1">{!! __('niveaux/a2.path_2_title') !!}</h3>
                     <div class="gls-path-text reveal delay-2">{!! __('niveaux/a2.path_2_text') !!}</div>
-                    <a href="/exams/osd"
+                    <a href="{{ LaravelLocalization::localizeUrl(route('front.exams.osd')) }}"
                         class="gls-path-button w-button reveal delay-3">{{ __('niveaux/a2.path_2_btn') }}</a>
                 </div>
 
@@ -258,7 +258,7 @@
                     <div class="gls-path-icon reveal delay-1">@include('frontoffice.svg.info-arrow')</div>
                     <h3 class="gls-path-card-title fade-blur-title reveal delay-2">{!! __('niveaux/a2.path_3_title') !!}</h3>
                     <div class="gls-path-text reveal delay-3">{!! __('niveaux/a2.path_3_text') !!}</div>
-                    <a href="/exams/osd#dates"
+                    <a href="{{ LaravelLocalization::localizeUrl(route('front.exams.osd')) }}#dates"
                         class="gls-path-button w-button reveal delay-1">{{ __('niveaux/a2.path_3_btn') }}</a>
                 </div>
 
@@ -266,7 +266,7 @@
                     <div class="gls-path-icon reveal delay-2">@include('frontoffice.svg.info-arrow')</div>
                     <h3 class="gls-path-card-title fade-blur-title reveal delay-3">{!! __('niveaux/a2.path_4_title') !!}</h3>
                     <div class="gls-path-text reveal delay-1">{!! __('niveaux/a2.path_4_text') !!}</div>
-                    <a href="/exams/osd"
+                    <a href="{{ LaravelLocalization::localizeUrl(route('front.exams.osd')) }}"
                         class="gls-path-button w-button reveal delay-2">{{ __('niveaux/a2.path_4_btn') }}</a>
                 </div>
 
