@@ -1,4 +1,4 @@
-﻿@extends('frontoffice.layouts.app')
+@extends('frontoffice.layouts.app')
 @section('title', seo_trans('sites/casablanca.meta.title', __('sites/casablanca.hero.title')))
 @section('meta_description', seo_trans('sites/casablanca.meta.description'))
 

@@ -89,7 +89,7 @@ return [
     ],
 
     'messages' => [
-        'success_title' => 'Merci !',
+        'success_title' => 'Merci pour votre inscription !',
         'success_text' => 'Votre demande a bien été envoyée. Notre équipe vous contactera sous peu.',
     ],
 

@@ -30,7 +30,7 @@ return [
     ],
 
     'messages' => [
-        'success_title' => 'Vielen Dank!',
+        'success_title' => 'Vielen Dank für Ihre Anfrage!',
         'success_text' => 'Ihre Beratungsanfrage wurde erfolgreich gesendet. Wir werden Sie bald kontaktieren.',
     ],
 ];

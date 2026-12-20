@@ -30,7 +30,7 @@ return [
     ],
 
     'messages' => [
-        'success_title' => 'Thank you!',
+        'success_title' => 'Thank you for your request!',
         'success_text' => 'Your consultation request has been sent successfully. We will contact you soon.',
     ],
 ];

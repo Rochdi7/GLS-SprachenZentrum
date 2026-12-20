@@ -50,7 +50,7 @@ return [
     ],
 
     'messages' => [
-        'success_title' => 'Vielen Dank!',
+        'success_title' => 'Vielen Dank für Ihre Bewerbung!',
         'success_text' => 'Ihre Anfrage wurde erfolgreich gesendet. Unser Team wird Sie bald kontaktieren.',
     ],
 ];

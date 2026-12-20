@@ -1,4 +1,4 @@
-﻿@extends('frontoffice.layouts.app')
+@extends('frontoffice.layouts.app')
 
 @php
     $homeSeoTitle = \Illuminate\Support\Facades\Lang::has('home.meta_title')

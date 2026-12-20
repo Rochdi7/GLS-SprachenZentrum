@@ -89,7 +89,7 @@ return [
     ],
 
     'messages' => [
-        'success_title' => 'Thank you!',
+        'success_title' => 'Thank you for registering!',
         'success_text' => 'Your request has been sent successfully. Our team will contact you soon.',
     ],
 

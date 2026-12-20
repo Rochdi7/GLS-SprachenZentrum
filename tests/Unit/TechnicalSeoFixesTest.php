@@ -108,4 +108,31 @@ class TechnicalSeoFixesTest extends TestCase
             DB::purge('seo_test');
         }
     }
+
+    public function test_html_responses_start_with_the_doctype(): void
+    {
+        $mw = new \App\Http\Middleware\TrimLeadingHtmlWhitespace;
+        $req = \Illuminate\Http\Request::create('/fr');
+
+        $html = $mw->handle($req, fn () => response("\xEF\xBB\xBF\n\n  \n<!doctype html><html></html>", 200, ['Content-Type' => 'text/html; charset=UTF-8']));
+        $this->assertSame('<!doctype html><html></html>', $html->getContent());
+
+        $json = $mw->handle($req, fn () => response("\n {\"a\":1}", 200, ['Content-Type' => 'application/json']));
+        $this->assertSame("\n {\"a\":1}", $json->getContent(), 'non-HTML responses are left untouched');
+    }
+
+    public function test_view_files_have_no_bom_and_success_titles_are_distinct(): void
+    {
+        foreach (glob(resource_path('views/frontoffice/{,*/}*.blade.php'), GLOB_BRACE) as $file) {
+            $this->assertFalse(str_starts_with(file_get_contents($file), "\xEF\xBB\xBF"), "BOM in {$file}");
+        }
+
+        foreach (['fr', 'en', 'de', 'ar'] as $locale) {
+            $titles = array_map(
+                fn ($f) => (require resource_path("lang/{$locale}/templates/{$f}.php"))['messages']['success_title'],
+                ['gls-form', 'group-apply-modals', 'consultation-form']
+            );
+            $this->assertCount(3, array_unique($titles), "duplicate success headings in {$locale}");
+        }
+    }
 }

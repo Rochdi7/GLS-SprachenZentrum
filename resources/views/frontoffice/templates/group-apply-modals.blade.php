@@ -1,6 +1,5 @@
 {{-- resources/views/frontoffice/templates/group-apply-modals.blade.php --}}
 
-<link rel="stylesheet" href="{{ asset('assets/css/gls-form.css') }}">
 
 @php
     $applyGroups = $applyGroups ?? collect();

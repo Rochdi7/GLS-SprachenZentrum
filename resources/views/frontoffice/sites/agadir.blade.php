@@ -1,4 +1,4 @@
-﻿@extends('frontoffice.layouts.app')
+@extends('frontoffice.layouts.app')
 @section('title', seo_trans('sites/agadir.meta.title', __('sites/agadir.hero.title')))
 @section('meta_description', seo_trans('sites/agadir.meta.description'))
 

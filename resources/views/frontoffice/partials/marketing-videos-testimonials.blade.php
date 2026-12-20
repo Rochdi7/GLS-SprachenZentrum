@@ -75,6 +75,10 @@
 </section>
 
 <link rel="stylesheet" href="{{ asset('assets/css/marketing-videos-testimonials.css') }}?v={{ filemtime(public_path('assets/css/marketing-videos-testimonials.css')) }}">
+@once('video-facade-css')
 <link rel="stylesheet" href="{{ asset('assets/css/video-facade.css') }}?v={{ @filemtime(public_path('assets/css/video-facade.css')) ?: '1' }}">
+@endonce
 <script defer src="{{ asset('assets/js/marketing-videos-testimonials.js') }}?v={{ filemtime(public_path('assets/js/marketing-videos-testimonials.js')) }}"></script>
+@once('video-facade-js')
 <script defer src="{{ asset('assets/js/video-facade.js') }}?v={{ @filemtime(public_path('assets/js/video-facade.js')) ?: '1' }}"></script>
+@endonce
