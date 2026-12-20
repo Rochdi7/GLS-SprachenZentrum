@@ -96,4 +96,3 @@
 </style>
 
 
-<script src="{{ asset('assets/js/consultation-form.js') }}"></script>

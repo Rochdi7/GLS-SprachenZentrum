@@ -159,4 +159,3 @@
     @endforeach
 </select>
 
-<script src="{{ asset('assets/js/apply-group.js') }}" defer></script>

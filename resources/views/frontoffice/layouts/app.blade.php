@@ -26,23 +26,14 @@
     {{-- Preload the primary "Now" weight used by the hero LCP title to avoid late FOUT swap --}}
     <link rel="preload" as="font" type="font/otf" href="{{ asset('assets/fonts/Now-Medium.otf') }}" crossorigin>
 
-    @php
-        // Flattened, single-file stylesheet (built by scripts/build-frontoffice-css.php).
-        // Falls back to the @import-based style.css if the bundle has not been generated.
-        $cssBundlePath = public_path('assets/css/frontoffice/style.bundle.css');
-        $cssMain = is_file($cssBundlePath)
-            ? 'assets/css/frontoffice/style.bundle.css'
-            : 'assets/css/frontoffice/style.css';
-        $cssMainVer = @filemtime(public_path($cssMain)) ?: '1';
-    @endphp
 
     {{-- Core site CSS + Bootstrap: loaded as normal (blocking) stylesheets. The main
          stylesheet is a single flattened bundle, so one blocking request has NO @import
          waterfall — the design always renders, regardless of host/JS quirks. --}}
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css">
-    <link rel="stylesheet" href="{{ asset($cssMain) }}?v={{ $cssMainVer }}">
-    <link rel="stylesheet" href="{{ asset('assets/css/frontoffice/footer.css') }}">
-    <link rel="stylesheet" href="{{ asset('assets/css/gls-form.css') }}">
+    {{-- site.bundle.css = style.bundle.css + footer.css + gls-form.css, same order
+         (built by scripts/build-frontoffice-bundles.php — re-run it after editing those files). --}}
+    <link rel="stylesheet" href="{{ asset('assets/css/frontoffice/site.bundle.css') }}?v={{ @filemtime(public_path('assets/css/frontoffice/site.bundle.css')) ?: '1' }}">
     @if (app()->getLocale() == 'ar')
         <link rel="stylesheet" href="{{ asset('assets/css/rtl.css') }}?v={{ @filemtime(public_path('assets/css/rtl.css')) ?: '1' }}">
     @endif
@@ -52,9 +43,7 @@
     <link rel="stylesheet" media="print" onload="this.media='all'"
         href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
     <link rel="stylesheet" media="print" onload="this.media='all'"
-        href="{{ asset('assets/css/frontoffice/att-form-fields.css') }}?v={{ @filemtime(public_path('assets/css/frontoffice/att-form-fields.css')) ?: '1' }}">
-    <link rel="stylesheet" media="print" onload="this.media='all'"
-        href="{{ asset('assets/css/frontoffice/att-form-loading.css') }}?v={{ @filemtime(public_path('assets/css/frontoffice/att-form-loading.css')) ?: '1' }}">
+        href="{{ asset('assets/css/frontoffice/att-forms.bundle.css') }}?v={{ @filemtime(public_path('assets/css/frontoffice/att-forms.bundle.css')) ?: '1' }}">
     <noscript>
         <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
     </noscript>
@@ -80,8 +69,7 @@
             }
         };
     </script>
-    <script src="{{ asset('assets/js/consent-loader.js') }}?v={{ @filemtime(public_path('assets/js/consent-loader.js')) ?: '1' }}" defer></script>
-    <script src="{{ asset('assets/js/gls-events.js') }}?v={{ @filemtime(public_path('assets/js/gls-events.js')) ?: '1' }}" defer></script>
+    {{-- consent-loader.js + gls-events.js run from assets/js/site.bundle.js (end of <body>). --}}
     {{-- The no-JS Meta Pixel <noscript> fallback was removed: it would fire without
          consent (can't be gated without JS), conflicting with the consent-only policy. --}}
     @stack('head')
@@ -114,11 +102,10 @@
     <!-- Bootstrap Bundle (deferred; ordered before scripts that depend on it) -->
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" defer></script>
 
-    <script src="{{ asset('assets/js/header.js') }}" defer></script>
-    <script src="{{ asset('assets/js/reveal.js') }}" defer></script>
-    <script src="{{ asset('assets/js/autoscroller.js') }}" defer></script>
-    <!-- GLS FORM JS (NEW) -->
-    <script src="{{ asset('assets/js/gls-form.js') }}" defer></script>
+    {{-- site.bundle.js = consent-loader, gls-events, newsletter, header, reveal, autoscroller,
+         gls-form, apply-group, att-form-fields, att-form-loading, consultation-form
+         (built by scripts/build-frontoffice-bundles.php — re-run it after editing those files). --}}
+    <script src="{{ asset('assets/js/site.bundle.js') }}?v={{ @filemtime(public_path('assets/js/site.bundle.js')) ?: '1' }}" defer></script>
 
     <div id="videoPopup" class="video-popup-overlay">
         <div class="video-popup-container">
@@ -143,12 +130,6 @@
     ])
     @include('frontoffice.legal.cookies')
 
-    <script defer
-        src="{{ asset('assets/js/att-form-fields.js') }}?v={{ @filemtime(public_path('assets/js/att-form-fields.js')) ?: '1' }}">
-    </script>
-    <script defer
-        src="{{ asset('assets/js/att-form-loading.js') }}?v={{ @filemtime(public_path('assets/js/att-form-loading.js')) ?: '1' }}">
-    </script>
     @include('frontoffice.partials.recaptcha')
 
     @stack('scripts')

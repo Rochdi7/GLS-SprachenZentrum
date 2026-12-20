@@ -342,29 +342,29 @@
                     <div class="div-block-20 reveal delay-1">
                         <a href="https://www.instagram.com/gls.sprachenzentrum/" class="footer-social-link ig"
                             target="_blank" rel="noopener noreferrer" aria-label="GLS Sprachenzentrum sur Instagram">
-                            <i class="bi bi-instagram"></i>
+                            <i class="bi bi-instagram"></i><span class="visually-hidden">Instagram</span>
                         </a>
 
                         <a href="https://www.facebook.com/gls.sale/" class="footer-social-link fb" target="_blank"
                             rel="noopener noreferrer" aria-label="GLS Sprachenzentrum sur Facebook">
-                            <i class="bi bi-facebook"></i>
+                            <i class="bi bi-facebook"></i><span class="visually-hidden">Facebook</span>
                         </a>
 
                         <a href="https://www.youtube.com/@9onsolsTalks" class="footer-social-link yt" target="_blank"
                             rel="noopener noreferrer" aria-label="GLS Sprachenzentrum sur YouTube">
-                            <i class="bi bi-youtube"></i>
+                            <i class="bi bi-youtube"></i><span class="visually-hidden">YouTube</span>
                         </a>
 
                         <a href="{{ __('sites/casablanca.contact.whatsapp_url') }}" class="footer-social-link wa"
                             target="_blank" rel="noopener noreferrer"
                             aria-label="Contacter GLS Sprachenzentrum sur WhatsApp">
-                            <i class="bi bi-whatsapp"></i>
+                            <i class="bi bi-whatsapp"></i><span class="visually-hidden">WhatsApp</span>
                         </a>
 
                         <a href="https://www.tiktok.com/@gls.sprachenzentrum?is_from_webapp=1&sender_device=pc"
                             class="footer-social-link tt" target="_blank" rel="noopener noreferrer"
                             aria-label="GLS Sprachenzentrum sur TikTok">
-                            <i class="bi bi-tiktok"></i>
+                            <i class="bi bi-tiktok"></i><span class="visually-hidden">TikTok</span>
                         </a>
 
                     </div>

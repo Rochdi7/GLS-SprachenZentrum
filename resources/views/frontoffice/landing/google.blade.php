@@ -593,7 +593,7 @@
                                     rel="noopener noreferrer" aria-label="YouTube">
                                     <i class="bi bi-youtube"></i>
                                 </a>
-                                <a href="https://api.whatsapp.com/send/?phone=0669515019&text&type=phone_number&app_absent=0"
+                                <a href="https://api.whatsapp.com/send/?phone=212669515019&text&type=phone_number&app_absent=0"
                                     class="lp-social-link wa" target="_blank" rel="noopener noreferrer"
                                     aria-label="WhatsApp">
                                     <i class="bi bi-whatsapp"></i>

@@ -50,6 +50,12 @@ php artisan view:cache
 
 # Sitemap
 php artisan sitemap:generate
+
+# Frontoffice CSS/JS bundles (committed build output, no npm needed)
+# Re-run after editing ANY file listed in scripts/build-frontoffice-bundles.php
+# (footer.css, gls-form.css, header.js, gls-form.js, consent-loader.js, ...), then commit.
+# tests/Unit/FrontofficeBundlesTest.php fails if a bundle is out of date.
+php scripts/build-frontoffice-bundles.php
 ```
 
 ## Architecture

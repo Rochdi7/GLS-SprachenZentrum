@@ -236,7 +236,6 @@
         </div>
     </div>
 
-    <script src="{{ asset('assets/js/newsletter.js') }}" defer></script>
     {{-- Tawk.to live chat is loaded by assets/js/consent-loader.js ONLY after the visitor
          accepts cookies (then after a short idle delay). The previous inline embed loaded
          on every page view and used crossorigin='*', which threw a CORS console error. --}}

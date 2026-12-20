@@ -124,17 +124,19 @@
                                                 $digits = preg_replace('/\D/', '', $ph['n']);
                                                 $waDigits = str_starts_with($digits, '212') ? $digits : (str_starts_with($digits, '0') ? '212' . substr($digits, 1) : $digits);
                                                 $ptype = $ph['t'] ?? 'call';
+                                                // Hidden word so the call and WhatsApp links don't share the same anchor text.
+                                                $callWord = ['fr' => 'Appeler', 'en' => 'Call', 'de' => 'Anrufen', 'ar' => 'اتصال'][app()->getLocale()] ?? 'Appeler';
                                             @endphp
                                             @if (in_array($ptype, ['call', 'both'], true))
                                                 <a href="tel:+{{ $digits }}"
                                                     style="display:inline-flex; align-items:center; gap:10px; text-decoration:none; color:rgba(0,0,0,.78); font-weight:600;">
-                                                    <i class="bi bi-telephone"></i> {{ $ph['n'] }}
+                                                    <i class="bi bi-telephone"></i> <span class="visually-hidden">{{ $callWord }} </span>{{ $ph['n'] }}
                                                 </a>
                                             @endif
                                             @if (in_array($ptype, ['whatsapp', 'both'], true))
                                                 <a href="https://wa.me/{{ $waDigits }}" target="_blank" rel="noopener noreferrer"
                                                     style="display:inline-flex; align-items:center; gap:10px; text-decoration:none; color:#128c4b; font-weight:600;">
-                                                    <i class="bi bi-whatsapp"></i> {{ $ph['n'] }}
+                                                    <i class="bi bi-whatsapp"></i> <span class="visually-hidden">WhatsApp </span>{{ $ph['n'] }}
                                                 </a>
                                             @endif
                                         @endforeach
@@ -150,7 +152,7 @@
                                     <a class="btn btn-outline-dark" target="_blank" rel="noopener"
                                         href="{{ $mapsUrl }}"
                                         style="border-radius:999px; font-weight:700; padding:10px 16px;">
-                                        <i class="bi bi-geo-alt"></i> {{ __('contact.locations.buttons.maps') }}
+                                        <i class="bi bi-geo-alt"></i> {{ __('contact.locations.buttons.maps') }}<span class="visually-hidden"> – {{ $loc['name'] }}</span>
                                     </a>
                                 </div>
 
@@ -202,29 +204,29 @@
                     <div class="div-block-20 reveal delay-1">
                         <a href="https://www.instagram.com/gls.sprachenzentrum/" class="footer-social-link ig"
                             target="_blank" rel="noopener noreferrer" aria-label="GLS Sprachenzentrum sur Instagram">
-                            <i class="bi bi-instagram"></i>
+                            <i class="bi bi-instagram"></i><span class="visually-hidden">Instagram</span>
                         </a>
 
                         <a href="https://www.facebook.com/gls.sale/" class="footer-social-link fb" target="_blank"
                             rel="noopener noreferrer" aria-label="GLS Sprachenzentrum sur Facebook">
-                            <i class="bi bi-facebook"></i>
+                            <i class="bi bi-facebook"></i><span class="visually-hidden">Facebook</span>
                         </a>
 
                         <a href="https://www.youtube.com/@9onsolsTalks" class="footer-social-link yt" target="_blank"
                             rel="noopener noreferrer" aria-label="GLS Sprachenzentrum sur YouTube">
-                            <i class="bi bi-youtube"></i>
+                            <i class="bi bi-youtube"></i><span class="visually-hidden">YouTube</span>
                         </a>
 
-                        <a href="https://api.whatsapp.com/send/?phone=0669515019&text&type=phone_number&app_absent=0"
+                        <a href="https://api.whatsapp.com/send/?phone=212669515019&text&type=phone_number&app_absent=0"
                             class="footer-social-link wa" target="_blank" rel="noopener noreferrer"
                             aria-label="Contacter GLS Sprachenzentrum sur WhatsApp">
-                            <i class="bi bi-whatsapp"></i>
+                            <i class="bi bi-whatsapp"></i><span class="visually-hidden">WhatsApp</span>
                         </a>
 
                         <a href="https://www.tiktok.com/@gls.sprachenzentrum?is_from_webapp=1&sender_device=pc"
                             class="footer-social-link tt" target="_blank" rel="noopener noreferrer"
                             aria-label="GLS Sprachenzentrum sur TikTok">
-                            <i class="bi bi-tiktok"></i>
+                            <i class="bi bi-tiktok"></i><span class="visually-hidden">TikTok</span>
                         </a>
                     </div>
                 </div>
