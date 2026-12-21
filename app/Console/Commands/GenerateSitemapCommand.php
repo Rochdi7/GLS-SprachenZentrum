@@ -73,13 +73,14 @@ class GenerateSitemapCommand extends Command
                 );
             });
 
-        // Blog posts exist in FR and, when translated, EN. DE/AR would show the French text
-        // (noindex on the page), so they are not listed and not used as hreflang alternates.
+        // Blog posts exist in FR and, when translated, EN / DE / AR. An untranslated locale would
+        // show the French text (noindex on the page), so it is not listed and not an hreflang alternate.
         BlogPost::where('status', 'published')
             ->orderBy('slug')
-            ->get(['slug', 'updated_at', 'title_en', 'content_en'])
+            ->get(['slug', 'updated_at', 'title_en', 'content_en', 'title_de', 'content_de', 'title_ar', 'content_ar'])
             ->each(function ($post) use ($sitemap, $base) {
-                $locales = filled($post->title_en) && filled($post->content_en) ? ['fr', 'en'] : ['fr'];
+                $locales = array_values(array_filter(['fr', 'en', 'de', 'ar'], fn ($l) => $l === 'fr'
+                    || (filled($post->{'title_'.$l}) && filled($post->{'content_'.$l}))));
                 $this->addLocalizedUrls(
                     $sitemap, $base, "/blog/{$post->slug}",
                     0.6, Url::CHANGE_FREQUENCY_MONTHLY, $post->updated_at, $locales

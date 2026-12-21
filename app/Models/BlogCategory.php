@@ -10,6 +10,8 @@ class BlogCategory extends Model
     protected $fillable = [
         'name_fr',
         'name_en',
+        'name_de',
+        'name_ar',
         'slug',
         'is_active',
     ];

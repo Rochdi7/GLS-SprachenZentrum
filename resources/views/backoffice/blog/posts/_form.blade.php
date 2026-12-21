@@ -18,6 +18,22 @@
         @error('title_en') <div class="invalid-feedback">{{ $message }}</div> @enderror
     </div>
 
+    {{-- TITLE DE --}}
+    <div class="col-md-6 mb-3">
+        <label class="form-label fw-bold">Titre (Allemand)</label>
+        <input type="text" name="title_de" class="form-control @error('title_de') is-invalid @enderror"
+            value="{{ old('title_de', $post->title_de ?? '') }}" placeholder="Titel auf Deutsch (vide = page DE en français, non indexée)">
+        @error('title_de') <div class="invalid-feedback">{{ $message }}</div> @enderror
+    </div>
+
+    {{-- TITLE AR --}}
+    <div class="col-md-6 mb-3">
+        <label class="form-label fw-bold">Titre (Arabe)</label>
+        <input type="text" name="title_ar" dir="rtl" class="form-control @error('title_ar') is-invalid @enderror"
+            value="{{ old('title_ar', $post->title_ar ?? '') }}" placeholder="العنوان بالعربية">
+        @error('title_ar') <div class="invalid-feedback">{{ $message }}</div> @enderror
+    </div>
+
     {{-- CATEGORY --}}
     <div class="col-md-4 mb-3">
         <label class="form-label fw-bold">Catégorie <span class="text-danger">*</span></label>
@@ -85,6 +101,20 @@
         <label class="form-label fw-bold">Contenu (EN)</label>
         <textarea name="content_en" id="editor-en" class="form-control @error('content_en') is-invalid @enderror" rows="10">{{ old('content_en', $post->content_en ?? '') }}</textarea>
         @error('content_en') <div class="invalid-feedback">{{ $message }}</div> @enderror
+    </div>
+
+    {{-- CONTENT DE --}}
+    <div class="col-12 mb-3">
+        <label class="form-label fw-bold">Contenu (DE)</label>
+        <textarea name="content_de" id="editor-de" class="form-control @error('content_de') is-invalid @enderror" rows="10">{{ old('content_de', $post->content_de ?? '') }}</textarea>
+        @error('content_de') <div class="invalid-feedback">{{ $message }}</div> @enderror
+    </div>
+
+    {{-- CONTENT AR --}}
+    <div class="col-12 mb-3">
+        <label class="form-label fw-bold">Contenu (AR)</label>
+        <textarea name="content_ar" id="editor-ar" dir="rtl" class="form-control @error('content_ar') is-invalid @enderror" rows="10">{{ old('content_ar', $post->content_ar ?? '') }}</textarea>
+        @error('content_ar') <div class="invalid-feedback">{{ $message }}</div> @enderror
     </div>
 
 </div>

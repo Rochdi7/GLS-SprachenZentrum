@@ -20,10 +20,14 @@ class StoreBlogPostRequest extends FormRequest
             // Titles
             'title_fr' => 'required|string|max:255',
             'title_en' => 'required|string|max:255',
+            'title_de' => 'nullable|string|max:255',
+            'title_ar' => 'nullable|string|max:255',
 
             // Contents
             'content_fr' => 'required|string',
             'content_en' => 'required|string',
+            'content_de' => 'nullable|string',
+            'content_ar' => 'nullable|string',
 
             // Other fields
             'reading_time' => 'nullable|integer|min:1|max:60',

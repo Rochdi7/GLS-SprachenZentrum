@@ -16,11 +16,15 @@ class BlogPost extends Model implements HasMedia
 
         'title_fr',
         'title_en',
+        'title_de',
+        'title_ar',
 
         'slug',
 
         'content_fr',
         'content_en',
+        'content_de',
+        'content_ar',
 
         'reading_time',
         'featured',

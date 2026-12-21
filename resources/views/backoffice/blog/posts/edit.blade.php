@@ -91,6 +91,10 @@
             console.error('CKEditor EN error:', error);
         });
 
+    // DE + AR (Arabic editor right-to-left)
+    ClassicEditor.create(document.querySelector('#editor-de')).catch(e => console.error('CKEditor DE error:', e));
+    ClassicEditor.create(document.querySelector('#editor-ar'), { language: { content: 'ar' } }).catch(e => console.error('CKEditor AR error:', e));
+
 
     // =======================================
     // Bootstrap Validation

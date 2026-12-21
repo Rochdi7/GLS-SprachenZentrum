@@ -32,6 +32,8 @@ class BlogPostController extends Controller
             // Titles
             'title_fr'    => $request->title_fr,
             'title_en'    => $request->title_en,
+            'title_de'    => $request->title_de,
+            'title_ar'    => $request->title_ar,
 
             // Slug
             'slug'        => Str::slug($request->title_fr) . '-' . uniqid(),
@@ -39,6 +41,8 @@ class BlogPostController extends Controller
             // Content
             'content_fr'  => $request->content_fr,
             'content_en'  => $request->content_en,
+            'content_de'  => $request->content_de,
+            'content_ar'  => $request->content_ar,
 
             // Meta
             'reading_time' => $request->reading_time ?? 3,
@@ -72,13 +76,17 @@ class BlogPostController extends Controller
             // Titles
             'title_fr'    => $request->title_fr,
             'title_en'    => $request->title_en,
+            'title_de'    => $request->title_de,
+            'title_ar'    => $request->title_ar,
 
-            // Slug
-            'slug'        => Str::slug($request->title_fr) . '-' . uniqid(),
+            // Slug is NOT changed on update: a new slug would change the public URL
+            // and break every link to the article (backlinks, sitemap, Google).
 
             // Content
             'content_fr'  => $request->content_fr,
             'content_en'  => $request->content_en,
+            'content_de'  => $request->content_de,
+            'content_ar'  => $request->content_ar,
 
             // Meta
             'reading_time' => $request->reading_time ?? 3,

@@ -3,10 +3,10 @@
 @section('title', $post->title)
 @section('meta_description', \Illuminate\Support\Str::limit(strip_tags($post->content), 150))
 
-{{-- Posts exist in FR (always) and EN (when translated). DE/AR URLs would show the French text:
-     keep them out of the index and out of the hreflang set. --}}
+{{-- Posts exist in FR (always) and EN / DE / AR when translated. An untranslated locale shows the
+     French text: keep it out of the index and out of the hreflang set. --}}
 @php
-    $blogLocales = array_values(array_filter(['fr', 'en'], fn ($l) => $l === 'fr' || (filled($post->{'title_'.$l}) && filled($post->{'content_'.$l}))));
+    $blogLocales = array_values(array_filter(['fr', 'en', 'de', 'ar'], fn ($l) => $l === 'fr' || (filled($post->{'title_'.$l}) && filled($post->{'content_'.$l}))));
 @endphp
 @section('seo_locales', implode(',', $blogLocales))
 @if (! in_array(app()->getLocale(), $blogLocales, true))

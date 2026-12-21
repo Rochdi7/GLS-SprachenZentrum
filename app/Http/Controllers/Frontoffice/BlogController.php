@@ -54,7 +54,11 @@ class BlogController extends Controller
                     $qq->where('title_fr', 'like', "%{$q}%")
                        ->orWhere('title_en', 'like', "%{$q}%")
                        ->orWhere('content_fr', 'like', "%{$q}%")
-                       ->orWhere('content_en', 'like', "%{$q}%");
+                       ->orWhere('content_en', 'like', "%{$q}%")
+                       ->orWhere('title_de', 'like', "%{$q}%")
+                       ->orWhere('content_de', 'like', "%{$q}%")
+                       ->orWhere('title_ar', 'like', "%{$q}%")
+                       ->orWhere('content_ar', 'like', "%{$q}%");
                 });
             })
             ->latest()
