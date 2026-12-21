@@ -12,14 +12,14 @@ BLOG HERO SECTION
 position: relative;
 overflow: hidden;
 
-/* Brand background: deep off-black + soft orange / blue glows (GLS palette).
-   Was poster.png, which no longer exists (404) -> flat grey overlay only. */
+/* GLS poster (poster.avif; the old poster.png path was a 404 -> flat grey).
+   Dark on the left under the white text, lighter on the right so the poster shows. */
 background-color: var(--off-black, #211e1d);
 background-image:
-radial-gradient(ellipse 60% 90% at 88% 10%, rgba(255, 122, 8, 0.38), transparent 62%),
-radial-gradient(ellipse 55% 80% at 70% 105%, rgba(255, 185, 14, 0.16), transparent 60%),
-radial-gradient(ellipse 50% 80% at 0% 100%, rgba(28, 69, 219, 0.30), transparent 60%),
-linear-gradient(135deg, #181615 0%, #211e1d 55%, #2b2420 100%);
+linear-gradient(90deg, rgba(24, 22, 21, 0.90) 0%, rgba(24, 22, 21, 0.78) 40%, rgba(24, 22, 21, 0.35) 100%),
+url("/assets/images/poster.avif");
+background-size: cover;
+background-position: center;
 background-repeat: no-repeat;
 
 color: var(--light--off-white);
@@ -93,10 +93,15 @@ MOBILE ADJUSTMENTS
 @media screen and (max-width: 767px) {
 .blog-hero-section {
 padding-top: 3.5rem;
-padding-bottom: 3.5rem;
+/* Full poster, not zoomed: full width at the bottom (851x315 = 37vw tall),
+   text above it on the dark background. */
+padding-bottom: calc(37vw + 2.5rem);
 border-bottom-left-radius: 40px;
 border-bottom-right-radius: 40px;
-background-position: center top;
+background-color: var(--off-black, #211e1d);
+background-image: url("/assets/images/poster.avif");
+background-size: 100% auto;
+background-position: center calc(100% + 1px); /* no 1px dark line under the poster */
 }
 
 .blog-hero-title {
@@ -498,7 +503,7 @@ padding: 0 !important;
 
 @media screen and (max-width: 479px) {
   .hero-section.blog-hero-section {
-    padding: 4rem 2rem;
+    padding: 4rem 2rem calc(37vw + 2.5rem); /* bottom: room for the full poster */
   }
 }
 .blog-featured-section .col-lg-8 {
