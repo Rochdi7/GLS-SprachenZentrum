@@ -29,6 +29,10 @@
                         <span>{{ __('blog.hero.meta') }}</span>
                     </div>
 
+                    {{-- Mobile only: the full GLS poster as a card (desktop shows it as the hero background) --}}
+                    <img src="{{ asset('assets/images/poster.avif') }}" class="blog-hero-poster d-md-none"
+                        width="851" height="315" alt="GLS Sprachenzentrum : Salé, Rabat, Kénitra, Marrakech, Casablanca">
+
                 </div>
             </div>
         </section>
