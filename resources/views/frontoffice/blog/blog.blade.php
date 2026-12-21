@@ -4,7 +4,7 @@
 @section('meta_description', seo_trans('blog.meta.description'))
 {{-- Must be inside a push: markup outside a section is printed BEFORE <!doctype html> (quirks mode). --}}
 @push('styles')
-    <link rel="stylesheet" href="{{ asset('assets/css/frontoffice/blog/blog.css') }}">
+    <link rel="stylesheet" href="{{ asset('assets/css/frontoffice/blog/blog.css') }}?v={{ @filemtime(public_path('assets/css/frontoffice/blog/blog.css')) ?: '1' }}">
 @endpush
 
 @section('content')
@@ -28,11 +28,6 @@
                     <div class="blog-hero-meta reveal delay-1">
                         <span>{{ __('blog.hero.meta') }}</span>
                     </div>
-
-                    {{-- Mobile only: the full GLS poster as a card (desktop shows it as the hero background) --}}
-                    <img src="{{ asset('assets/images/poster.avif') }}" class="blog-hero-poster d-md-none"
-                        width="851" height="315" alt="GLS Sprachenzentrum : Salé, Rabat, Kénitra, Marrakech, Casablanca">
-
                 </div>
             </div>
         </section>

@@ -93,14 +93,16 @@ MOBILE ADJUSTMENTS
 @media screen and (max-width: 767px) {
 .blog-hero-section {
 padding-top: 3.5rem;
-padding-bottom: 2.5rem;
+padding-bottom: 3.5rem;
 border-bottom-left-radius: 40px;
 border-bottom-right-radius: 40px;
-/* Mobile: no background photo; the poster is shown whole as a card (.blog-hero-poster) */
+/* Mobile: poster fills the hero behind the text (people side), dark overlay for readability */
 background-color: var(--off-black, #211e1d);
 background-image:
-radial-gradient(ellipse 80% 50% at 100% 0%, rgba(255, 122, 8, 0.30), transparent 65%),
-radial-gradient(ellipse 70% 40% at 0% 100%, rgba(28, 69, 219, 0.22), transparent 65%);
+linear-gradient(rgba(24, 22, 21, 0.84), rgba(24, 22, 21, 0.84)),
+url("/assets/images/poster.avif");
+background-size: cover;
+background-position: 18% center;
 }
 
 .blog-hero-title {
@@ -502,7 +504,7 @@ padding: 0 !important;
 
 @media screen and (max-width: 479px) {
   .hero-section.blog-hero-section {
-    padding: 5.5rem 1.25rem 2rem; /* top: hero has margin-top -64px under the header */
+    padding: 5.5rem 1.25rem 3rem; /* top: hero has margin-top -64px under the header */
   }
 }
 .blog-featured-section .col-lg-8 {
@@ -534,14 +536,4 @@ padding: 0 !important;
 /* Optional: slightly tighter body padding consistency */
 .blog-card.blog-card--featured .blog-card-body {
   padding: 1.5rem 1.6rem 1.4rem;
-}
-
-/* Mobile poster card inside the blog hero (full image, never cropped) */
-.blog-hero-poster {
-display: block;
-width: 100%;
-height: auto;
-margin-top: 1.75rem;
-border-radius: 18px;
-box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
 }

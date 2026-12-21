@@ -17,7 +17,7 @@
 
 {{-- Must be inside a push: markup outside a section is printed BEFORE <!doctype html> (quirks mode). --}}
 @push('styles')
-    <link rel="stylesheet" href="{{ asset('assets/css/frontoffice/blog/blog-details.css') }}">
+    <link rel="stylesheet" href="{{ asset('assets/css/frontoffice/blog/blog-details.css') }}?v={{ @filemtime(public_path('assets/css/frontoffice/blog/blog-details.css')) ?: '1' }}">
 @endpush
 
 @section('content')
