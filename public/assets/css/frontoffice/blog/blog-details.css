@@ -24,6 +24,14 @@
   background: linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.75));
 }
 
+/* Title block anchored to the hero itself (not to a 0-height container placed after the
+   image), so a slow or missing image can never push the title under the header. */
+.blog-details-hero > .container {
+  position: absolute;
+  inset: 0;
+  margin: 0 auto;
+}
+
 .blog-details-hero-content {
   position: absolute;
   bottom: 40px;
@@ -228,4 +236,121 @@
 
 .blog-share .social-icon:hover {
   color: #0752C5;
+}
+
+/* =======================================
+   ARTICLE TYPOGRAPHY (readability)
+   ~70 characters per line, 18px body / 1.75 line height,
+   clear H2 > H3 hierarchy, roomy lists, visible links.
+   Mobile: 17px body, smaller headings.
+======================================= */
+.blog-details-content {
+  max-width: 740px;
+  font-size: 1.125rem;          /* 18px */
+  line-height: 1.75;
+  color: #2b2826;
+}
+
+.blog-details-content p,
+.blog-details-content li {
+  font-size: inherit;
+  line-height: inherit;
+  color: inherit;
+}
+
+.blog-details-content p { margin: 0 0 1.25em; }
+
+.blog-details-content > p:first-child {
+  font-size: 1.25rem;           /* intro / lead */
+  line-height: 1.6;
+  color: #1c1c1a;
+}
+
+.blog-details-content h2 {
+  margin: 2.6em 0 0.7em;
+  font-size: 1.875rem;          /* 30px */
+  line-height: 1.25;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  color: #1c1c1a;
+  scroll-margin-top: 100px;
+}
+
+.blog-details-content h3 {
+  margin: 1.9em 0 0.5em;
+  font-size: 1.3125rem;         /* 21px */
+  line-height: 1.35;
+  font-weight: 600;
+  color: #1c1c1a;
+  scroll-margin-top: 100px;
+}
+
+.blog-details-content h2 + h3 { margin-top: 0.9em; }
+
+.blog-details-content ol,
+.blog-details-content ul {
+  margin: 0 0 1.5em;
+  padding-inline-start: 1.4em;
+}
+
+.blog-details-content li { margin-bottom: 0.6em; padding-inline-start: 0.2em; }
+.blog-details-content li::marker { color: #1c1c1a; font-weight: 700; }
+
+.blog-details-content strong { color: #1c1c1a; font-weight: 700; }
+
+.blog-details-content a {
+  color: #1c45db;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+
+.blog-details-content a:hover { text-decoration-thickness: 2px; }
+
+/* Table: readable on phones (scrolls inside .table-responsive) */
+.blog-details-content .table-responsive { margin: 1.5em 0 2em; border-radius: 12px; }
+.blog-details-content table { font-size: 1rem; line-height: 1.5; margin: 0; }
+.blog-details-content th,
+.blog-details-content td { padding: 0.75em 0.9em; vertical-align: top; }
+.blog-details-content thead th { background: #f4f1dc; color: #1c1c1a; }
+
+.blog-details-content > p:last-child em { font-size: 0.9rem; color: #6b6660; }
+
+@media (max-width: 767px) {
+  .blog-details-content-section { padding-top: 2rem; }
+
+  .blog-details-content { font-size: 1.0625rem; line-height: 1.7; }   /* 17px */
+  .blog-details-content > p:first-child { font-size: 1.125rem; }
+  .blog-details-content h2 { font-size: 1.5rem; margin-top: 2.2em; }   /* 24px */
+  .blog-details-content h3 { font-size: 1.1875rem; }                    /* 19px */
+  .blog-details-content table { font-size: 0.9375rem; }
+
+  .blog-details-title { font-size: 1.85rem; }
+  .blog-details-hero { height: 360px; border-bottom-left-radius: 40px; border-bottom-right-radius: 40px; }
+
+  /* Long article title in the breadcrumb: one line, ellipsis */
+  .breadcrumb .current {
+    display: block;
+    width: 100%;
+    overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+  }
+}
+
+/* Desktop/tablet: hero title + breadcrumb line up with the 740px article column */
+@media (min-width: 768px) {
+  .blog-details-hero-content {
+    left: 0;
+    right: 0;
+    max-width: 740px;
+    margin: 0 auto;
+    padding: 0 12px;
+    box-sizing: content-box;
+  }
+  .blog-breadcrumb-section .breadcrumb {
+    max-width: 740px;
+    margin-left: auto;
+    margin-right: auto;
+  }
 }
