@@ -15,10 +15,13 @@
     @endpush
 @endif
 
-<link rel="stylesheet" href="{{ asset('assets/css/frontoffice/blog/blog-details.css') }}">
+{{-- Must be inside a push: markup outside a section is printed BEFORE <!doctype html> (quirks mode). --}}
+@push('styles')
+    <link rel="stylesheet" href="{{ asset('assets/css/frontoffice/blog/blog-details.css') }}">
+@endpush
 
 @section('content')
-<main class="blog-page reveal delay-1">
+<main class="blog-page">
 
     {{-- ===============================
          HERO IMAGE WITH CATEGORY BADGE
@@ -72,9 +75,10 @@
     {{-- ===============================
          ARTICLE CONTENT
     =============================== --}}
-    <section class="section blog-details-content-section reveal delay-1">
-        <div class="container reveal delay-2">
-            <div class="blog-details-content reveal delay-3">
+    {{-- No .reveal on the article wrappers: they are many screens tall on a phone. --}}
+    <section class="section blog-details-content-section">
+        <div class="container">
+            <div class="blog-details-content">
 
                 {!! \App\Support\HtmlSanitizer::richText($post->content) !!}
 

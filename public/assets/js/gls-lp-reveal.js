@@ -33,7 +33,7 @@
       });
     },
     {
-      threshold: 0.15,
+      threshold: 0, // any part on screen; 0.15 never fires for blocks taller than ~6 screens
       rootMargin: '0px 0px -8% 0px',
     }
   );

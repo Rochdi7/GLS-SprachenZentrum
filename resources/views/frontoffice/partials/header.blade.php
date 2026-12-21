@@ -383,7 +383,8 @@
         </div>
 
         <!-- MOBILE BURGER -->
-        <div class="menu-toggle d-flex d-lg-none flex-column justify-content-center" id="burger">
+        <div class="menu-toggle d-flex d-lg-none flex-column justify-content-center" id="burger"
+            role="button" tabindex="0" aria-controls="mobile-drawer" aria-expanded="false" aria-label="Menu">
             <span></span><span></span><span></span>
         </div>
 
@@ -536,8 +537,9 @@
 
 
 
-        <!-- INSCRIPTION -->
-        <div class="mt-4">
+        <!-- FOOTER: INSCRIPTION + LANGUAGES (pinned to the bottom of the menu) -->
+        <div class="drawer-footer">
+        <div class="drawer-cta">
             <a class="btn btn-dark w-100 rounded-pill py-2 fw-bold text-decoration-none" href="#"
                 data-bs-toggle="modal" data-bs-target="#glsEnrollModal">
                 {{ __('header.inscription') }}
@@ -545,7 +547,7 @@
         </div>
 
         <!-- MOBILE LANGUAGE SWITCHER -->
-        <div class="mt-3 text-center">
+        <div class="drawer-langs">
             <a href="{{ LaravelLocalization::getLocalizedURL('fr') }}"
                 class="nav-lang-btn {{ app()->getLocale() == 'fr' ? 'active-lang' : '' }}">
                 FR
@@ -566,8 +568,7 @@
                 AR
             </a>
         </div>
-
-
+        </div>
 
     </div>
 </div>

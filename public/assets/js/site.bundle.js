@@ -418,16 +418,55 @@ document.addEventListener("DOMContentLoaded", function () {
   const backdrop = document.getElementById("backdrop");
 
   if (burger && drawer && backdrop) {
-    burger.addEventListener("click", () => {
-      const isOpen = burger.classList.toggle("open");
-      drawer.classList.toggle("open", isOpen);
-      backdrop.classList.toggle("active", isOpen);
+    const siteHeader = document.querySelector(".site-header");
+
+    // Tawk chat bubble sits above everything: hide it while the menu is open.
+    const setChatHidden = (hidden) => {
+      try {
+        const t = window.Tawk_API;
+        if (t && typeof t.hideWidget === "function") {
+          hidden ? t.hideWidget() : t.showWidget();
+        }
+      } catch (e) { /* chat not loaded (no consent yet) */ }
+    };
+
+    const setMenu = (open) => {
+      if (open && siteHeader) {
+        // Menu starts right under the header (logo + close button stay visible).
+        const bottom = Math.max(0, Math.round(siteHeader.getBoundingClientRect().bottom));
+        drawer.style.setProperty("--gls-header-h", bottom + "px");
+      }
+      burger.classList.toggle("open", open);
+      drawer.classList.toggle("open", open);
+      backdrop.classList.toggle("active", open);
+      burger.setAttribute("aria-expanded", open ? "true" : "false");
+      document.documentElement.classList.toggle("gls-menu-open", open);
+      setChatHidden(open);
+    };
+
+    burger.addEventListener("click", () => setMenu(!drawer.classList.contains("open")));
+
+    burger.addEventListener("keydown", (e) => {
+      if (e.key === "Enter" || e.key === " ") {
+        e.preventDefault();
+        setMenu(!drawer.classList.contains("open"));
+      }
     });
 
-    backdrop.addEventListener("click", () => {
-      burger.classList.remove("open");
-      drawer.classList.remove("open");
-      backdrop.classList.remove("active");
+    backdrop.addEventListener("click", () => setMenu(false));
+
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape" && drawer.classList.contains("open")) setMenu(false);
+    });
+
+    // Tapping a link (or "Inscription", which opens a modal) closes the menu.
+    drawer.querySelectorAll("a").forEach((a) => {
+      a.addEventListener("click", () => setMenu(false));
+    });
+
+    // Rotating to landscape / resizing to desktop: never leave a stuck menu.
+    window.matchMedia("(min-width: 992px)").addEventListener("change", (mq) => {
+      if (mq.matches) setMenu(false);
     });
   }
 
@@ -514,6 +553,15 @@ try {
 document.addEventListener("DOMContentLoaded", () => {
     const elements = document.querySelectorAll('.reveal, .fade-blur-title');
 
+    // No observer support (old browsers): show everything, never leave content hidden.
+    if (!('IntersectionObserver' in window)) {
+        elements.forEach(el => el.classList.add('visible'));
+        return;
+    }
+
+    // threshold 0 = reveal as soon as ANY part enters the screen. With 0.1, an element
+    // taller than 10 screens (a long blog article on a phone) could never reach 10%
+    // visibility and stayed invisible (opacity:0) forever.
     const observer = new IntersectionObserver((entries) => {
         entries.forEach(entry => {
             if (entry.isIntersecting) {
@@ -521,7 +569,7 @@ document.addEventListener("DOMContentLoaded", () => {
                 observer.unobserve(entry.target);
             }
         });
-    }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
+    }, { threshold: 0, rootMargin: '0px 0px -40px 0px' });
 
     elements.forEach(el => {
         const rect = el.getBoundingClientRect();

@@ -12,13 +12,14 @@ BLOG HERO SECTION
 position: relative;
 overflow: hidden;
 
-/* Background image + improved dark overlay */
+/* Brand background: deep off-black + soft orange / blue glows (GLS palette).
+   Was poster.png, which no longer exists (404) -> flat grey overlay only. */
+background-color: var(--off-black, #211e1d);
 background-image:
-linear-gradient(rgba(0, 0, 0, 0.62), rgba(0, 0, 0, 0.62)),
-url("/assets/images/poster.png");
-
-background-size: cover;
-background-position: center;
+radial-gradient(ellipse 60% 90% at 88% 10%, rgba(255, 122, 8, 0.38), transparent 62%),
+radial-gradient(ellipse 55% 80% at 70% 105%, rgba(255, 185, 14, 0.16), transparent 60%),
+radial-gradient(ellipse 50% 80% at 0% 100%, rgba(28, 69, 219, 0.30), transparent 60%),
+linear-gradient(135deg, #181615 0%, #211e1d 55%, #2b2420 100%);
 background-repeat: no-repeat;
 
 color: var(--light--off-white);
@@ -42,7 +43,8 @@ display: inline-flex;
 align-items: center;
 padding: 0.25rem 0.9rem;
 border-radius: 999px;
-background-color: rgba(255, 255, 255, 0.12);
+background-color: rgba(255, 122, 8, 0.16);
+border: 1px solid rgba(255, 185, 14, 0.45);
 font-size: 0.85rem;
 letter-spacing: 0.08em;
 text-transform: uppercase;

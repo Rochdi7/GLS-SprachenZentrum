@@ -28,11 +28,12 @@
 function gls_frontoffice_bundle_definitions(): array
 {
     return [
-        // <head>: main stylesheet + footer + form styles (were 3 blocking requests)
+        // <head>: main stylesheet + footer + form styles + mobile menu (were 3 blocking requests)
         'assets/css/frontoffice/site.bundle.css' => ['type' => 'css', 'sources' => [
             'assets/css/frontoffice/style.bundle.css',
             'assets/css/frontoffice/footer.css',
             'assets/css/gls-form.css',
+            'assets/css/frontoffice/mobile-menu.css', // last: overrides older drawer rules
         ]],
         // <head>, deferred (print-swap): attestation-style form fields
         'assets/css/frontoffice/att-forms.bundle.css' => ['type' => 'css', 'sources' => [

@@ -11,10 +11,13 @@
     filter .35s ease-out;
 }
 
+/* Revealed = NO filter / transform left on the element. blur(0) / translateY(0) still
+   make iOS Safari paint the element as one GPU layer; on very tall blocks (a long blog
+   article on a phone) that layer is too big and Safari paints it blank. */
 .reveal.visible {
   opacity: 1;
-  transform: translateY(0);
-  filter: blur(0);
+  transform: none;
+  filter: none;
 }
 
 /* Delay system (snappy) */
@@ -38,6 +41,6 @@
 
 .visible.fade-blur-title {
   opacity: 1;
-  filter: blur(0);
-  transform: translateY(0);
+  filter: none;
+  transform: none;
 }

@@ -31,7 +31,7 @@
          stylesheet is a single flattened bundle, so one blocking request has NO @import
          waterfall — the design always renders, regardless of host/JS quirks. --}}
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css">
-    {{-- site.bundle.css = style.bundle.css + footer.css + gls-form.css, same order
+    {{-- site.bundle.css = style.bundle.css + footer.css + gls-form.css + mobile-menu.css, same order
          (built by scripts/build-frontoffice-bundles.php — re-run it after editing those files). --}}
     <link rel="stylesheet" href="{{ asset('assets/css/frontoffice/site.bundle.css') }}?v={{ @filemtime(public_path('assets/css/frontoffice/site.bundle.css')) ?: '1' }}">
     @if (app()->getLocale() == 'ar')
