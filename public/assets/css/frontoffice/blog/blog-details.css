@@ -82,6 +82,15 @@
   color: #111827;
 }
 
+/* Caption of the main image, lined up with the article column */
+.blog-image-caption {
+  max-width: 740px;
+  margin: -1.5rem auto 1.75rem;
+  font-size: 0.9rem;
+  line-height: 1.5;
+  color: #6b6660;
+}
+
 /* =======================================
    RELATED POSTS
 ======================================= */

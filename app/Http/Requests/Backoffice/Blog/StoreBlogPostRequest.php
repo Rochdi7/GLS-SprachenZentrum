@@ -49,6 +49,12 @@ class StoreBlogPostRequest extends FormRequest
             'image'        => $this->imageRule(),
         ];
 
+        foreach (array_keys(BlogPost::SLUG_COLUMNS) as $locale) {
+            $rules["image_alt_{$locale}"] = 'nullable|string|max:200';
+            $rules["image_caption_{$locale}"] = 'nullable|string|max:300';
+            $rules["image_description_{$locale}"] = 'nullable|string|max:1000';
+        }
+
         foreach (BlogPost::SLUG_COLUMNS as $column) {
             $rules[$column] = ['nullable', 'string', 'max:190', $this->slugIsFree($column)];
         }
@@ -61,6 +67,9 @@ class StoreBlogPostRequest extends FormRequest
         $attributes = [];
         foreach (['fr' => 'français', 'en' => 'anglais', 'de' => 'allemand', 'ar' => 'arabe'] as $locale => $name) {
             $attributes["title_{$locale}"] = "titre ({$name})";
+            $attributes["image_alt_{$locale}"] = "texte alternatif de l’image ({$name})";
+            $attributes["image_caption_{$locale}"] = "légende de l’image ({$name})";
+            $attributes["image_description_{$locale}"] = "description de l’image ({$name})";
             $attributes["content_{$locale}"] = "contenu ({$name})";
             $attributes[BlogPost::SLUG_COLUMNS[$locale]] = "slug ({$name})";
         }

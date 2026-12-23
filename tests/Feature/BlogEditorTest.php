@@ -131,6 +131,44 @@ class BlogEditorTest extends TestCase
         $this->store(['slug_de' => str_repeat('a', 191)])->assertSessionHasErrors('slug_de');
     }
 
+    public function test_main_image_has_alt_caption_and_description_per_language(): void
+    {
+        $this->store([
+            'status' => 'published', 'title_de' => 'Prüfung', 'content_de' => '<p>Hallo</p>',
+            'image_alt_fr' => 'Étudiants à Rabat', 'image_caption_fr' => 'Nos étudiants', 'image_description_fr' => 'Photo </script> prise à Rabat',
+            'image_alt_ar' => 'طلاب في الرباط',
+        ])->assertSessionHasNoErrors();
+        $post = BlogPost::sole();
+
+        $form = view('backoffice.blog.posts._form', ['post' => $post, 'categories' => collect(), 'errors' => new \Illuminate\Support\ViewErrorBag])->render();
+        $this->assertStringContainsString('value="Étudiants à Rabat"', $form);
+        $this->assertStringContainsString('value="طلاب في الرباط"', $form);
+
+        foreach (['fr' => 'Étudiants à Rabat', 'de' => 'Prüfung', 'ar' => 'طلاب في الرباط', 'en' => 'Étudiants à Rabat'] as $locale => $alt) {
+            app()->setLocale($locale);
+            $this->assertSame($alt, $post->image_alt, $locale);
+        }
+        app()->setLocale('de');
+        $this->assertSame('', $post->displayImageText('caption'), 'no French caption on a translated page');
+
+        // The public header lists the centres.
+        \Illuminate\Support\Facades\Schema::create('sites', function ($table) {
+            $table->id();
+            $table->string('name');
+            $table->string('slug');
+        });
+        app()->setLocale('fr');
+        $html = view('frontoffice.blog.blog-details', ['post' => $post, 'relatedPosts' => collect(), 'localeUrls' => null])->render();
+        $this->assertStringContainsString('alt="Étudiants à Rabat"', $html);
+        $this->assertStringContainsString('<p class="blog-image-caption">Nos étudiants</p>', $html);
+        $this->assertSame(1, preg_match('#<script type="application/ld\+json">(\{[^<]*"ImageObject"[^<]*)</script>#', $html, $m));
+        $this->assertSame('Photo </script> prise à Rabat', json_decode($m[1], true)['description']);
+
+        // Editing without a new image keeps the image and updates its texts.
+        $this->put(route('backoffice.blog.posts.update', $post), $this->payload(['image_alt_fr' => 'Nouveau']))->assertSessionHasNoErrors();
+        $this->assertSame('Nouveau', $post->fresh()->imageText('alt', 'fr'));
+    }
+
     public function test_online_slug_is_locked_but_an_empty_language_slug_can_be_added(): void
     {
         $post = $this->makePost(['status' => 'published']);

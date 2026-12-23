@@ -134,6 +134,33 @@ class BlogPost extends Model implements HasMedia
         return "/{$locale}/blog/".rawurlencode($this->slugFor($locale));
     }
 
+    /** Texts of the main image, one set per language (stored on the media itself). */
+    public const IMAGE_TEXTS = ['alt', 'caption', 'description'];
+
+    /** Text exactly as saved for one language ('' when empty). */
+    public function imageText(string $key, string $locale): string
+    {
+        return (string) $this->getFirstMedia('blog_images')?->getCustomProperty("texts.{$locale}.{$key}", '');
+    }
+
+    /**
+     * Text to show on the page. A page that falls back to the French article uses the French text;
+     * a translated page never shows a French caption.
+     */
+    public function displayImageText(string $key): string
+    {
+        $locale = app()->getLocale();
+        $translated = filled($this->{"title_{$locale}"}) && filled($this->{"content_{$locale}"});
+
+        return $this->imageText($key, $locale) ?: ($translated ? '' : $this->imageText($key, 'fr'));
+    }
+
+    /** Never empty: the article title is used when no alt text was written. */
+    public function getImageAltAttribute(): string
+    {
+        return $this->displayImageText('alt') ?: (string) $this->title;
+    }
+
     /**
      * MEDIA LIBRARY
      */

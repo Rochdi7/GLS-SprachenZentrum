@@ -9,7 +9,7 @@
         'en' => ['name' => 'English', 'flag' => 'EN', 'title' => 'Title in English', 'dir' => 'ltr'],
     ];
     // After a validation error, open the first language that has one.
-    $activeLang = collect(array_keys($languages))->first(fn ($l) => $errors->hasAny(["title_$l", "content_$l", BlogPost::SLUG_COLUMNS[$l]])) ?? 'fr';
+    $activeLang = collect(array_keys($languages))->first(fn ($l) => $errors->hasAny(["title_$l", "content_$l", BlogPost::SLUG_COLUMNS[$l], "image_alt_$l", "image_caption_$l", "image_description_$l"])) ?? 'fr';
 @endphp
 
 <div class="row">
@@ -60,7 +60,7 @@
     <div class="col-md-7 mb-3">
         <label class="form-label fw-bold" for="blog_image">Image principale @unless ($post)<span class="text-danger">*</span>@endunless</label>
         <input type="file" name="image" id="blog_image" accept=".jpg,.jpeg,.png,.webp" class="form-control @error('image') is-invalid @enderror" @required(! $post)>
-        <div class="form-text">JPG, PNG ou WebP, 4 Mo maximum. La même image sert pour toutes les langues.</div>
+        <div class="form-text">JPG, PNG ou WebP, 4 Mo maximum. La même image sert pour toutes les langues ; son texte alternatif, sa légende et sa description se remplissent dans chaque onglet.</div>
         @error('image') <div class="invalid-feedback d-block">{{ $message }}</div> @enderror
         @php $media = $post?->getFirstMedia('blog_images'); @endphp
         @if ($media)
@@ -139,6 +139,30 @@
                     @endif
                 </div>
             </div>
+
+            {{-- MAIN IMAGE TEXTS --}}
+            <fieldset class="border rounded p-3 mb-3">
+                <legend class="form-label fw-bold fs-6 float-none w-auto px-2 mb-0">Image principale : textes ({{ $lang['flag'] }})</legend>
+                <div class="row">
+                    @foreach ([
+                        'alt' => ['Texte alternatif (alt)', 200, 'Décrit l’image pour Google et les lecteurs d’écran. Vide = titre de l’article.'],
+                        'caption' => ['Légende', 300, 'Affichée sous l’image. Vide = pas de légende.'],
+                        'description' => ['Description', 1000, 'Pour Google (données structurées), non affichée sur la page.'],
+                    ] as $key => [$label, $max, $help])
+                        @php $field = "image_{$key}_{$l}"; $value = old($field, $post?->imageText($key, $l) ?? ''); @endphp
+                        <div class="{{ $key === 'description' ? 'col-12' : 'col-md-6' }} mb-2">
+                            <label class="form-label" for="{{ $field }}">{{ $label }}</label>
+                            @if ($key === 'description')
+                                <textarea name="{{ $field }}" id="{{ $field }}" dir="{{ $lang['dir'] }}" rows="2" maxlength="{{ $max }}" class="form-control @error($field) is-invalid @enderror">{{ $value }}</textarea>
+                            @else
+                                <input type="text" name="{{ $field }}" id="{{ $field }}" dir="{{ $lang['dir'] }}" maxlength="{{ $max }}" class="form-control @error($field) is-invalid @enderror" value="{{ $value }}">
+                            @endif
+                            @error($field) <div class="invalid-feedback">{{ $message }}</div> @enderror
+                            <div class="form-text">{{ $help }}</div>
+                        </div>
+                    @endforeach
+                </div>
+            </fieldset>
 
             {{-- CONTENT --}}
             <div class="d-flex flex-wrap align-items-center gap-2 mb-2">

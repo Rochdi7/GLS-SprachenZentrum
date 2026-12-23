@@ -104,6 +104,9 @@
         const local = Array.from(box.querySelectorAll('img')).filter(img => !/^(https?:|data:|\/)/i.test(img.getAttribute('src') || ''));
         if (local.length) notes.push(local.length + ' image(s) avec un chemin local (« ' + (local[0].getAttribute('src') || 'vide') + ' ») ne s’afficheront pas : utilisez une adresse https://.');
 
+        const noAlt = Array.from(box.querySelectorAll('img')).filter(img => !(img.getAttribute('alt') || '').trim()).length;
+        if (noAlt) notes.push(noAlt + ' image(s) sans texte alternatif : ajoutez alt="…" dans « Code HTML ».');
+
         return {
             title: title.slice(0, 255),
             html: box.innerHTML.replace(/\n\s*\n+/g, '\n').trim(),
@@ -123,7 +126,7 @@
             dirty: false,
             busy: Promise.resolve(),
             area: el.querySelector('[data-editor-area]'),
-            textarea: el.querySelector('textarea'),
+            textarea: el.querySelector('#editor-' + lang),
             title: el.querySelector('#title_' + lang),
             slug: el.querySelector('#' + SLUG_FIELD[lang]),
             frame: el.querySelector('[data-preview]'),

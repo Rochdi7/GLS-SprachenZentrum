@@ -36,6 +36,7 @@ class BlogPostController extends Controller
                  ->toMediaCollection('blog_images');
         }
 
+        $this->saveImageTexts($request, $post);
         $this->forgetPublicPages($this->publicPaths($post));
 
         return redirect()
@@ -64,6 +65,7 @@ class BlogPostController extends Controller
                  ->toMediaCollection('blog_images');
         }
 
+        $this->saveImageTexts($request, $post);
         $this->forgetPublicPages([...$oldPaths, ...$this->publicPaths($post)]);
 
         return redirect()
@@ -139,6 +141,24 @@ class BlogPostController extends Controller
         }
 
         return $attributes;
+    }
+
+    /** Alt, caption and description of the main image, in each language. */
+    private function saveImageTexts(StoreBlogPostRequest $request, BlogPost $post): void
+    {
+        $media = $post->load('media')->getFirstMedia('blog_images');
+        if (! $media) {
+            return;
+        }
+
+        $texts = [];
+        foreach (array_keys(BlogPost::SLUG_COLUMNS) as $locale) {
+            foreach (BlogPost::IMAGE_TEXTS as $key) {
+                $texts[$locale][$key] = trim((string) $request->input("image_{$key}_{$locale}"));
+            }
+        }
+
+        $media->setCustomProperty('texts', $texts)->save();
     }
 
     /** @return array<int,string> every public URL path of the article */

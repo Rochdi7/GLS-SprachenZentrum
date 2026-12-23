@@ -52,7 +52,7 @@
                                         <img src="{{ $media
                                             ? route('media.custom', ['id' => $media->id, 'filename' => $media->file_name])
                                             : asset('assets/images/poster.avif') }}"
-                                            alt="{{ $featured->title }}" class="blog-card-image reveal delay-2">
+                                            alt="{{ $featured->image_alt }}" class="blog-card-image reveal delay-2">
 
                                     </a>
 
@@ -184,7 +184,7 @@
                                         <img src="{{ $media
                                             ? route('media.custom', ['id' => $media->id, 'filename' => $media->file_name])
                                             : asset('assets/images/placeholder.webp') }}"
-                                            alt="{{ $post->title }}" class="blog-card-image reveal delay-2">
+                                            alt="{{ $post->image_alt }}" class="blog-card-image reveal delay-2">
                                     </a>
 
                                     <div class="blog-card-category reveal delay-3">

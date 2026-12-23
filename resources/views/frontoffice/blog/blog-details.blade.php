@@ -15,6 +15,23 @@
     @endpush
 @endif
 
+@php
+    $imageCaption = $post->displayImageText('caption');
+    $imageDescription = $post->displayImageText('description');
+@endphp
+@if (($imageCaption !== '' || $imageDescription !== '') && $post->getFirstMediaUrl('blog_images'))
+    @push('seo-schema')
+        <script type="application/ld+json">{!! json_encode(array_filter([
+            '@'.'context' => 'https://schema.org',
+            '@'.'type' => 'ImageObject',
+            'contentUrl' => url($post->getFirstMediaUrl('blog_images')),
+            'name' => $post->image_alt,
+            'caption' => $imageCaption,
+            'description' => $imageDescription,
+        ]), JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES | JSON_HEX_TAG) !!}</script>
+    @endpush
+@endif
+
 {{-- Must be inside a push: markup outside a section is printed BEFORE <!doctype html> (quirks mode). --}}
 @push('styles')
     <link rel="stylesheet" href="{{ asset('assets/css/frontoffice/blog/blog-details.css') }}?v={{ @filemtime(public_path('assets/css/frontoffice/blog/blog-details.css')) ?: '1' }}">
@@ -29,7 +46,7 @@
     <section class="blog-details-hero reveal delay-1">
 
         <img src="{{ $post->getFirstMediaUrl('blog_images') ?: asset('assets/images/placeholder.webp') }}"
-             alt="{{ $post->title }}"
+             alt="{{ $post->image_alt }}"
              class="blog-details-hero-img reveal delay-2">
 
         <div class="blog-details-hero-overlay reveal delay-1"></div>
@@ -78,6 +95,9 @@
     {{-- No .reveal on the article wrappers: they are many screens tall on a phone. --}}
     <section class="section blog-details-content-section">
         <div class="container">
+            @if ($imageCaption !== '')
+                <p class="blog-image-caption">{{ $imageCaption }}</p>
+            @endif
             <div class="blog-details-content">
 
                 {!! \App\Support\HtmlSanitizer::richText($post->content) !!}
@@ -138,7 +158,7 @@
                                 <a href="{{ route('blog.show', $r->url_slug) }}">
                                     <img src="{{ $r->getFirstMediaUrl('blog_images') ?: asset('assets/images/placeholder.webp') }}"
                                          class="blog-card-image reveal delay-2"
-                                         alt="{{ $r->title }}">
+                                         alt="{{ $r->image_alt }}">
                                 </a>
 
                                 <div class="blog-card-category reveal delay-3">
