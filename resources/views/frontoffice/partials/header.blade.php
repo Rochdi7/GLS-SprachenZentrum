@@ -349,28 +349,28 @@
 
                     <div class="w-locale">
                         <a class="nav-lang-btn {{ app()->getLocale() == 'fr' ? 'active-lang' : '' }}"
-                            href="{{ LaravelLocalization::getLocalizedURL('fr') }}">
+                            href="{{ $localeUrls['fr'] ?? LaravelLocalization::getLocalizedURL('fr') }}">
                             FR
                         </a>
                     </div>
 
                     <div class="w-locale">
                         <a class="nav-lang-btn {{ app()->getLocale() == 'en' ? 'active-lang' : '' }}"
-                            href="{{ LaravelLocalization::getLocalizedURL('en') }}">
+                            href="{{ $localeUrls['en'] ?? LaravelLocalization::getLocalizedURL('en') }}">
                             EN
                         </a>
                     </div>
 
                     <div class="w-locale">
                         <a class="nav-lang-btn {{ app()->getLocale() == 'de' ? 'active-lang' : '' }}"
-                            href="{{ LaravelLocalization::getLocalizedURL('de') }}">
+                            href="{{ $localeUrls['de'] ?? LaravelLocalization::getLocalizedURL('de') }}">
                             DE
                         </a>
                     </div>
 
                     <div class="w-locale">
                         <a class="nav-lang-btn {{ app()->getLocale() == 'ar' ? 'active-lang' : '' }}"
-                            href="{{ LaravelLocalization::getLocalizedURL('ar') }}">
+                            href="{{ $localeUrls['ar'] ?? LaravelLocalization::getLocalizedURL('ar') }}">
                             AR
                         </a>
                     </div>
@@ -548,22 +548,22 @@
 
         <!-- MOBILE LANGUAGE SWITCHER -->
         <div class="drawer-langs">
-            <a href="{{ LaravelLocalization::getLocalizedURL('fr') }}"
+            <a href="{{ $localeUrls['fr'] ?? LaravelLocalization::getLocalizedURL('fr') }}"
                 class="nav-lang-btn {{ app()->getLocale() == 'fr' ? 'active-lang' : '' }}">
                 FR
             </a>
 
-            <a href="{{ LaravelLocalization::getLocalizedURL('en') }}"
+            <a href="{{ $localeUrls['en'] ?? LaravelLocalization::getLocalizedURL('en') }}"
                 class="nav-lang-btn {{ app()->getLocale() == 'en' ? 'active-lang' : '' }}">
                 EN
             </a>
 
-            <a href="{{ LaravelLocalization::getLocalizedURL('de') }}"
+            <a href="{{ $localeUrls['de'] ?? LaravelLocalization::getLocalizedURL('de') }}"
                 class="nav-lang-btn {{ app()->getLocale() == 'de' ? 'active-lang' : '' }}">
                 DE
             </a>
 
-            <a href="{{ LaravelLocalization::getLocalizedURL('ar') }}"
+            <a href="{{ $localeUrls['ar'] ?? LaravelLocalization::getLocalizedURL('ar') }}"
                 class="nav-lang-btn {{ app()->getLocale() == 'ar' ? 'active-lang' : '' }}">
                 AR
             </a>

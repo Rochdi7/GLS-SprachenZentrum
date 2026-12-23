@@ -135,7 +135,7 @@
                         <article class="blog-card reveal delay-2">
 
                             <div class="blog-card-image-wrapper reveal delay-1">
-                                <a href="{{ route('blog.show', $r->slug) }}">
+                                <a href="{{ route('blog.show', $r->url_slug) }}">
                                     <img src="{{ $r->getFirstMediaUrl('blog_images') ?: asset('assets/images/placeholder.webp') }}"
                                          class="blog-card-image reveal delay-2"
                                          alt="{{ $r->title }}">
@@ -148,7 +148,7 @@
 
                             <div class="blog-card-body reveal delay-2">
                                 <h3 class="blog-card-title fade-blur-title reveal delay-1">
-                                    <a href="{{ route('blog.show', $r->slug) }}">
+                                    <a href="{{ route('blog.show', $r->url_slug) }}">
                                         {{ $r->title }}
                                     </a>
                                 </h3>

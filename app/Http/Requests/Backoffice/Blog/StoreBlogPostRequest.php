@@ -2,6 +2,8 @@
 
 namespace App\Http\Requests\Backoffice\Blog;
 
+use App\Models\BlogPost;
+use Closure;
 use Illuminate\Foundation\Http\FormRequest;
 
 class StoreBlogPostRequest extends FormRequest
@@ -11,21 +13,31 @@ class StoreBlogPostRequest extends FormRequest
         return true;
     }
 
+    /** Slugs are cleaned before validation, so the uniqueness check sees the final value. */
+    protected function prepareForValidation(): void
+    {
+        $slugs = [];
+        foreach (BlogPost::SLUG_COLUMNS as $locale => $column) {
+            $slugs[$column] = BlogPost::makeSlug($this->input($column), $locale) ?: null;
+        }
+
+        $this->merge($slugs);
+    }
+
     public function rules(): array
     {
-        return [
+        $rules = [
             // Category
             'category_id' => 'required|exists:blog_categories,id',
 
-            // Titles
-            'title_fr' => 'required|string|max:255',
-            'title_en' => 'required|string|max:255',
-            'title_de' => 'nullable|string|max:255',
-            'title_ar' => 'nullable|string|max:255',
+            // French is the base language: the other languages fall back to it when empty.
+            'title_fr'   => 'required|string|max:255',
+            'title_en'   => 'nullable|string|max:255',
+            'title_de'   => 'nullable|string|max:255',
+            'title_ar'   => 'nullable|string|max:255',
 
-            // Contents
             'content_fr' => 'required|string',
-            'content_en' => 'required|string',
+            'content_en' => 'nullable|string',
             'content_de' => 'nullable|string',
             'content_ar' => 'nullable|string',
 
@@ -34,8 +46,53 @@ class StoreBlogPostRequest extends FormRequest
             'featured'     => 'nullable|boolean',
             'status'       => 'required|in:draft,published',
 
-            // Image required on create
-            'image'        => 'required|image|mimes:jpg,jpeg,png,webp|max:4096',
+            'image'        => $this->imageRule(),
         ];
+
+        foreach (BlogPost::SLUG_COLUMNS as $column) {
+            $rules[$column] = ['nullable', 'string', 'max:190', $this->slugIsFree($column)];
+        }
+
+        return $rules;
+    }
+
+    public function attributes(): array
+    {
+        $attributes = [];
+        foreach (['fr' => 'français', 'en' => 'anglais', 'de' => 'allemand', 'ar' => 'arabe'] as $locale => $name) {
+            $attributes["title_{$locale}"] = "titre ({$name})";
+            $attributes["content_{$locale}"] = "contenu ({$name})";
+            $attributes[BlogPost::SLUG_COLUMNS[$locale]] = "slug ({$name})";
+        }
+
+        return $attributes;
+    }
+
+    /** Image required on create. */
+    protected function imageRule(): string
+    {
+        return 'required|image|mimes:jpg,jpeg,png,webp|max:4096';
+    }
+
+    protected function currentPost(): ?BlogPost
+    {
+        return null;
+    }
+
+    /** A slug must not be used by another article, in any language. */
+    private function slugIsFree(string $column): Closure
+    {
+        return function (string $attribute, mixed $value, Closure $fail) use ($column) {
+            $current = $this->currentPost();
+
+            // Locked slug of a published article: the submitted value is ignored anyway.
+            if ($current?->isSlugLocked($column)) {
+                return;
+            }
+
+            if (BlogPost::slugTaken((string) $value, $current?->id)) {
+                $fail("Le slug « {$value} » est déjà utilisé par un autre article.");
+            }
+        };
     }
 }

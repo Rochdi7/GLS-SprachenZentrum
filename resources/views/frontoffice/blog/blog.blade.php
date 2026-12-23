@@ -47,7 +47,7 @@
                             <article class="blog-card blog-card--featured reveal delay-2">
 
                                 <div class="blog-card-image-wrapper reveal delay-1">
-                                    <a href="{{ route('blog.show', $featured->slug) }}">
+                                    <a href="{{ route('blog.show', $featured->url_slug) }}">
 
                                         <img src="{{ $media
                                             ? route('media.custom', ['id' => $media->id, 'filename' => $media->file_name])
@@ -63,7 +63,7 @@
 
                                 <div class="blog-card-body reveal delay-2">
                                     <h2 class="blog-card-title fade-blur-title reveal delay-1">
-                                        <a href="{{ route('blog.show', $featured->slug) }}">
+                                        <a href="{{ route('blog.show', $featured->url_slug) }}">
                                             {{ $featured->title }}
                                         </a>
                                     </h2>
@@ -141,7 +141,7 @@
                                 <ul class="blog-sidebar-posts reveal delay-2">
                                     @foreach ($popular as $p)
                                         <li class="reveal delay-3">
-                                            <a href="{{ route('blog.show', $p->slug) }}">
+                                            <a href="{{ route('blog.show', $p->url_slug) }}">
                                                 {{ $p->title }}
                                             </a>
                                         </li>
@@ -180,7 +180,7 @@
                             <article class="blog-card reveal delay-2">
 
                                 <div class="blog-card-image-wrapper reveal delay-1">
-                                    <a href="{{ route('blog.show', $post->slug) }}">
+                                    <a href="{{ route('blog.show', $post->url_slug) }}">
                                         <img src="{{ $media
                                             ? route('media.custom', ['id' => $media->id, 'filename' => $media->file_name])
                                             : asset('assets/images/placeholder.webp') }}"
@@ -194,7 +194,7 @@
 
                                 <div class="blog-card-body reveal delay-2">
                                     <h3 class="blog-card-title fade-blur-title reveal delay-1">
-                                        <a href="{{ route('blog.show', $post->slug) }}">
+                                        <a href="{{ route('blog.show', $post->url_slug) }}">
                                             {{ $post->title }}
                                         </a>
                                     </h3>

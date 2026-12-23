@@ -55,7 +55,7 @@
                     </a>
 
                     <button type="submit" class="btn btn-primary">
-                        Publier l’article
+                        Enregistrer l’article
                     </button>
                 </div>
 
@@ -69,44 +69,9 @@
 
 @section('scripts')
 <script src="{{ asset('build/js/plugins/ckeditor/classic/ckeditor.js') }}"></script>
+<script src="{{ asset('assets/js/backoffice/blog-editor.js') }}?v={{ @filemtime(public_path('assets/js/backoffice/blog-editor.js')) ?: '1' }}"></script>
 
 <script>
-    // ===============================
-    // CKEditor – FR + EN
-    // ===============================
-    ClassicEditor
-        .create(document.querySelector('#editor-fr'))
-        .catch(error => console.error(error));
-
-    ClassicEditor
-        .create(document.querySelector('#editor-en'))
-        .catch(error => console.error(error));
-
-    // DE + AR (Arabic editor right-to-left)
-    ClassicEditor.create(document.querySelector('#editor-de')).catch(e => console.error('CKEditor DE error:', e));
-    ClassicEditor.create(document.querySelector('#editor-ar'), { language: { content: 'ar' } }).catch(e => console.error('CKEditor AR error:', e));
-
-
-    // ===============================
-    // Form validation
-    // ===============================
-    (function () {
-        'use strict';
-        window.addEventListener('load', function () {
-            const forms = document.getElementsByClassName('needs-validation');
-            [...forms].forEach(function (form) {
-                form.addEventListener('submit', function (event) {
-                    if (!form.checkValidity()) {
-                        event.preventDefault();
-                        event.stopPropagation();
-                    }
-                    form.classList.add('was-validated');
-                });
-            });
-        });
-    })();
-
-
     // ===============================
     // Cancel animation (rollOut)
     // ===============================

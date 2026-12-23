@@ -16,7 +16,7 @@
 #   2. Pulls latest code from main
 #   3. Installs PHP + JS dependencies, builds frontend assets
 #   4. Runs migrations (never destructive — see MIGRATION_TO_VPS.md)
-#   5. Rebuilds all Laravel caches (config/route/view)
+#   5. Rebuilds all Laravel caches (config/view; never route:cache)
 #   6. Reloads PHP-FPM (required because OPcache should run with
 #      validate_timestamps=0 in production — see PRODUCTION_READINESS.md —
 #      so PHP will not notice new code until FPM reloads)
@@ -58,7 +58,8 @@ php artisan migrate --force
 echo "==> [5/10] Rebuilding caches"
 php artisan optimize:clear
 php artisan config:cache
-php artisan route:cache
+# NEVER route:cache here: localized routes would 404 the whole site (see CLAUDE.md)
+php artisan route:clear
 php artisan view:cache
 
 echo "==> [6/10] Reloading PHP-FPM (picks up new opcode cache)"

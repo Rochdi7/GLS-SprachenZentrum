@@ -1,9 +1,9 @@
 @extends('layouts.main')
 
 @section('title', 'Modifier un Article')
-@section(‘breadcrumb-item’, ‘Blog’)
-@section(‘breadcrumb-item-link’, route(‘backoffice.blog.posts.index’))
-@section(‘breadcrumb-item-active’, ‘Modifier l’Article’)
+@section('breadcrumb-item', 'Blog')
+@section('breadcrumb-item-link', route('backoffice.blog.posts.index'))
+@section('breadcrumb-item-active', 'Modifier l’Article')
 @section('page-animation', 'animate__rollIn')
 
 @section('css')
@@ -74,50 +74,9 @@
 
 @section('scripts')
 <script src="{{ asset('build/js/plugins/ckeditor/classic/ckeditor.js') }}"></script>
+<script src="{{ asset('assets/js/backoffice/blog-editor.js') }}?v={{ @filemtime(public_path('assets/js/backoffice/blog-editor.js')) ?: '1' }}"></script>
 
 <script>
-    // =======================================
-    // CKEditor – FR + EN
-    // =======================================
-    ClassicEditor
-        .create(document.querySelector('#editor-fr'))
-        .catch(error => {
-            console.error('CKEditor FR error:', error);
-        });
-
-    ClassicEditor
-        .create(document.querySelector('#editor-en'))
-        .catch(error => {
-            console.error('CKEditor EN error:', error);
-        });
-
-    // DE + AR (Arabic editor right-to-left)
-    ClassicEditor.create(document.querySelector('#editor-de')).catch(e => console.error('CKEditor DE error:', e));
-    ClassicEditor.create(document.querySelector('#editor-ar'), { language: { content: 'ar' } }).catch(e => console.error('CKEditor AR error:', e));
-
-
-    // =======================================
-    // Bootstrap Validation
-    // =======================================
-    (function () {
-        'use strict';
-
-        window.addEventListener('load', function () {
-            const forms = document.getElementsByClassName('needs-validation');
-
-            [...forms].forEach(form => {
-                form.addEventListener('submit', function (event) {
-                    if (!form.checkValidity()) {
-                        event.preventDefault();
-                        event.stopPropagation();
-                    }
-                    form.classList.add('was-validated');
-                });
-            });
-        });
-    })();
-
-
     // =======================================
     // Cancel Animation – Roll Out
     // =======================================

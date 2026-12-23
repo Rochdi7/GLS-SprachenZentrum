@@ -11,6 +11,14 @@ class BlogPost extends Model implements HasMedia
 {
     use InteractsWithMedia;
 
+    /** Slug column of each language. `slug` is the French one and the fallback of the others. */
+    public const SLUG_COLUMNS = [
+        'fr' => 'slug',
+        'en' => 'slug_en',
+        'de' => 'slug_de',
+        'ar' => 'slug_ar',
+    ];
+
     protected $fillable = [
         'category_id',
 
@@ -20,6 +28,9 @@ class BlogPost extends Model implements HasMedia
         'title_ar',
 
         'slug',
+        'slug_en',
+        'slug_de',
+        'slug_ar',
 
         'content_fr',
         'content_en',
@@ -49,6 +60,78 @@ class BlogPost extends Model implements HasMedia
                 $post->slug = Str::slug($post->title_fr . '-' . uniqid());
             }
         });
+    }
+
+    /**
+     * Clean a slug (or make one from a title). Arabic letters are kept for the Arabic URL.
+     */
+    public static function makeSlug(?string $text, string $locale = 'fr'): string
+    {
+        // "d’allemand" must give "d-allemand", not "dallemand"
+        $text = str_replace(["'", '’', '‘', 'ʼ', '`'], ' ', (string) $text);
+
+        if ($locale === 'ar') {
+            $text = preg_replace('/[\x{064B}-\x{065F}\x{0670}\x{0640}]/u', '', mb_strtolower($text)); // vowel marks, tatweel
+
+            return trim(preg_replace('/[^\p{Arabic}a-z0-9]+/u', '-', str_replace(['؟', '،', '؛'], ' ', $text)), '-');
+        }
+
+        return Str::slug($text, '-', $locale === 'de' ? 'de' : 'en');
+    }
+
+    /** Is this slug used by another article, in any language? */
+    public static function slugTaken(string $slug, ?int $exceptId = null): bool
+    {
+        return static::query()
+            ->when($exceptId, fn ($q) => $q->whereKeyNot($exceptId))
+            ->where(fn ($q) => $q->whereAny(array_values(self::SLUG_COLUMNS), $slug))
+            ->exists();
+    }
+
+    public static function uniqueSlug(string $slug, ?int $exceptId = null): string
+    {
+        $slug = $slug !== '' ? rtrim(Str::limit($slug, 180, ''), '-') : 'article';
+        $candidate = $slug;
+        for ($i = 2; static::slugTaken($candidate, $exceptId); $i++) {
+            $candidate = "{$slug}-{$i}";
+        }
+
+        return $candidate;
+    }
+
+    /**
+     * A slug that is already online never changes: it would break backlinks and Google results.
+     * An empty language slug can still be filled in (the old URL then redirects to it).
+     */
+    public function isSlugLocked(string $column): bool
+    {
+        return $this->exists
+            && $this->getOriginal('status') === 'published'
+            && filled($this->getOriginal($column));
+    }
+
+    public function slugFor(string $locale): string
+    {
+        $column = self::SLUG_COLUMNS[$locale] ?? 'slug';
+
+        return (string) ($this->{$column} ?: $this->slug);
+    }
+
+    /** Slug of the current language: route('blog.show', $post->url_slug) */
+    public function getUrlSlugAttribute(): string
+    {
+        return $this->slugFor(app()->getLocale());
+    }
+
+    public function hasOwnLocaleSlug(): bool
+    {
+        return filled($this->slug_en) || filled($this->slug_de) || filled($this->slug_ar);
+    }
+
+    /** Public path of the article in one language, e.g. /de/blog/mein-artikel */
+    public function pathFor(string $locale): string
+    {
+        return "/{$locale}/blog/".rawurlencode($this->slugFor($locale));
     }
 
     /**

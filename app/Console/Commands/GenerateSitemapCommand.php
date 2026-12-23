@@ -77,12 +77,12 @@ class GenerateSitemapCommand extends Command
         // show the French text (noindex on the page), so it is not listed and not an hreflang alternate.
         BlogPost::where('status', 'published')
             ->orderBy('slug')
-            ->get(['slug', 'updated_at', 'title_en', 'content_en', 'title_de', 'content_de', 'title_ar', 'content_ar'])
+            ->get(['slug', 'slug_en', 'slug_de', 'slug_ar', 'updated_at', 'title_en', 'content_en', 'title_de', 'content_de', 'title_ar', 'content_ar'])
             ->each(function ($post) use ($sitemap, $base) {
                 $locales = array_values(array_filter(['fr', 'en', 'de', 'ar'], fn ($l) => $l === 'fr'
                     || (filled($post->{'title_'.$l}) && filled($post->{'content_'.$l}))));
                 $this->addLocalizedUrls(
-                    $sitemap, $base, "/blog/{$post->slug}",
+                    $sitemap, $base, fn (string $l) => $post->pathFor($l),
                     0.6, Url::CHANGE_FREQUENCY_MONTHLY, $post->updated_at, $locales
                 );
             });
@@ -110,16 +110,17 @@ class GenerateSitemapCommand extends Command
     private function addLocalizedUrls(
         Sitemap $sitemap,
         string $base,
-        string $path,
+        string|\Closure $path,
         float $priority,
         string $changeFrequency,
         $lastModified = null,
         ?array $locales = null
     ): void {
         $locales ??= $this->locales;
+        $pathFor = $path instanceof \Closure ? $path : fn (string $l) => "/{$l}{$path}";
 
         foreach ($locales as $locale) {
-            $url = Url::create("{$base}/{$locale}{$path}")
+            $url = Url::create($base.$pathFor($locale))
                 ->setChangeFrequency($changeFrequency)
                 ->setPriority($priority);
 
@@ -128,9 +129,9 @@ class GenerateSitemapCommand extends Command
             }
 
             foreach ($locales as $alternate) {
-                $url->addAlternate("{$base}/{$alternate}{$path}", $alternate);
+                $url->addAlternate($base.$pathFor($alternate), $alternate);
             }
-            $url->addAlternate("{$base}/{$locales[0]}{$path}", 'x-default');
+            $url->addAlternate($base.$pathFor($locales[0]), 'x-default');
 
             $sitemap->add($url);
         }

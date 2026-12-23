@@ -5,6 +5,7 @@ namespace App\Http\Controllers\Frontoffice;
 use App\Http\Controllers\Controller;
 use App\Models\BlogCategory;
 use App\Models\BlogPost;
+use Illuminate\Http\RedirectResponse;
 use Illuminate\Http\Request;
 use Illuminate\View\View;
 
@@ -76,14 +77,26 @@ class BlogController extends Controller
     /**
      * BLOG DETAILS PAGE
      */
-    public function details(string $slug): View
+    public function details(string $slug): View|RedirectResponse
     {
         // ✅ Get requested article + category
         $post = BlogPost::query()
             ->with('category')
             ->where('slug', $slug)
             ->where('status', 'published')
+            ->first();
+
+        // Not a main slug: maybe the own slug of one language.
+        $post ??= BlogPost::query()
+            ->with('category')
+            ->whereAny(['slug_en', 'slug_de', 'slug_ar'], $slug)
+            ->where('status', 'published')
             ->firstOrFail();
+
+        // One URL per language: /de/blog/{french-slug} goes to /de/blog/{german-slug}.
+        if (mb_strtolower($slug) !== mb_strtolower($post->url_slug)) {
+            return redirect($post->pathFor(app()->getLocale()), 301);
+        }
 
         // ✅ Increment view counter
         $post->increment('views');
@@ -117,6 +130,10 @@ class BlogController extends Controller
             'recentPosts'  => $recentPosts,
             'categories'   => $categories,
             'relatedPosts' => $relatedPosts,
+            // hreflang + language switcher (null = same slug everywhere, default behaviour)
+            'localeUrls'   => $post->hasOwnLocaleSlug()
+                ? array_map(fn ($l) => url($post->pathFor($l)), ['fr' => 'fr', 'en' => 'en', 'de' => 'de', 'ar' => 'ar'])
+                : null,
         ]);
     }
 }

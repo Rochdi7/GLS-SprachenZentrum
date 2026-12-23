@@ -2,40 +2,18 @@
 
 namespace App\Http\Requests\Backoffice\Blog;
 
-use Illuminate\Foundation\Http\FormRequest;
+use App\Models\BlogPost;
 
-class UpdateBlogPostRequest extends FormRequest
+class UpdateBlogPostRequest extends StoreBlogPostRequest
 {
-    public function authorize(): bool
+    /** Image optional on update: the current one is kept. */
+    protected function imageRule(): string
     {
-        return true;
+        return 'nullable|image|mimes:jpg,jpeg,png,webp|max:4096';
     }
 
-    public function rules(): array
+    protected function currentPost(): ?BlogPost
     {
-        return [
-            // Category
-            'category_id' => 'required|exists:blog_categories,id',
-
-            // Titles
-            'title_fr' => 'required|string|max:255',
-            'title_en' => 'required|string|max:255',
-            'title_de' => 'nullable|string|max:255',
-            'title_ar' => 'nullable|string|max:255',
-
-            // Contents
-            'content_fr' => 'required|string',
-            'content_en' => 'required|string',
-            'content_de' => 'nullable|string',
-            'content_ar' => 'nullable|string',
-
-            // Other fields
-            'reading_time' => 'nullable|integer|min:1|max:60',
-            'featured'     => 'nullable|boolean',
-            'status'       => 'required|in:draft,published',
-
-            // Image optional (only for update)
-            'image'        => 'nullable|image|mimes:jpg,jpeg,png,webp|max:4096',
-        ];
+        return $this->route('post');
     }
 }

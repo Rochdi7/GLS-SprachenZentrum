@@ -119,6 +119,7 @@ Route::prefix('backoffice')
                 Route::get('/', [BlogPostController::class, 'index'])->middleware('permission:blog_posts.view')->name('index');
                 Route::get('/create', [BlogPostController::class, 'create'])->middleware('permission:blog_posts.create')->name('create');
                 Route::post('/', [BlogPostController::class, 'store'])->middleware('permission:blog_posts.create')->name('store');
+                Route::post('/preview', [BlogPostController::class, 'preview'])->middleware('permission:blog_posts.create|blog_posts.edit')->name('preview');
                 Route::get('/{post}/edit', [BlogPostController::class, 'edit'])->middleware('permission:blog_posts.edit')->name('edit');
                 Route::put('/{post}', [BlogPostController::class, 'update'])->middleware('permission:blog_posts.edit')->name('update');
                 Route::delete('/{post}', [BlogPostController::class, 'destroy'])->middleware('permission:blog_posts.delete')->name('destroy');

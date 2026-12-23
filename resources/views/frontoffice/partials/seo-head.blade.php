@@ -21,7 +21,7 @@
 
         return $kept ? $base.'?'.http_build_query($kept) : $base;
     };
-    $canonicalUrl = $cleanSeoUrl(LaravelLocalization::getLocalizedURL($locale, null, [], true));
+    $canonicalUrl = $localeUrls[$locale] ?? $cleanSeoUrl(LaravelLocalization::getLocalizedURL($locale, null, [], true));
     $ogImage = asset(ltrim(config('seo.og_image', '/assets/images/IMG_4399.avif'), '/'));
     $ogLocaleMap = ['fr' => 'fr_FR', 'en' => 'en_US', 'de' => 'de_DE', 'ar' => 'ar_MA'];
     $ogLocale = $ogLocaleMap[$locale] ?? 'fr_FR';
@@ -42,9 +42,9 @@
 @foreach (LaravelLocalization::getSupportedLocales() as $localeCode => $properties)
     @continue(! in_array($localeCode, $seoLocales, true))
     <link rel="alternate" hreflang="{{ $localeCode }}"
-        href="{{ $cleanSeoUrl(LaravelLocalization::getLocalizedURL($localeCode, null, [], true)) }}">
+        href="{{ $localeUrls[$localeCode] ?? $cleanSeoUrl(LaravelLocalization::getLocalizedURL($localeCode, null, [], true)) }}">
 @endforeach
-<link rel="alternate" hreflang="x-default" href="{{ $cleanSeoUrl(LaravelLocalization::getLocalizedURL('fr', null, [], true)) }}">
+<link rel="alternate" hreflang="x-default" href="{{ $localeUrls['fr'] ?? $cleanSeoUrl(LaravelLocalization::getLocalizedURL('fr', null, [], true)) }}">
 
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="GLS Sprachenzentrum">
